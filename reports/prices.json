@@ -1,363 +1,363 @@
 {
  "AAPL": {
   "name": "Apple",
-  "price": 358.54,
-  "chg_1d": 0.83,
+  "price": 354.0,
+  "chg_1d": -1.27,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NVDA": {
   "name": "NVIDIA",
-  "price": 150.49,
-  "chg_1d": 0.8,
+  "price": 152.55,
+  "chg_1d": 1.37,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MSFT": {
   "name": "Microsoft",
-  "price": 492.85,
-  "chg_1d": 0.6,
+  "price": 487.2,
+  "chg_1d": -1.15,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "TSM": {
   "name": "TSMC",
-  "price": 353.34,
-  "chg_1d": 3.21,
+  "price": 365.37,
+  "chg_1d": 3.4,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AVGO": {
   "name": "Broadcom",
-  "price": 312.34,
-  "chg_1d": 3.82,
+  "price": 324.3,
+  "chg_1d": 3.83,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MU": {
   "name": "Micron",
-  "price": 646.95,
-  "chg_1d": 7.6,
+  "price": 690.46,
+  "chg_1d": 6.73,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AMD": {
   "name": "AMD",
-  "price": 424.54,
-  "chg_1d": 4.56,
+  "price": 427.78,
+  "chg_1d": 0.76,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CSCO": {
   "name": "Cisco",
-  "price": 97.04,
-  "chg_1d": 3.01,
+  "price": 98.13,
+  "chg_1d": 1.12,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PLTR": {
   "name": "Palantir",
-  "price": 172.17,
-  "chg_1d": 5.24,
+  "price": 168.39,
+  "chg_1d": -2.2,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ORCL": {
   "name": "Oracle",
-  "price": 107.13,
-  "chg_1d": 3.13,
+  "price": 110.44,
+  "chg_1d": 3.09,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "INTC": {
   "name": "Intel",
-  "price": 57.4,
-  "chg_1d": 5.38,
+  "price": 59.2,
+  "chg_1d": 3.14,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CRM": {
   "name": "Salesforce",
-  "price": 198.21,
-  "chg_1d": 0.51,
+  "price": 193.56,
+  "chg_1d": -2.35,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "QCOM": {
   "name": "Qualcomm",
-  "price": 179.27,
-  "chg_1d": 6.29,
+  "price": 170.73,
+  "chg_1d": -4.76,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ADBE": {
   "name": "Adobe",
-  "price": 234.79,
-  "chg_1d": 0.84,
+  "price": 226.43,
+  "chg_1d": -3.56,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AMZN": {
   "name": "Amazon",
-  "price": 254.12,
-  "chg_1d": 3.96,
+  "price": 258.74,
+  "chg_1d": 1.82,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "TSLA": {
   "name": "Tesla",
-  "price": 400.0,
-  "chg_1d": 5.22,
+  "price": 413.73,
+  "chg_1d": 3.43,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "HD": {
   "name": "Home Depot",
-  "price": 362.15,
-  "chg_1d": 0.25,
+  "price": 355.29,
+  "chg_1d": -1.89,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NKE": {
   "name": "Nike",
-  "price": 37.32,
-  "chg_1d": 1.8,
+  "price": 36.27,
+  "chg_1d": -2.81,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "GOOGL": {
   "name": "Alphabet",
-  "price": 274.96,
-  "chg_1d": 0.68,
+  "price": 295.16,
+  "chg_1d": 7.35,
   "currency": "USD",
   "market": "us",
   "sector": "电讯媒体",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "META": {
   "name": "Meta",
-  "price": 628.96,
-  "chg_1d": 3.13,
+  "price": 633.47,
+  "chg_1d": 0.72,
   "currency": "USD",
   "market": "us",
   "sector": "电讯媒体",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NFLX": {
   "name": "Netflix",
-  "price": 60.93,
-  "chg_1d": 2.56,
+  "price": 61.58,
+  "chg_1d": 1.07,
   "currency": "USD",
   "market": "us",
   "sector": "电讯媒体",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "DIS": {
   "name": "Disney",
-  "price": 127.24,
-  "chg_1d": 1.31,
-  "currency": "USD",
-  "market": "us",
-  "sector": "电讯媒体",
-  "date": "2026-11-27"
- },
- "JPM": {
-  "name": "JPMorgan",
-  "price": 322.96,
-  "chg_1d": 1.96,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BRK-B": {
-  "name": "Berkshire",
-  "price": 580.79,
-  "chg_1d": 0.25,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "V": {
-  "name": "Visa",
-  "price": 429.56,
-  "chg_1d": 1.22,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "MA": {
-  "name": "Mastercard",
-  "price": 666.96,
+  "price": 128.59,
   "chg_1d": 1.06,
   "currency": "USD",
   "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
+  "sector": "电讯媒体",
+  "date": "2026-11-30"
  },
- "BAC": {
-  "name": "Bank of America",
-  "price": 49.07,
-  "chg_1d": 1.09,
+ "JPM": {
+  "name": "JPMorgan",
+  "price": 322.31,
+  "chg_1d": -0.2,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
- "LLY": {
-  "name": "Eli Lilly",
-  "price": 1392.38,
-  "chg_1d": 0.01,
+ "BRK-B": {
+  "name": "Berkshire",
+  "price": 574.12,
+  "chg_1d": -1.15,
   "currency": "USD",
   "market": "us",
-  "sector": "医疗保健",
-  "date": "2026-11-27"
+  "sector": "金融",
+  "date": "2026-11-30"
  },
- "JNJ": {
-  "name": "J&J",
-  "price": 275.51,
-  "chg_1d": 0.57,
-  "currency": "USD",
-  "market": "us",
-  "sector": "医疗保健",
-  "date": "2026-11-27"
- },
- "ABBV": {
-  "name": "AbbVie",
-  "price": 291.88,
-  "chg_1d": -0.88,
-  "currency": "USD",
-  "market": "us",
-  "sector": "医疗保健",
-  "date": "2026-11-27"
- },
- "MRK": {
-  "name": "Merck",
-  "price": 141.32,
-  "chg_1d": 0.73,
-  "currency": "USD",
-  "market": "us",
-  "sector": "医疗保健",
-  "date": "2026-11-27"
- },
- "UNH": {
-  "name": "UnitedHealth",
-  "price": 351.41,
-  "chg_1d": 1.51,
-  "currency": "USD",
-  "market": "us",
-  "sector": "医疗保健",
-  "date": "2026-11-27"
- },
- "WMT": {
-  "name": "Walmart",
-  "price": 133.13,
-  "chg_1d": 0.9,
-  "currency": "USD",
-  "market": "us",
-  "sector": "必需消费",
-  "date": "2026-11-27"
- },
- "COST": {
-  "name": "Costco",
-  "price": 1097.81,
-  "chg_1d": 1.01,
-  "currency": "USD",
-  "market": "us",
-  "sector": "必需消费",
-  "date": "2026-11-27"
- },
- "KO": {
-  "name": "Coca-Cola",
-  "price": 97.4,
+ "V": {
+  "name": "Visa",
+  "price": 428.75,
   "chg_1d": -0.19,
   "currency": "USD",
   "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "MA": {
+  "name": "Mastercard",
+  "price": 663.77,
+  "chg_1d": -0.48,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BAC": {
+  "name": "Bank of America",
+  "price": 48.64,
+  "chg_1d": -0.88,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "LLY": {
+  "name": "Eli Lilly",
+  "price": 1394.32,
+  "chg_1d": 0.14,
+  "currency": "USD",
+  "market": "us",
+  "sector": "医疗保健",
+  "date": "2026-11-30"
+ },
+ "JNJ": {
+  "name": "J&J",
+  "price": 270.96,
+  "chg_1d": -1.65,
+  "currency": "USD",
+  "market": "us",
+  "sector": "医疗保健",
+  "date": "2026-11-30"
+ },
+ "ABBV": {
+  "name": "AbbVie",
+  "price": 291.1,
+  "chg_1d": -0.27,
+  "currency": "USD",
+  "market": "us",
+  "sector": "医疗保健",
+  "date": "2026-11-30"
+ },
+ "MRK": {
+  "name": "Merck",
+  "price": 142.16,
+  "chg_1d": 0.59,
+  "currency": "USD",
+  "market": "us",
+  "sector": "医疗保健",
+  "date": "2026-11-30"
+ },
+ "UNH": {
+  "name": "UnitedHealth",
+  "price": 355.13,
+  "chg_1d": 1.06,
+  "currency": "USD",
+  "market": "us",
+  "sector": "医疗保健",
+  "date": "2026-11-30"
+ },
+ "WMT": {
+  "name": "Walmart",
+  "price": 130.03,
+  "chg_1d": -2.33,
+  "currency": "USD",
+  "market": "us",
   "sector": "必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
+ },
+ "COST": {
+  "name": "Costco",
+  "price": 1079.73,
+  "chg_1d": -1.65,
+  "currency": "USD",
+  "market": "us",
+  "sector": "必需消费",
+  "date": "2026-11-30"
+ },
+ "KO": {
+  "name": "Coca-Cola",
+  "price": 95.94,
+  "chg_1d": -1.5,
+  "currency": "USD",
+  "market": "us",
+  "sector": "必需消费",
+  "date": "2026-11-30"
  },
  "PG": {
   "name": "P&G",
-  "price": 172.86,
-  "chg_1d": -0.21,
+  "price": 172.96,
+  "chg_1d": 0.06,
   "currency": "USD",
   "market": "us",
   "sector": "必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PEP": {
   "name": "PepsiCo",
-  "price": 144.6,
-  "chg_1d": 0.47,
+  "price": 142.19,
+  "chg_1d": -1.67,
   "currency": "USD",
   "market": "us",
   "sector": "必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "XOM": {
   "name": "Exxon",
-  "price": 160.18,
-  "chg_1d": 1.33,
+  "price": 161.5,
+  "chg_1d": 0.82,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CVX": {
   "name": "Chevron",
-  "price": 212.45,
-  "chg_1d": 0.71,
+  "price": 211.99,
+  "chg_1d": -0.22,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BA": {
   "name": "Boeing",
-  "price": 167.24,
-  "chg_1d": 1.65,
+  "price": 171.02,
+  "chg_1d": 2.26,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "1155.KL": {
   "name": "Maybank",
@@ -3736,183 +3736,183 @@
  },
  "SKHY": {
   "name": "SK hynix",
-  "price": 119.5,
-  "chg_1d": 7.52,
+  "price": 127.46,
+  "chg_1d": 6.66,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ASML": {
   "name": "ASML",
-  "price": 1325.82,
-  "chg_1d": 1.75,
+  "price": 1316.13,
+  "chg_1d": -0.73,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SAP": {
   "name": "Sap  Se",
-  "price": 213.65,
-  "chg_1d": 2.04,
+  "price": 207.14,
+  "chg_1d": -3.05,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AMAT": {
   "name": "Applied Materials",
-  "price": 322.04,
-  "chg_1d": 3.49,
-  "currency": "USD",
-  "market": "us",
-  "sector": "科技",
-  "date": "2026-11-27"
- },
- "PANW": {
-  "name": "Palo Alto Networks",
-  "price": 366.76,
+  "price": 331.63,
   "chg_1d": 2.98,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
+ },
+ "PANW": {
+  "name": "Palo Alto Networks",
+  "price": 403.96,
+  "chg_1d": 10.14,
+  "currency": "USD",
+  "market": "us",
+  "sector": "科技",
+  "date": "2026-11-30"
  },
  "TXN": {
   "name": "Texas Instruments",
-  "price": 281.85,
-  "chg_1d": 4.32,
+  "price": 284.44,
+  "chg_1d": 0.92,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "LRCX": {
   "name": "Lam Research",
-  "price": 192.69,
-  "chg_1d": 4.15,
+  "price": 198.08,
+  "chg_1d": 2.8,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "IBM": {
   "name": "International Business Machines",
-  "price": 248.08,
-  "chg_1d": 1.89,
+  "price": 245.24,
+  "chg_1d": -1.14,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CRWD": {
   "name": "CrowdStrike",
-  "price": 217.2,
-  "chg_1d": 3.77,
+  "price": 235.24,
+  "chg_1d": 8.31,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ANET": {
   "name": "Arista Networks",
-  "price": 174.73,
-  "chg_1d": 6.55,
+  "price": 182.13,
+  "chg_1d": 4.24,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ARM": {
   "name": "Arm Holdings",
-  "price": 171.55,
-  "chg_1d": 6.22,
+  "price": 171.32,
+  "chg_1d": -0.13,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "APH": {
   "name": "Amphenol",
-  "price": 75.14,
-  "chg_1d": 2.82,
+  "price": 79.28,
+  "chg_1d": 5.51,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "KLAC": {
   "name": "KLA",
-  "price": 140.86,
-  "chg_1d": 4.96,
+  "price": 145.97,
+  "chg_1d": 3.63,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SHOP": {
   "name": "Shopify",
-  "price": 141.78,
-  "chg_1d": 6.28,
+  "price": 136.86,
+  "chg_1d": -3.47,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ADI": {
   "name": "Analog Devices,",
-  "price": 346.0,
-  "chg_1d": 3.87,
+  "price": 350.87,
+  "chg_1d": 1.41,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SONY": {
   "name": "Sony Group",
-  "price": 27.97,
-  "chg_1d": -1.83,
+  "price": 27.81,
+  "chg_1d": -0.57,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ACN": {
   "name": "Accenture plc",
-  "price": 241.84,
-  "chg_1d": 0.56,
+  "price": 238.35,
+  "chg_1d": -1.44,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "UBER": {
   "name": "Uber Technologies,",
-  "price": 66.63,
-  "chg_1d": 0.42,
+  "price": 65.84,
+  "chg_1d": -1.19,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MRVL": {
   "name": "Marvell",
-  "price": 140.54,
-  "chg_1d": 7.34,
+  "price": 144.93,
+  "chg_1d": 3.12,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ADP": {
   "name": "Automatic Data Processing,",
-  "price": 319.43,
-  "chg_1d": 0.86,
+  "price": 315.16,
+  "chg_1d": -1.34,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SNDK": {
   "name": "Sandisk",
@@ -3925,336 +3925,336 @@
  },
  "NOW": {
   "name": "ServiceNow",
-  "price": 92.8,
-  "chg_1d": 0.69,
+  "price": 90.68,
+  "chg_1d": -2.28,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "DELL": {
   "name": "Dell",
-  "price": 316.96,
-  "chg_1d": 6.7,
+  "price": 328.4,
+  "chg_1d": 3.61,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "FTNT": {
   "name": "Fortinet",
-  "price": 139.48,
-  "chg_1d": 3.35,
+  "price": 144.42,
+  "chg_1d": 3.54,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NET": {
   "name": "Cloudflare",
-  "price": 296.79,
-  "chg_1d": 4.76,
+  "price": 331.75,
+  "chg_1d": 11.78,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ZS": {
   "name": "Zscaler",
-  "price": 239.49,
-  "chg_1d": 3.74,
+  "price": 260.46,
+  "chg_1d": 8.76,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "OKTA": {
   "name": "Okta",
-  "price": 207.46,
-  "chg_1d": 2.82,
+  "price": 216.2,
+  "chg_1d": 4.21,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "FSLR": {
   "name": "First Solar",
-  "price": 149.77,
-  "chg_1d": 1.28,
+  "price": 147.97,
+  "chg_1d": -1.2,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SMCI": {
   "name": "Super Micro",
-  "price": 23.76,
-  "chg_1d": 1.93,
+  "price": 23.78,
+  "chg_1d": 0.08,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ENPH": {
   "name": "Enphase",
-  "price": 21.69,
-  "chg_1d": 3.98,
+  "price": 21.89,
+  "chg_1d": 0.92,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BRK-A": {
   "name": "Berkshire Hathaway",
-  "price": 872790.0,
-  "chg_1d": 0.3,
+  "price": 860800.0,
+  "chg_1d": -1.37,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "HSBC": {
   "name": "HSBC Holdings, plc.",
-  "price": 83.37,
-  "chg_1d": 1.91,
+  "price": 82.27,
+  "chg_1d": -1.32,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MS": {
   "name": "Morgan Stanley",
-  "price": 170.88,
-  "chg_1d": 1.99,
+  "price": 172.13,
+  "chg_1d": 0.73,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "RY": {
   "name": "Royal Bank Of Canada",
-  "price": 189.33,
-  "chg_1d": -0.05,
+  "price": 187.8,
+  "chg_1d": -0.81,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "WFC": {
   "name": "Wells Fargo",
-  "price": 82.28,
-  "chg_1d": 1.66,
+  "price": 81.39,
+  "chg_1d": -1.08,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "GS": {
   "name": "Goldman Sachs",
-  "price": 812.87,
-  "chg_1d": 1.48,
+  "price": 830.53,
+  "chg_1d": 2.17,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MUFG": {
   "name": "Mitsubishi UFJ Financial Group,",
-  "price": 20.02,
-  "chg_1d": 2.35,
+  "price": 20.09,
+  "chg_1d": 0.35,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AXP": {
   "name": "American Express Company",
-  "price": 316.4,
-  "chg_1d": 1.28,
+  "price": 315.85,
+  "chg_1d": -0.17,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BAC-PB": {
   "name": "Bank of America Corporation Dep",
-  "price": 21.22,
-  "chg_1d": -0.38,
+  "price": 21.58,
+  "chg_1d": 1.7,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BAC-PK": {
   "name": "Bank of America Corporation Dep",
-  "price": 21.12,
+  "price": 21.45,
+  "chg_1d": 1.56,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "TD": {
+  "name": "Toronto Dominion Bank (The)",
+  "price": 115.76,
+  "chg_1d": -0.98,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "C": {
+  "name": "Citigroup",
+  "price": 117.12,
+  "chg_1d": 1.32,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BML-PJ": {
+  "name": "Bank of America Corporation Dep",
+  "price": 18.06,
+  "chg_1d": 1.23,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BLK": {
+  "name": "BlackRock,",
+  "price": 1163.8,
+  "chg_1d": -0.27,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BML-PL": {
+  "name": "Bank of America Corporation Dep",
+  "price": 17.45,
+  "chg_1d": 0.75,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BML-PG": {
+  "name": "Bank of America Corporation Dep",
+  "price": 17.4,
+  "chg_1d": 0.23,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BML-PH": {
+  "name": "Bank of America Corporation Dep",
+  "price": 17.23,
+  "chg_1d": 1.0,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BAC-PE": {
+  "name": "Bank of America Corporation Dep",
+  "price": 17.28,
+  "chg_1d": 1.71,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "SAN": {
+  "name": "Banco Santander, S.A. Sponsored",
+  "price": 11.81,
+  "chg_1d": -0.84,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "SCHW": {
+  "name": "Charles Schwab Corporation (The",
+  "price": 93.82,
+  "chg_1d": -0.26,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "SMFG": {
+  "name": "Sumitomo Mitsui Financial Group",
+  "price": 23.16,
+  "chg_1d": 0.48,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "UBS": {
+  "name": "UBS Group AG Registered",
+  "price": 45.6,
+  "chg_1d": -0.09,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "CB": {
+  "name": "Chubb Limited",
+  "price": 377.24,
+  "chg_1d": -0.99,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BBVA": {
+  "name": "Banco Bilbao Vizcaya Argentaria",
+  "price": 24.16,
+  "chg_1d": -0.98,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "SPGI": {
+  "name": "S&P Global",
+  "price": 462.05,
+  "chg_1d": 0.18,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "PGR": {
+  "name": "Progressive Corporation (The)",
+  "price": 231.66,
+  "chg_1d": -3.13,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "HDB": {
+  "name": "HDFC Bank Limited",
+  "price": 28.75,
+  "chg_1d": 0.77,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "IBN": {
+  "name": "ICICI Bank Limited",
+  "price": 36.48,
   "chg_1d": 0.52,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
- },
- "TD": {
-  "name": "Toronto Dominion Bank (The)",
-  "price": 116.9,
-  "chg_1d": 0.72,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "C": {
-  "name": "Citigroup",
-  "price": 115.59,
-  "chg_1d": 1.99,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BML-PJ": {
-  "name": "Bank of America Corporation Dep",
-  "price": 17.84,
-  "chg_1d": -0.28,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BLK": {
-  "name": "BlackRock,",
-  "price": 1166.96,
-  "chg_1d": 2.2,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BML-PL": {
-  "name": "Bank of America Corporation Dep",
-  "price": 17.32,
-  "chg_1d": -0.57,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BML-PG": {
-  "name": "Bank of America Corporation Dep",
-  "price": 17.36,
-  "chg_1d": -0.06,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BML-PH": {
-  "name": "Bank of America Corporation Dep",
-  "price": 17.06,
-  "chg_1d": 0.18,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BAC-PE": {
-  "name": "Bank of America Corporation Dep",
-  "price": 16.99,
-  "chg_1d": 0.47,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "SAN": {
-  "name": "Banco Santander, S.A. Sponsored",
-  "price": 11.91,
-  "chg_1d": 5.12,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "SCHW": {
-  "name": "Charles Schwab Corporation (The",
-  "price": 94.06,
-  "chg_1d": 0.65,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "SMFG": {
-  "name": "Sumitomo Mitsui Financial Group",
-  "price": 23.05,
-  "chg_1d": 2.04,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "UBS": {
-  "name": "UBS Group AG Registered",
-  "price": 45.64,
-  "chg_1d": 0.53,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "CB": {
-  "name": "Chubb Limited",
-  "price": 381.02,
-  "chg_1d": 0.13,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BBVA": {
-  "name": "Banco Bilbao Vizcaya Argentaria",
-  "price": 24.4,
-  "chg_1d": 1.62,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "SPGI": {
-  "name": "S&P Global",
-  "price": 461.24,
-  "chg_1d": 0.11,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "PGR": {
-  "name": "Progressive Corporation (The)",
-  "price": 239.14,
-  "chg_1d": 0.18,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "HDB": {
-  "name": "HDFC Bank Limited",
-  "price": 28.53,
-  "chg_1d": 0.63,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "IBN": {
-  "name": "ICICI Bank Limited",
-  "price": 36.29,
-  "chg_1d": -0.58,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "COF": {
   "name": "Capital One Financial Corporati",
@@ -4267,93 +4267,93 @@
  },
  "BMO": {
   "name": "Bank Of Montreal",
-  "price": 159.12,
-  "chg_1d": -0.62,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "WFC-PY": {
-  "name": "Wells Fargo & Company Depositar",
-  "price": 20.11,
-  "chg_1d": -0.49,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "JPM-PC": {
-  "name": "J P Morgan Chase & Co Depositar",
-  "price": 21.51,
-  "chg_1d": -1.74,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "JPM-PD": {
-  "name": "J P Morgan Chase & Co Depositar",
-  "price": 20.59,
-  "chg_1d": -0.58,
-  "currency": "USD",
-  "market": "us",
-  "sector": "金融",
-  "date": "2026-11-27"
- },
- "BABA": {
-  "name": "Alibaba Group Holding Limited",
-  "price": 89.68,
-  "chg_1d": 3.96,
-  "currency": "USD",
-  "market": "us",
-  "sector": "非必需消费",
-  "date": "2026-11-27"
- },
- "TM": {
-  "name": "Toyota Motor",
-  "price": 215.01,
-  "chg_1d": -0.36,
-  "currency": "USD",
-  "market": "us",
-  "sector": "非必需消费",
-  "date": "2026-11-27"
- },
- "MCD": {
-  "name": "McDonald's",
-  "price": 282.62,
+  "price": 158.62,
   "chg_1d": -0.31,
   "currency": "USD",
   "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "WFC-PY": {
+  "name": "Wells Fargo & Company Depositar",
+  "price": 20.09,
+  "chg_1d": -0.1,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "JPM-PC": {
+  "name": "J P Morgan Chase & Co Depositar",
+  "price": 22.17,
+  "chg_1d": 3.07,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "JPM-PD": {
+  "name": "J P Morgan Chase & Co Depositar",
+  "price": 21.11,
+  "chg_1d": 2.53,
+  "currency": "USD",
+  "market": "us",
+  "sector": "金融",
+  "date": "2026-11-30"
+ },
+ "BABA": {
+  "name": "Alibaba Group Holding Limited",
+  "price": 88.03,
+  "chg_1d": -1.84,
+  "currency": "USD",
+  "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
+ },
+ "TM": {
+  "name": "Toyota Motor",
+  "price": 212.51,
+  "chg_1d": -1.16,
+  "currency": "USD",
+  "market": "us",
+  "sector": "非必需消费",
+  "date": "2026-11-30"
+ },
+ "MCD": {
+  "name": "McDonald's",
+  "price": 278.42,
+  "chg_1d": -1.49,
+  "currency": "USD",
+  "market": "us",
+  "sector": "非必需消费",
+  "date": "2026-11-30"
  },
  "TJX": {
   "name": "TJX Companies, Inc. (The)",
-  "price": 143.77,
-  "chg_1d": -1.59,
+  "price": 138.75,
+  "chg_1d": -3.49,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "LOW": {
   "name": "Lowe's Companies,",
-  "price": 236.46,
-  "chg_1d": 0.34,
+  "price": 236.67,
+  "chg_1d": 0.09,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SBUX": {
   "name": "Starbucks",
-  "price": 108.8,
-  "chg_1d": 0.98,
+  "price": 109.26,
+  "chg_1d": 0.42,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BKNG": {
   "name": "Booking Holdings Inc. Common St",
@@ -4366,408 +4366,408 @@
  },
  "PDD": {
   "name": "PDD Holdings",
-  "price": 88.43,
-  "chg_1d": 1.16,
+  "price": 88.16,
+  "chg_1d": -0.31,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "RIVN": {
   "name": "Rivian",
-  "price": 12.18,
-  "chg_1d": 4.01,
+  "price": 12.24,
+  "chg_1d": 0.49,
   "currency": "USD",
   "market": "us",
   "sector": "非必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NVS": {
   "name": "Novartis AG",
-  "price": 154.08,
-  "chg_1d": -0.78,
+  "price": 150.6,
+  "chg_1d": -2.26,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AZN": {
   "name": "AstraZeneca PLC",
-  "price": 183.69,
-  "chg_1d": -0.28,
+  "price": 182.13,
+  "chg_1d": -0.85,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "TMO": {
   "name": "Thermo Fisher Scientific Inc",
-  "price": 683.04,
-  "chg_1d": -0.36,
+  "price": 687.9,
+  "chg_1d": 0.71,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AMGN": {
   "name": "Amgen",
-  "price": 474.08,
-  "chg_1d": 1.03,
+  "price": 466.52,
+  "chg_1d": -1.59,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "GILD": {
   "name": "Gilead Sciences,",
-  "price": 177.0,
-  "chg_1d": 0.15,
+  "price": 175.06,
+  "chg_1d": -1.1,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ABT": {
   "name": "Abbott Laboratories",
-  "price": 108.07,
-  "chg_1d": 0.06,
+  "price": 106.23,
+  "chg_1d": -1.7,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PFE": {
   "name": "Pfizer",
-  "price": 28.52,
-  "chg_1d": 0.21,
+  "price": 28.59,
+  "chg_1d": 0.25,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "DHR": {
   "name": "Danaher",
-  "price": 228.89,
-  "chg_1d": 0.68,
+  "price": 228.98,
+  "chg_1d": 0.04,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ISRG": {
   "name": "Intuitive Surgical,",
-  "price": 430.18,
-  "chg_1d": 0.7,
+  "price": 428.83,
+  "chg_1d": -0.31,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "VRTX": {
   "name": "Vertex Pharmaceuticals Incorpor",
-  "price": 534.57,
-  "chg_1d": -5.24,
+  "price": 517.73,
+  "chg_1d": -3.15,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NVO": {
   "name": "Novo Nordisk",
-  "price": 41.07,
-  "chg_1d": 0.24,
+  "price": 41.14,
+  "chg_1d": 0.17,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MDT": {
   "name": "Medtronic plc.",
-  "price": 95.41,
-  "chg_1d": -0.68,
+  "price": 94.74,
+  "chg_1d": -0.7,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BMY": {
   "name": "Bristol-Myers Squibb Company",
-  "price": 61.12,
-  "chg_1d": -0.71,
+  "price": 62.15,
+  "chg_1d": 1.69,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SYK": {
   "name": "Stryker",
-  "price": 334.27,
-  "chg_1d": 0.41,
+  "price": 326.8,
+  "chg_1d": -2.23,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MCK": {
   "name": "McKesson",
-  "price": 1075.66,
-  "chg_1d": -0.15,
+  "price": 1076.64,
+  "chg_1d": 0.09,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "GOOG": {
   "name": "Alphabet",
-  "price": 272.44,
-  "chg_1d": 0.54,
+  "price": 291.78,
+  "chg_1d": 7.1,
   "currency": "USD",
   "market": "us",
   "sector": "电讯媒体",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "VZ": {
   "name": "Verizon Communications",
-  "price": 47.54,
-  "chg_1d": 0.55,
+  "price": 47.25,
+  "chg_1d": -0.61,
   "currency": "USD",
   "market": "us",
   "sector": "电讯媒体",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "TMUS": {
   "name": "T-Mobile US,",
-  "price": 170.19,
-  "chg_1d": 2.37,
-  "currency": "USD",
-  "market": "us",
-  "sector": "电讯媒体",
-  "date": "2026-11-27"
- },
- "T": {
-  "name": "At&T",
-  "price": 23.21,
-  "chg_1d": 1.04,
-  "currency": "USD",
-  "market": "us",
-  "sector": "电讯媒体",
-  "date": "2026-11-27"
- },
- "SPOT": {
-  "name": "Spotify Technology S.A.",
-  "price": 620.38,
-  "chg_1d": 0.64,
-  "currency": "USD",
-  "market": "us",
-  "sector": "电讯媒体",
-  "date": "2026-11-27"
- },
- "APP": {
-  "name": "Applovin",
-  "price": 399.21,
-  "chg_1d": 5.35,
-  "currency": "USD",
-  "market": "us",
-  "sector": "电讯媒体",
-  "date": "2026-11-27"
- },
- "PM": {
-  "name": "Philip Morris International Inc",
-  "price": 187.8,
-  "chg_1d": 1.89,
-  "currency": "USD",
-  "market": "us",
-  "sector": "必需消费",
-  "date": "2026-11-27"
- },
- "BUD": {
-  "name": "Anheuser-Busch Inbev SA Sponsor",
-  "price": 78.46,
-  "chg_1d": -1.9,
-  "currency": "USD",
-  "market": "us",
-  "sector": "必需消费",
-  "date": "2026-11-27"
- },
- "UL": {
-  "name": "Unilever PLC",
-  "price": 66.42,
+  "price": 169.1,
   "chg_1d": -0.64,
   "currency": "USD",
   "market": "us",
+  "sector": "电讯媒体",
+  "date": "2026-11-30"
+ },
+ "T": {
+  "name": "At&T",
+  "price": 23.1,
+  "chg_1d": -0.47,
+  "currency": "USD",
+  "market": "us",
+  "sector": "电讯媒体",
+  "date": "2026-11-30"
+ },
+ "SPOT": {
+  "name": "Spotify Technology S.A.",
+  "price": 622.55,
+  "chg_1d": 0.35,
+  "currency": "USD",
+  "market": "us",
+  "sector": "电讯媒体",
+  "date": "2026-11-30"
+ },
+ "APP": {
+  "name": "Applovin",
+  "price": 408.9,
+  "chg_1d": 2.43,
+  "currency": "USD",
+  "market": "us",
+  "sector": "电讯媒体",
+  "date": "2026-11-30"
+ },
+ "PM": {
+  "name": "Philip Morris International Inc",
+  "price": 182.96,
+  "chg_1d": -2.58,
+  "currency": "USD",
+  "market": "us",
   "sector": "必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
+ },
+ "BUD": {
+  "name": "Anheuser-Busch Inbev SA Sponsor",
+  "price": 77.46,
+  "chg_1d": -1.27,
+  "currency": "USD",
+  "market": "us",
+  "sector": "必需消费",
+  "date": "2026-11-30"
+ },
+ "UL": {
+  "name": "Unilever PLC",
+  "price": 65.27,
+  "chg_1d": -1.73,
+  "currency": "USD",
+  "market": "us",
+  "sector": "必需消费",
+  "date": "2026-11-30"
  },
  "BTI": {
   "name": "British American Tobacco  Indus",
-  "price": 60.4,
-  "chg_1d": -0.05,
+  "price": 60.51,
+  "chg_1d": 0.18,
   "currency": "USD",
   "market": "us",
   "sector": "必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "MO": {
   "name": "Altria Group,",
-  "price": 76.89,
-  "chg_1d": 0.8,
+  "price": 76.43,
+  "chg_1d": -0.6,
   "currency": "USD",
   "market": "us",
   "sector": "必需消费",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SPCX": {
   "name": "Space Exploration Technologies",
-  "price": 133.59,
-  "chg_1d": 4.83,
+  "price": 137.92,
+  "chg_1d": 3.24,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "GE": {
   "name": "GE Aerospace",
-  "price": 323.94,
-  "chg_1d": 2.2,
+  "price": 331.7,
+  "chg_1d": 2.4,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "RTX": {
   "name": "Rtx",
-  "price": 198.48,
-  "chg_1d": 1.17,
+  "price": 199.02,
+  "chg_1d": 0.27,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CAT": {
   "name": "Caterpillar,",
-  "price": 561.74,
-  "chg_1d": 3.32,
+  "price": 572.28,
+  "chg_1d": 1.88,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "GEV": {
   "name": "GE Vernova",
-  "price": 735.31,
-  "chg_1d": 2.84,
+  "price": 776.26,
+  "chg_1d": 5.57,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "DE": {
   "name": "Deere & Company",
-  "price": 654.24,
-  "chg_1d": 2.06,
+  "price": 658.96,
+  "chg_1d": 0.72,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "UNP": {
   "name": "Union Pacific",
-  "price": 297.89,
-  "chg_1d": -0.16,
+  "price": 299.06,
+  "chg_1d": 0.39,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ETN": {
   "name": "Eaton",
-  "price": 325.92,
-  "chg_1d": 2.55,
+  "price": 330.46,
+  "chg_1d": 1.39,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "LMT": {
   "name": "Lockheed Martin",
-  "price": 605.88,
-  "chg_1d": 1.11,
+  "price": 610.65,
+  "chg_1d": 0.79,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PH": {
   "name": "Parker-Hannifin",
-  "price": 912.36,
-  "chg_1d": 1.61,
+  "price": 930.88,
+  "chg_1d": 2.03,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "VRT": {
   "name": "Vertiv",
-  "price": 178.71,
-  "chg_1d": 3.08,
+  "price": 187.74,
+  "chg_1d": 5.05,
   "currency": "USD",
   "market": "us",
   "sector": "工业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SHEL": {
   "name": "Shell PLC",
-  "price": 95.47,
-  "chg_1d": 1.42,
+  "price": 95.8,
+  "chg_1d": 0.35,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "TTE": {
   "name": "TotalEnergies SE",
-  "price": 85.83,
-  "chg_1d": 0.28,
+  "price": 86.15,
+  "chg_1d": 0.37,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "COP": {
   "name": "ConocoPhillips",
-  "price": 136.8,
-  "chg_1d": 1.32,
+  "price": 138.48,
+  "chg_1d": 1.23,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BP": {
   "name": "BP p.l.c.",
-  "price": 43.25,
-  "chg_1d": 0.58,
+  "price": 43.58,
+  "chg_1d": 0.76,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "EOG": {
   "name": "EOG Resources",
-  "price": 148.7,
-  "chg_1d": 0.26,
+  "price": 151.52,
+  "chg_1d": 1.9,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SLB": {
   "name": "SLB",
-  "price": 49.62,
-  "chg_1d": 2.27,
+  "price": 49.42,
+  "chg_1d": -0.4,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PBR": {
   "name": "Petroleo Brasileiro S.A. Petrob",
@@ -4780,39 +4780,39 @@
  },
  "OXY": {
   "name": "Occidental",
-  "price": 54.17,
-  "chg_1d": 0.41,
+  "price": 55.13,
+  "chg_1d": 1.77,
   "currency": "USD",
   "market": "us",
   "sector": "能源",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "LIN": {
   "name": "Linde plc",
-  "price": 532.61,
-  "chg_1d": 1.52,
+  "price": 530.34,
+  "chg_1d": -0.43,
   "currency": "USD",
   "market": "us",
   "sector": "原材料",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "BHP": {
   "name": "BHP Group Limited",
-  "price": 73.66,
-  "chg_1d": 4.08,
+  "price": 73.23,
+  "chg_1d": -0.58,
   "currency": "USD",
   "market": "us",
   "sector": "原材料",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SCCO": {
   "name": "Southern Copper",
-  "price": 146.99,
-  "chg_1d": 4.26,
+  "price": 145.75,
+  "chg_1d": -0.84,
   "currency": "USD",
   "market": "us",
   "sector": "原材料",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NEM": {
   "name": "Newmont",
@@ -4825,165 +4825,165 @@
  },
  "RIO": {
   "name": "Rio Tinto Plc",
-  "price": 76.47,
-  "chg_1d": 2.53,
+  "price": 77.29,
+  "chg_1d": 1.07,
   "currency": "USD",
   "market": "us",
   "sector": "原材料",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "ALB": {
   "name": "Albemarle",
-  "price": 82.93,
-  "chg_1d": 1.75,
+  "price": 82.45,
+  "chg_1d": -0.58,
   "currency": "USD",
   "market": "us",
   "sector": "原材料",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "WELL": {
   "name": "Welltower",
-  "price": 249.69,
-  "chg_1d": 1.43,
+  "price": 245.35,
+  "chg_1d": -1.74,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PLD": {
   "name": "Prologis",
-  "price": 126.95,
-  "chg_1d": -0.06,
+  "price": 126.68,
+  "chg_1d": -0.21,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "EQIX": {
   "name": "Equinix",
-  "price": 984.87,
-  "chg_1d": 0.68,
+  "price": 983.3,
+  "chg_1d": -0.16,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "AMT": {
   "name": "American Tower",
-  "price": 184.93,
-  "chg_1d": 0.18,
+  "price": 184.57,
+  "chg_1d": -0.19,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SPG": {
   "name": "Simon Property",
-  "price": 235.27,
-  "chg_1d": 0.55,
+  "price": 233.24,
+  "chg_1d": -0.86,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "DLR": {
   "name": "Digital Realty",
-  "price": 167.16,
-  "chg_1d": 0.44,
+  "price": 164.08,
+  "chg_1d": -1.84,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "PSA": {
   "name": "Public Storage",
-  "price": 338.2,
-  "chg_1d": 0.07,
+  "price": 333.15,
+  "chg_1d": -1.49,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "O": {
   "name": "Realty Income",
-  "price": 60.51,
-  "chg_1d": 0.43,
+  "price": 59.62,
+  "chg_1d": -1.47,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "VICI": {
   "name": "VICI Properties",
-  "price": 25.12,
-  "chg_1d": 0.0,
+  "price": 24.59,
+  "chg_1d": -2.11,
   "currency": "USD",
   "market": "us",
   "sector": "房地产",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NEE": {
   "name": "NextEra Energy",
-  "price": 84.95,
-  "chg_1d": -0.54,
+  "price": 85.0,
+  "chg_1d": 0.06,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SO": {
   "name": "Southern Co",
-  "price": 95.04,
-  "chg_1d": 0.04,
+  "price": 94.4,
+  "chg_1d": -0.67,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "DUK": {
   "name": "Duke Energy",
-  "price": 131.91,
-  "chg_1d": 0.01,
+  "price": 130.88,
+  "chg_1d": -0.78,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CEG": {
   "name": "Constellation Energy",
-  "price": 238.1,
-  "chg_1d": 1.2,
+  "price": 239.7,
+  "chg_1d": 0.67,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "VST": {
   "name": "Vistra",
-  "price": 122.65,
-  "chg_1d": 1.1,
+  "price": 126.87,
+  "chg_1d": 3.44,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "NRG": {
   "name": "NRG Energy",
-  "price": 93.83,
-  "chg_1d": 2.06,
+  "price": 96.1,
+  "chg_1d": 2.42,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "TLN": {
   "name": "Talen Energy",
-  "price": 359.64,
-  "chg_1d": 2.28,
+  "price": 372.4,
+  "chg_1d": 3.55,
   "currency": "USD",
   "market": "us",
   "sector": "公用事业",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "6139.KL": {
   "name": "Takaful",
@@ -5050,21 +5050,21 @@
  },
  "MFG": {
   "name": "Mizuho Financial Group, Inc. Sp",
-  "price": 9.64,
-  "chg_1d": 3.66,
+  "price": 9.86,
+  "chg_1d": 2.28,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "SNY": {
   "name": "Sanofi",
-  "price": 53.34,
-  "chg_1d": -1.93,
+  "price": 53.71,
+  "chg_1d": 0.69,
   "currency": "USD",
   "market": "us",
   "sector": "医疗保健",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "3379.KL": {
   "name": "Insas",
@@ -5086,20 +5086,20 @@
  },
  "STX": {
   "name": "Seagate Technology Holdings PLC",
-  "price": 509.66,
-  "chg_1d": 7.9,
+  "price": 563.59,
+  "chg_1d": 10.58,
   "currency": "USD",
   "market": "us",
   "sector": "科技",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  },
  "CME": {
   "name": "CME Group",
-  "price": 313.1,
-  "chg_1d": 0.44,
+  "price": 317.17,
+  "chg_1d": 1.3,
   "currency": "USD",
   "market": "us",
   "sector": "金融",
-  "date": "2026-11-27"
+  "date": "2026-11-30"
  }
 }
