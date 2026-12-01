@@ -40,6 +40,9 @@ PROVIDERS = {
                "key_env": "ANTHROPIC_API_KEY", "model": "claude-haiku-5-5"},
 }
 
+# GitHub Secrets 贴 key 时常不小心多了换行 / 空格：会让连线失败（显示 "Connection error."），先清掉
+for _k in [k for k in os.environ if k.endswith("_API_KEY") or k in ("AI_PROVIDER", "AI_MODEL")]:
+    os.environ[_k] = os.environ[_k].strip()
 PROVIDER = (os.getenv("AI_PROVIDER") or "groq").strip().lower()
 if PROVIDER not in PROVIDERS:
     raise SystemExit(f"AI_PROVIDER 只能是：{', '.join(PROVIDERS)}")

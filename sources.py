@@ -34,17 +34,19 @@ SOURCES = [
     {"name": "FMT", "rss": ["https://www.freemalaysiatoday.com/category/business/feed/",
                             "https://cms.freemalaysiatoday.com/category/business/feed/"], "lang": "en", "kind": "biz"},
     {"name": "Business Today", "rss": ["https://www.businesstoday.com.my/feed/"], "lang": "en", "kind": "biz"},
-    {"name": "The Malaysian Reserve", "rss": ["https://themalaysianreserve.com/feed/"], "lang": "en", "kind": "biz"},
+    {"name": "The Malaysian Reserve", "site": "themalaysianreserve.com", "lang": "en", "kind": "biz"},   # RSS 挡 GitHub（403）
     {"name": "Bernama", "rss": ["https://www.bernama.com/en/rssfeed.php"], "lang": "en", "kind": "all"},
     {"name": "The Star", "site": "thestar.com.my/business", "lang": "en", "kind": "biz"},
     {"name": "The Edge", "site": "theedgemalaysia.com", "lang": "en", "kind": "biz"},
     {"name": "NST", "site": "nst.com.my/business", "lang": "en", "kind": "biz"},
-    {"name": "星洲日报", "site": "sinchew.com.my", "lang": "zh", "kind": "biz", "q": "股 OR 财经 OR 令吉 OR 马股"},
-    {"name": "南洋商报", "site": "enanyang.my", "lang": "zh", "kind": "biz", "q": "股 OR 财经 OR 令吉 OR 马股"},
-    {"name": "东方日报", "site": "orientaldaily.com.my", "lang": "zh", "kind": "biz", "q": "股 OR 财经 OR 令吉"},
-    {"name": "中国报", "site": "chinapress.com.my", "lang": "zh", "kind": "biz", "q": "股 OR 财经 OR 令吉"},
+    {"name": "星洲日报", "site": "sinchew.com.my", "lang": "zh", "kind": "biz"},
+    {"name": "南洋商报", "site": "enanyang.my", "lang": "zh", "kind": "biz"},
+    {"name": "东方日报", "site": "orientaldaily.com.my", "lang": "zh", "kind": "biz"},
+    {"name": "中国报", "site": "chinapress.com.my", "lang": "zh", "kind": "biz"},
 ]
-GOOGLE_LANG = {"en": ("en-MY", "MY", "MY:en"), "zh": ("zh-CN", "MY", "MY:zh-Hans"), "ms": ("ms-MY", "MY", "MY:ms")}
+GOOGLE_LANG = {"en": [("en-MY", "MY", "MY:en")],
+               "zh": [("zh-CN", "MY", "MY:zh-Hans"), ("zh-TW", "TW", "TW:zh-Hant"), ("en-MY", "MY", "MY:en")],
+               "ms": [("ms-MY", "MY", "MY:ms"), ("en-MY", "MY", "MY:en")]}
 
 _POOL: tuple[float, list[dict], dict] | None = None     # (时间, 新闻, 每个来源的状况)
 POOL_TTL = 30 * 60
@@ -112,13 +114,16 @@ def fetch_source(s: dict, hours: int = 48) -> list[dict]:
             except Exception as e:
                 err = e
         raise RuntimeError(str(err)[:120])
-    hl, gl, ceid = GOOGLE_LANG[s["lang"]]
     days = max(1, round(hours / 24))
     q = f"site:{s['site']}" + (f" ({s['q']})" if s.get("q") else "")
-    url = f"https://news.google.com/rss/search?q={quote(q)}+when:{days}d&hl={hl}&gl={gl}&ceid={quote(ceid)}"
-    r = requests.get(url, headers=UA, timeout=20)
-    r.raise_for_status()
-    items = parse(r.content, s["name"], s["lang"])
+    items = []
+    for hl, gl, ceid in GOOGLE_LANG[s["lang"]]:        # 有的网站在某个语言版本搜不到：换下一个试
+        url = f"https://news.google.com/rss/search?q={quote(q)}+when:{days}d&hl={hl}&gl={gl}&ceid={quote(ceid)}"
+        r = requests.get(url, headers=UA, timeout=20)
+        r.raise_for_status()
+        items = parse(r.content, s["name"], s["lang"])
+        if items:
+            break
     for it in items:
         it["source"] = s["name"]
     return items

@@ -559,7 +559,7 @@ def macro_headlines(markets: set[str], seen: dict, max_items: int = 30) -> list[
         if key == "bursa":                          # 马来西亚报馆的财经 / 综合新闻（宏观：OPR、令吉、预算…）
             try:
                 import sources
-                items += [dict(x) for x in sources.pool()[0]]
+                items += [dict(x) for x in sources.pool()[0] if x.get("lang") == "en"]   # 中文报章是综合新闻，只拿来配对公司
             except Exception as e:
                 print("  直接新闻来源失败：", e)
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
