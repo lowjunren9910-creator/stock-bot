@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:05 UTC",
+ "updated": "2026-12-01 10:09 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
@@ -34,12 +34,12 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 83,
+   "n": 77,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 87,
+   "n": 86,
    "how": "Google 新闻"
   },
   "星洲日报": {
