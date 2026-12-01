@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-01 10:05 UTC",
+ "sources": {
+  "Malay Mail": {
+   "ok": true,
+   "n": 28,
+   "how": "RSS"
+  },
+  "FMT": {
+   "ok": true,
+   "n": 38,
+   "how": "RSS"
+  },
+  "Business Today": {
+   "ok": true,
+   "n": 20,
+   "how": "RSS"
+  },
+  "The Malaysian Reserve": {
+   "ok": false,
+   "n": 0,
+   "error": "403 Client Error: Forbidden for url: https://themalaysianreserve.com/feed/",
+   "how": "RSS"
+  },
+  "Bernama": {
+   "ok": true,
+   "n": 10,
+   "how": "RSS"
+  },
+  "The Star": {
+   "ok": true,
+   "n": 100,
+   "how": "Google 新闻"
+  },
+  "The Edge": {
+   "ok": true,
+   "n": 83,
+   "how": "Google 新闻"
+  },
+  "NST": {
+   "ok": true,
+   "n": 87,
+   "how": "Google 新闻"
+  },
+  "星洲日报": {
+   "ok": true,
+   "n": 0,
+   "how": "Google 新闻"
+  },
+  "南洋商报": {
+   "ok": true,
+   "n": 0,
+   "how": "Google 新闻"
+  },
+  "东方日报": {
+   "ok": true,
+   "n": 0,
+   "how": "Google 新闻"
+  },
+  "中国报": {
+   "ok": true,
+   "n": 0,
+   "how": "Google 新闻"
+  }
+ }
+}
