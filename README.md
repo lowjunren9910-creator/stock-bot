@@ -537,3 +537,10 @@ AI 分两段写（每段都在免费额度的上限内）：
 走势图（1 个月 / 3 个月 / 6 个月 / 1 年）、基本资料、上榜原因、接下来的业绩 / 除权日、相关新闻，
 以及「🤖 AI 分析」「🏢 认识公司」按钮（打开网站；第一次会请你填网站网址）。手机的返回键会回到原本的列表。
 走势图的资料：板块报告每天收市后顺便存进 `reports/history/<市场>.json`。
+
+### 📡 新闻来源（马来西亚报馆直接来）
+除了 Google 新闻和 Yahoo，新闻追踪也直接读这些报馆的最新财经新闻（`sources.py`，要加减改 `SOURCES`）：
+- 有 RSS：Malay Mail、FMT、Business Today、The Malaysian Reserve、Bernama
+- 用 Google 新闻 `site:` 拿最新：The Star、The Edge、NST、星洲日报、南洋商报、东方日报、中国报
+- 中文报章：系统会问一次 AI 公司常用的中文名（存在 `reports/news/zh_names.json`，可以自己改），也会认「（GAMUDA，5398，…）」这种写法
+- 哪个来源能用、抓到几条：`reports/news/sources.json`，网站和手机 app 的新闻页最下面会显示

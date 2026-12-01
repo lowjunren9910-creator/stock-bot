@@ -1877,6 +1877,9 @@ def page_news():
                    + "　·　加减公司：Telegram 发 /follow 代码 或 /unfollow 代码")
         if r.get("note"):
             st.caption(r["note"])
+        if r.get("sources"):
+            import sources as SRC
+            st.caption("📡 " + SRC.summary(r["sources"]) + "（括号 = 最近 48 小时抓到几条）")
 
     with st.expander("🔍 现在就查某只股票的新闻（不在追踪名单也可以）", expanded=bool(st.session_state.get("news_query"))):
         with st.form("news_search"):

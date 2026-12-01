@@ -316,6 +316,11 @@ def mentions(item: dict, c: dict) -> bool:
         return False
     if item.get("via") == "yahoo":                 # Yahoo 的新闻本来就是按股票代码分好的
         return True
+    code = c["ticker"].split(".")[0]
+    if item.get("lang") == "zh" and c["market"] == "bursa" and code.isdigit():
+        # 中文报章常写「金务大（GAMUDA，5398，主板建筑股）」：有代码就算
+        if re.search(rf"[（(，,、\s]{code}[）)，,、\s]", text):
+            return True
     if any(_has(text, k) for k in c.get("strong", [])):
         return True
     if any(_has(text, k) for k in c.get("weak", [])):
@@ -349,6 +354,12 @@ def gather(c: dict, seen: dict, max_hours: int | None = None, when: str = "2d") 
     if zh:                                          # 有写中文关键字：也看中文新闻（星洲、南洋…）
         items += google_news(" OR ".join(f'"{k}"' for k in zh), *ZH_REGION[c["market"]], when)
     items += yahoo_news(c["ticker"])
+    if c["market"] == "bursa":                      # 马来西亚报馆直接来的新闻（The Star、The Edge、星洲…）
+        try:
+            import sources
+            items += [dict(x) for x in sources.pool()[0] if x.get("kind") == "biz"]
+        except Exception as e:
+            print("  直接新闻来源失败：", e)
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=max_hours or MAX_AGE_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out, here = [], set()
     for it in sorted(items, key=lambda x: x["published"], reverse=True):
@@ -545,6 +556,12 @@ def macro_headlines(markets: set[str], seen: dict, max_items: int = 30) -> list[
             items += google_news(q, hl, gl, ceid)
         if key in TOPIC_FEEDS:
             items += _feed(TOPIC_FEEDS[key])
+        if key == "bursa":                          # 马来西亚报馆的财经 / 综合新闻（宏观：OPR、令吉、预算…）
+            try:
+                import sources
+                items += [dict(x) for x in sources.pool()[0]]
+            except Exception as e:
+                print("  直接新闻来源失败：", e)
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out, here = [], set()
     for it in sorted(items, key=lambda x: x["published"], reverse=True):
@@ -642,6 +659,19 @@ def run(push: bool = True) -> dict:
         print("❌❌ AI 没有设置好，这次不分析新闻：", ai_err)
         print("   → 到 GitHub 仓库 Settings → Secrets and variables → Actions，确认有 GROQ_API_KEY（和 AI_PROVIDER）")
     new_events, ai_used = [], 0
+    import sources
+    src_health = {}
+    if any(c["market"] == "bursa" for c in comps):
+        _, src_health = sources.pool(force=True)
+        sources.save_health(src_health)
+        print("  " + sources.summary(src_health))
+        if not ai_err:                                 # 中文报章用中文名：没写中文关键字的公司，自动补上
+            zh = sources.zh_names(comps)
+            for c in comps:
+                n = zh.get(c["ticker"])
+                if n and not any(re.search(r"[\u4e00-\u9fff]", k) for k in c["keywords"]):
+                    c["strong"] = sorted(set(c["strong"]) | {n})
+                    c["keywords"] = sorted(set(c["keywords"]) | {n})
     for c in (comps if not ai_err else []):
         items = gather(c, seen)
         if not items:
@@ -699,6 +729,7 @@ def run(push: bool = True) -> dict:
            "followed": load_follow(),
            "events": events[:300],
            "note": "AI 只看了新闻标题和摘要，重要新闻请点链接看原文。影响判断仅供参考，不构成投资建议。",
+           "sources": src_health or _load(DIR / "sources.json", {}).get("sources", {}),
            "ai_error": (f"GitHub 自动任务没有 AI key，新闻没有被分析：{ai_err} 请到 GitHub 仓库 Settings → Secrets and variables → "
                         "Actions 加上 GROQ_API_KEY（和网站用的同一把）。") if ai_err else None}
     try:                                             # 每则新闻配一张图（手机 App 直接用）

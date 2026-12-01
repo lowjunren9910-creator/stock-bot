@@ -764,6 +764,12 @@ async function renderCalendar() {
     <p class="foot">日期来自 Yahoo；「预计」= 还没正式宣布（马股按 Bursa 规定显示最迟日期）。<br>你关注的公司明天除权、今天 / 明天公布业绩，会发 Telegram 提醒。Telegram 发 /calendar 也可以查。</p>`;
 }
 
+function srcLine(src) {
+  const ok = Object.entries(src).filter(([, v]) => v.ok).map(([k, v]) => `${esc(k)}（${v.n}）`);
+  const bad = Object.entries(src).filter(([, v]) => !v.ok).map(([k]) => esc(k));
+  return `📡 新闻来源：${ok.join("、") || "暂时都抓不到"}${bad.length ? `　·　暂时抓不到：${bad.join("、")}` : ""}`;
+}
+
 async function renderNews() {
   const r = await getJSON("news/feed.json").catch(() => null);
   setBand("新闻追踪", r ? `<div class="stamp">追踪 ${r.companies.length} 家公司　更新 ${esc(r.updated)}</div>` : "", false);
@@ -780,7 +786,7 @@ async function renderNews() {
     <p class="lede">${state.newsAll ? "显示全部新闻。" : "只显示重要性 3 星以上。"}
       <button class="linkbtn" data-act="newsall">${state.newsAll ? "只看重要的" : "显示全部"}</button></p>
     ${evs.length ? newsLead(evs) : `<p class="muted">没有符合的新闻。</p>`}
-    <p class="foot">${esc(r.note)}<br>想追踪别的公司：Telegram 发 /follow 代码（例如 /follow GAMUDA），不要了就 /unfollow。</p>`;
+    <p class="foot">${esc(r.note)}<br>${r.sources ? srcLine(r.sources) + "<br>" : ""}想追踪别的公司：Telegram 发 /follow 代码（例如 /follow GAMUDA），不要了就 /unfollow。</p>`;
 }
 
 async function renderMine() {
