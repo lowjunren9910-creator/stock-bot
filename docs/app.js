@@ -74,11 +74,8 @@ function cmpButton(ticker) {
 }
 
 function actionButtons(ticker) {
-  const st = webLink("stock", ticker);
-  if (!st) return `<div class="actions">${cmpButton(ticker)}</div>
-    <p class="muted">在「更多 → 设定」填上网站网址，就能从这里打开这只股票的完整页面（走势、资料、AI 分析、新闻）。</p>`;
   return `<div class="actions wrap">
-    <a class="btn" href="${st}" target="_blank" rel="noopener">📈 走势 · 资料 · AI 分析</a>
+    <button class="btn" data-stock="${esc(ticker)}">📈 打开这只股票</button>
     ${cmpButton(ticker)}</div>`;
 }
 
@@ -129,19 +126,24 @@ function emptyView(title, text) {
   return `<div class="empty"><b>${esc(title)}</b>${esc(text)}</div>`;
 }
 
+// 列表里每只股票：按一下就打开 app 里的股票页面（quarterly 等要展开细节的，传 expand: true）
+const CTX = {};   // 股票页面用：从哪个列表点进来、当时的数据
 function stockRow(x, opts = {}) {
   const cur = x.currency || opts.currency;
   const chg = opts.chg ?? x.change_pct ?? x.ret_1m;
   const tags = (x.tags || x.reasons || []).slice(0, 4);
   const stats = opts.stats ? opts.stats(x) : [];
   const chips = opts.chips ?? tags.map(t => `<span class="tag">${esc(t)}</span>`).join("");
-  return `<details>
-    <summary><div class="row-main">
+  CTX[x.ticker] = { name: x.name, price: x.price, chg, cur, chips, stats, from: $("#title").textContent };
+  const main = `<div class="row-main">
       <span class="rank">${opts.rank ?? ""}</span>
       <span class="name">${esc(x.name)}<small>${esc(x.ticker)}</small></span>
       <span class="px">${x.price != null ? `<span class="p">${curSym[cur] || ""} ${num(x.price, cur)}</span><br>` : ""}
         <span class="pill ${sign(chg)}">${pct(chg)}</span></span>
-    </div>${chips ? `<div class="tags">${chips}</div>` : ""}</summary>
+    </div>${chips ? `<div class="tags">${chips}</div>` : ""}`;
+  if (!opts.expand) return `<button class="srow" data-stock="${esc(x.ticker)}" aria-label="打开 ${esc(x.name)}">${main}<span class="go" aria-hidden="true">›</span></button>`;
+  return `<details>
+    <summary>${main}</summary>
     <div class="more">
       ${stats.length ? `<div class="stats">${stats.map(([k, v]) => `<div>${esc(k)}<b>${v}</b></div>`).join("")}</div>` : ""}
       ${actionButtons(x.ticker)}
@@ -545,6 +547,7 @@ async function renderQuarterly() {
   const items = r.recent.map(t => r.items[t]).filter(Boolean).filter(test);
   const cur = r.currency;
   const row = x => stockRow({ ...x, price: null, currency: cur }, {
+    expand: true,
     chg: x.net_yoy,
     chips: `<span class="tag q-${esc(x.verdict)}">${esc(x.icon)} ${esc(x.verdict)}</span>
             <span class="tag">${esc(x.period)}</span>${x.found && x.found >= cut ? `<span class="tag gold">新</span>` : ""}
@@ -940,6 +943,99 @@ async function renderMoreRouter() {
 }
 
 // ---------------------------------------------------------------------------
+// 股票页面（app 里面直接看，不用开网站）：走势图、基本资料、上榜原因、新闻、公告、去网站看 AI 分析
+// ---------------------------------------------------------------------------
+const mktOf = t => t.endsWith(".KL") ? "bursa" : t.endsWith(".JK") ? "idx" : "us";
+const SPER = { "1m": ["1个月", 22], "3m": ["3个月", 66], "6m": ["6个月", 130], "1y": ["1年", 260] };
+
+function priceChart(dates, closes, per, cur) {
+  const n = SPER[per][1];
+  const ds = dates.slice(-n), cs = closes.slice(-n);
+  const pts = cs.map((v, i) => [i, v]).filter(([, v]) => v != null);
+  if (pts.length < 2) return `<p class="muted">走势资料不足。</p>`;
+  const W = 340, H = 160, pad = 8;
+  const vals = pts.map(([, v]) => v), lo = Math.min(...vals), hi = Math.max(...vals);
+  const X = i => pad + i / (cs.length - 1) * (W - 2 * pad), Y = v => H - pad - (v - lo) / (hi - lo || 1) * (H - 2 * pad);
+  const line = pts.map(([i, v]) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
+  const first = vals[0], last = vals[vals.length - 1], ch = (last / first - 1) * 100;
+  const cls = ch >= 0 ? "up" : "down";
+  const area = `${X(pts[0][0]).toFixed(1)},${H} ${line} ${X(pts[pts.length - 1][0]).toFixed(1)},${H}`;
+  return `<div class="pchart">
+    <div class="pc-head"><span class="pill ${cls}">${pct(ch)}</span><small>${esc(SPER[per][0])}　${day(ds[0])} → ${day(ds[ds.length - 1])}</small></div>
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="股价走势 ${esc(SPER[per][0])}">
+      <polygon points="${area}" class="pc-area ${cls}"/><polyline points="${line}" class="pc-line ${cls}"/></svg>
+    <div class="pc-foot"><span>最低 <b>${num(lo, cur)}</b></span><span>最高 <b>${num(hi, cur)}</b></span></div></div>`;
+}
+
+async function renderStock() {
+  const t = state.stock;
+  const ctx = CTX[t] || {};
+  const m = mktOf(t);
+  const [info] = await findStocks([t]);
+  const [hist, feed, cal] = await Promise.all([
+    getJSON(`history/${m}.json`).catch(() => null),
+    getJSON("news/feed.json").catch(() => null),
+    getJSON("calendar/events.json").catch(() => null)]);
+  const cur = info.currency || ctx.cur || (m === "bursa" ? "MYR" : m === "idx" ? "IDR" : "USD");
+  const name = info.name || ctx.name || t;
+  const price = info.price ?? ctx.price, chg = info.chg_1d ?? ctx.chg;
+  setBand(name, `<div class="stamp">${esc(t)}　${esc(MARKETS[m])}${info.sector ? "　" + esc(info.sector) : ""}${info.industry ? " · " + esc(info.industry) : ""}</div>
+    <div class="s-price">${price != null ? `<b>${curSym[cur] || ""} ${num(price, cur)}</b>` : ""} <span class="pill ${sign(chg)}">${pct(chg)}</span> <small>今天</small></div>`, false);
+  const back = `<button class="back" data-stock="">‹ 返回${ctx.from ? "「" + esc(ctx.from) + "」" : ""}</button>`;
+
+  // 走势图
+  const per = state.stockPer || "3m";
+  const closes = hist && hist.c && hist.c[t];
+  const chart = closes
+    ? `<div class="switch">${Object.entries(SPER).map(([k, v]) => `<button data-sper="${k}" aria-selected="${k === per}">${v[0]}</button>`).join("")}</div>
+       ${priceChart(hist.dates, closes, per, cur)}`
+    : `<p class="muted">${hist ? "这只股票没有走势资料（不在每日追踪的大中型股里）。" : "走势图明天收市后会有（系统开始存每天的股价）。"}</p>`;
+
+  // 基本资料
+  const f = (v, d = 1, suf = "") => v == null ? "—" : `${Number(v).toFixed(d)}${suf}`;
+  const facts = info.missing ? [] : [
+    ["本益比", f(info.pe)], ["股价净值比", f(info.pb, 2)], ["股息率", f(info.div_yield, 2, "%")],
+    ["ROE", f(info.roe, 1, "%")], ["净利率", f(info.margin, 1, "%")], ["负债权益比", f(info.debt_equity, 0, "%")],
+    ["营收增长", pct(info.rev_growth, 1)], ["盈利增长", pct(info.eps_growth, 1)], ["RSI", f(info.rsi, 0)],
+    ["1 周", pct(info.chg_1w, 1)], ["1 个月", pct(info.chg_1m, 1)], ["3 个月", pct(info.chg_3m, 1)],
+    ["1 年", pct(info.chg_1y, 1)], ["距 50 日均线", pct(info.ma50_gap, 1)], ["距 200 日均线", pct(info.ma200_gap, 1)],
+    ["市值", info.mcap ? `${curSym[cur] || ""}${big(info.mcap)}` : "—"], ["最新季报", info.q || "—"]];
+  const factHTML = facts.length
+    ? `<div class="stats s-facts">${facts.map(([k, v]) => `<div>${esc(k)}<b>${v}</b></div>`).join("")}</div>`
+    : `<p class="muted">这只股票不在每日追踪的大中型股里，没有基本资料。</p>`;
+
+  // 从哪里上榜
+  const why = (ctx.chips || (ctx.stats && ctx.stats.length))
+    ? `<section><h2>上榜原因</h2>${ctx.chips ? `<div class="tags">${ctx.chips}</div>` : ""}
+       ${ctx.stats && ctx.stats.length ? `<div class="stats">${ctx.stats.map(([k, v]) => `<div>${esc(k)}<b>${v}</b></div>`).join("")}</div>` : ""}</section>` : "";
+
+  // 新闻、公告
+  const news = feed ? feed.events.filter(e => (e.tickers || [e.ticker]).includes(t)).slice(0, 5) : [];
+  const today = iso(new Date());
+  const evs = cal ? cal.events.filter(x => x.ticker === t && x.date >= today).slice(0, 4) : [];
+
+  // 去网站：AI 分析
+  const st = webLink("stock", t), co = webLink("company", t);
+  const web = st
+    ? `<div class="actions wrap"><a class="btn" href="${st}" target="_blank" rel="noopener">🤖 AI 分析（网站）</a>
+         <a class="btn ghost" href="${co}" target="_blank" rel="noopener">🏢 认识公司</a>${cmpButton(t)}</div>`
+    : `<form id="cfgweb" class="webset"><p>想看 <b>AI 分析</b>和<b>认识公司</b>，填一次你的网站网址就好：</p>
+         <input name="web" placeholder="https://你的名字.streamlit.app" inputmode="url" required>
+         <button class="btn" type="submit">保存并打开 AI 分析</button></form><div class="actions">${cmpButton(t)}</div>`;
+
+  return `${back}
+    <section>${chart}</section>
+    ${web}
+    ${why}
+    <section><h2>基本资料</h2>${factHTML}</section>
+    ${evs.length ? `<section><h2>📅 接下来</h2><div class="list">${evs.map(x => `<div class="row cal-row">
+        <span class="cal-tag ${x.type === "股息" ? "div" : "ern"}">${x.type === "股息" ? "息" : "绩"}</span>
+        <span class="name">${day(x.date)}<small>${esc(x.title)}</small></span><span class="cal-st${x.status === "预计" ? " est" : ""}">${esc(x.status)}</span></div>`).join("")}</div></section>` : ""}
+    ${news.length ? `<section><h2>📰 相关新闻</h2>${news.map(newsCard).join("")}</section>` : ""}
+    <p class="foot">资料来自每天收市后的自动报告${info.date ? "（" + esc(info.date) + "）" : ""}。仅供学习参考。</p>`;
+}
+
+// ---------------------------------------------------------------------------
 // 切换和事件
 // ---------------------------------------------------------------------------
 const VIEWS = { focus: renderFocus, sectors: renderSectors, radar: renderRadar, mine: renderMine, more: renderMoreRouter };
@@ -958,7 +1054,7 @@ async function render(force) {
   btn.classList.add("spin");
   try {
     if (force) await loadIndex(true);
-    $("#view").innerHTML = await VIEWS[state.tab]() + cmpBar();
+    $("#view").innerHTML = (state.stock ? await renderStock() : await VIEWS[state.tab]()) + cmpBar();
   } catch (e) {
     const noRepo = String(e.message) === "no-repo";
     setBand($("#title").textContent, "", false);
@@ -974,7 +1070,13 @@ async function render(force) {
 document.addEventListener("click", e => {
   const t = e.target.closest("button, a");
   if (!t) return;
+  if (t.dataset.stock !== undefined) {
+    if (t.dataset.stock) { openStock(t.dataset.stock); } else { history.back(); }
+    return;
+  }
+  if (t.dataset.sper) { state.stockPer = t.dataset.sper; render(); return; }
   if (t.dataset.tab) {
+    if (state.stock) { state.stock = null; history.replaceState(null, ""); }
     if (t.dataset.tab === state.tab) { state.sector = null; state.sub = null; }   // 再按一次 = 回到这一页的首页
     state.tab = t.dataset.tab; store.set("tab", state.tab); window.scrollTo(0, 0); render();
   }
@@ -1023,8 +1125,32 @@ document.addEventListener("click", e => {
   else if (t.id === "refresh") render(true);
 });
 
+// 打开股票页面：记录在浏览器历史里，手机的「返回」键会回到原本的列表（和原本的位置）
+function openStock(t) {
+  if (!state.stock) state.scrollBack = window.scrollY;
+  state.stock = t;
+  history.pushState({ stock: t }, "");
+  window.scrollTo(0, 0);
+  render();
+}
+window.addEventListener("popstate", e => {
+  const t = e.state && e.state.stock;
+  const y = state.scrollBack || 0;
+  state.stock = t || null;
+  render().then(() => { if (!t) window.scrollTo(0, y); });
+});
+
 document.addEventListener("submit", e => {
   e.preventDefault();
+  if (e.target.id === "cfgweb") {
+    let web = String(new FormData(e.target).get("web") || "").trim();
+    if (web && !/^https?:\/\//.test(web)) web = "https://" + web;
+    const s = { ...store.get("settings", {}), web };
+    store.set("settings", s); Object.assign(CFG, s);
+    window.open(webLink("stock", state.stock), "_blank", "noopener");
+    render();
+    return;
+  }
   if (e.target.id === "sform") showResult(e.target.q.value);
   if (e.target.id === "cform") {
     const text = String(new FormData(e.target).get("t") || "");
@@ -1063,7 +1189,7 @@ document.addEventListener("visibilitychange", () => {
 });
 
 // App 版本：每次更新功能都会改这个号码（「更多 → 设定」看得到）
-const APP_VERSION = "v12 · 2026-11-24";
+const APP_VERSION = "v13 · 2026-12-01";
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(reg => {
     // 每次回到 app 都检查有没有新版本

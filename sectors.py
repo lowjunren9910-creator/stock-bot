@@ -186,7 +186,23 @@ def build(market: str, now: datetime | None = None) -> dict:
                 "板块照片来自 Unsplash。",
     }
     update_prices(market, report)
+    save_history(market, closes)
     return report
+
+
+def save_history(market: str, closes) -> None:
+    """每只股票最近一年的收市价 → reports/history/<市场>.json（手机 app 股票页面的走势图用）。"""
+    try:
+        c = closes.tail(260)
+        out = {"market": market, "dates": [d.strftime("%Y-%m-%d") for d in c.index], "c": {}}
+        for t in c.columns:
+            col = c[t]
+            out["c"][t] = [None if v != v else float(f"{v:.4g}") for v in col.tolist()]
+        f = REPORT_DIR / "history" / f"{market}.json"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    except Exception as e:     # 走势图只是附加功能：出错不影响板块报告
+        print("save_history 失败：", e)
 
 
 def update_prices(market: str, report: dict):
