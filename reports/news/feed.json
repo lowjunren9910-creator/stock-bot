@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:09 UTC",
+ "updated": "2026-12-01 10:11 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -7,7 +7,8 @@
    "market": "bursa",
    "keywords": [
     "MAYBANK",
-    "Malayan Banking"
+    "Malayan Banking",
+    "马来亚银行"
    ]
   },
   {
@@ -16,7 +17,8 @@
    "market": "bursa",
    "keywords": [
     "TENAGA",
-    "Tenaga Nasional"
+    "Tenaga Nasional",
+    "国家电力"
    ]
   },
   {
@@ -25,7 +27,8 @@
    "market": "bursa",
    "keywords": [
     "PPB",
-    "PPB Group"
+    "PPB Group",
+    "PPB集团"
    ]
   },
   {
@@ -39,7 +42,191 @@
   }
  ],
  "followed": [],
- "events": [],
+ "events": [
+  {
+   "id": "acd148c18333ba34",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia股价受多重因素驱动：13亿美元阿里巴巴合作、财报发布与监管关注",
+   "analysis": "近期Nvidia公布了与阿里巴巴子公司及其供应商Inspur关联的13亿美元合作协议，同时公布了11月财报并受到美国国会质询，市场媒体对其后市进行多角度预测。",
+   "short_term": {
+    "view": "利好",
+    "why": "合作协议提升营收预期，短期内可能继续推高股价，影响时长数天至数周"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "大额AI算力合作巩固在中国市场份额，长期有望提升业绩和利润"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+     "published": "2026-12-01T08:30:21Z"
+    },
+    {
+     "title": "NVIDIA's November Earnings and NVDAUSDT",
+     "source": "Phemex",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YRExWS1R4NDlXMjZQM3VqWnczN3NtcmJLVHRyOTkwdGtwZGZEa1hUYm1aMWRvTHZ0WmF2WG5Tc1hOclhMaHBUUFZsS213QVctcXoxMmtzWEhVZXByMzZsdTdXVi1fNXRJMWtHTEFn?oc=5",
+     "published": "2026-12-01T08:26:29Z"
+    },
+    {
+     "title": "Nvidia Stock At $153: Can Congress Sink It?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2VTVjRDSml1b25lZTJnMWxUZjZRLU9xbmplR19udGtzdUhibEthZ25jSk83NEgtRmxpQlhzb2lfbmRYdVRUbU9SaE5SQ2pkTzMzN1ZiZ3NzelNrN0FPQXJyb1laTUNWUkQ1d2RYcDBCVnVKRk43dlhBTzN4YWhIU0hBQURSTVJsRGY2RGdtamszNi02TWZrZEpUVlhYZzlzcm4w?oc=5",
+     "published": "2026-12-01T08:23:02Z"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+     "published": "2026-12-01T09:15:13Z"
+    },
+    {
+     "title": "Prediction: This Is Where Nvidia Stock Will Go From Here",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZktmYkRwaWRIWGxIaG5zV1Z3aGFnQnJIakxRYkRFMDZma0xUQzk1dFBMSnlmTjhrLVVlYUZ1RlNhaU1HV3d6VDZFTEZocGZkdjNFazQtdkpTc3lHYmk4YndmVjdDSUVBOG1ncWd6ZUhEaGw5WlRhV09WTEJiXzJBbUwweVMyQUlwaWZZMTVmT3NtVVRZb0l6SlE3cEFZQTh3a1liWEJhQW5razhtT3BpN3NTYmE0NXQxdXlWakpRci13NjJjaDFvcVF6TWN5eDZzMUE0S1pnTkJZZw?oc=5",
+     "published": "2026-12-01T09:19:21Z"
+    },
+    {
+     "title": "Nvidia Stock Still Worth Buying Despite Current Noise -- Market Talk",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcll1d2E2b2NtS3ZNVkx4UnBZQ0haTll4R0RfcTVKMWxwcTJNN2Fob2JOY2pJeHM5WEI0MmlBOFhiYmtYbi15aGVvb2NEMUcyellJSm5fRmpWMU9iMktPT2lNTXNiSWc5bkhRZGNFZm9NVjBCQnFNWVpoendrWHFMZkdNZFhmTVZjbUZ1ZWRLS3ZpMlREakdMMXlQRVdqWGYyUUQ4c3VXcnU4TW1sU3c?oc=5",
+     "published": "2026-12-01T07:57:00Z"
+    },
+    {
+     "title": "Nvidia, Anthropic, Micron, HPE, Analog Devices, Insmed, Dollar Tree, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRTRaZW5hTGIxY0lPci1LcHZIa09rUW9WZDktay0yVG4zMlBVSVdLZy1TN3RjNFdtci1nVk5rb2tuTkVCbS1SQldkNm9EMS1BZ3daRUVDY2c1Zk5XVzR2dWxQR0w?oc=5",
+     "published": "2026-12-01T07:43:11Z"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Nvidia, Anthropic and Marvell Technology",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHNOY2h2d3BpWEo5TjVTNm5zWmNOdWpGS3ZwUnlKOGZGY2tPMmhYWWJyeDZIT0xpckhlTngwQ0hZWDlUcFE5amJxQkVNUnY3X0ozdmhDNEwzZFpDdHVYVVBLNEpkaDJUNUpaa1FsX2FNaGxYNjBhdm1LZEJMdzJneW9GTDIwT09FSllLNnJfWVpqR2ozZzBmd1ZKUGd1eG5KU0dV?oc=5",
+     "published": "2026-12-01T08:05:00Z"
+    }
+   ],
+   "published": "2026-12-01T09:19:21Z",
+   "price": {
+    "price": 152.55,
+    "chg_1d": 1.37,
+    "chg_1w": 21.52,
+    "chg_1m": -28.6
+   },
+   "topic": "合约订单",
+   "img": "https://s.yimg.com/lo/mysterio/api/6ac8d64cf54b045d64cc6fc4641762d8b7a28eea715e7c7b9a7370d308257d91/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F11348ed6-4e38-453d-94e7-55ba64644313",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/6ac8d64cf54b045d64cc6fc4641762d8b7a28eea715e7c7b9a7370d308257d91/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F11348ed6-4e38-453d-94e7-55ba64644313"
+  },
+  {
+   "id": "1800f70868b12872",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Maybank 与 MCMTC 合作支持中型企业",
+   "analysis": "Maybank 与马来西亚中型企业融资平台 MCMTC 达成合作，提供融资及金融服务，帮助中型企业进入全球市场。此举提升 Maybank 在中小企业金融业务的布局。",
+   "short_term": {
+    "view": "利好",
+    "why": "市场可能在数天至数周内对合作消息产生积极反应，股价小幅上扬"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "合作有望扩大 Maybank 的企业金融份额，提升长期盈利能力"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "MCMTC bantu syarikat pertengahan tembusi pasaran global menerusi kerjasama pembiayaan Maybank",
+     "source": "DagangNews",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZEswR3E0YTB6cnZ5TmoxRl8tMkNJNzg2WlljdVlPOTV5eERibEF2OF9ZMmhRdGZYeDYzM2M0V0JCUlRqVUpwTE52MjJjUVR6Y25XWnFWcF9hbmwzbHBDNmgyYnpHa2ZCVkt6QzB4MUtjUGJDY1cwaldUeTZKX21neUVtWVhoRktyVTVrLVFjQWF3ZEpGSFBTVGpDQlV4bUN1cmpUbngyd2UyY3RFTllvMXBvRVlrWUVsZ0FjVDd3WDFiS3FnVjl1VzRKNTAzaElwWVZibWNWZ0VEMExrSHNfamhTNGhVTVU?oc=5",
+     "published": "2026-12-01T02:30:00Z"
+    },
+    {
+     "title": "Maybank, MCMTC perkasa syarikat pertengahan",
+     "source": "Berita Harian",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRnNGV0FHTUhSbkRGWEdfR3VDUk5zV1lXVDdXRFZ1SDZSQ3dBM3lfbDd0TDNrTWFGc2ZHUnUyUXdSbnpZV1hORDFKNnFFWFp5QklUUmNhSU1icEwyTkZacGZ3VWZoLXc1YVVoN3AwMko0cDlhYnJiNjFKSlAwb0FBV1Rkc0hlVG9wRWVlUVVHckxfcFFfX0dqSzM1NDZzeTdlQ0pWN1hkUEfSAagBQVVfeXFMTUZzRldBR01IUm5ERlhHX0d1Q1JOc1dZV1Q3V0RWdUg2UkN3QTN5X2w3dEwza01hRnNmR1J1MlF3Um56WVdYTkQxSjZxRVhaeUJJVFJjYUlNYnBMMk5GWnBmd1VmaC13NWFVaDdwMDJKNHA5YWJyYjYxSkpQMG9BQVdUZHNIZVRvcEVlZVFVR3JMX3BRX19HakszNTQ2c3k3ZUNKVjdYZFBH?oc=5",
+     "published": "2026-12-01T02:23:56Z"
+    },
+    {
+     "title": "Maybank, MCMTC partner to support mid-tier companies",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEtuRnN1a3duYlVvZXhmOTRycFR2T3NpbUJKb1BfcWFsOHNMc3JWVzY2QjZlX0xuUXA1LXZJNFRLU1RxODBiVEFDR180Zjd6QmthUEpNZml5SVBycDl1b3FSWjhJck5BM1l3YURrV1o5TDNzU2huc3NmdjZ0aUpsQ2ZleEpPNnhnY1p4M3p6b2Zhd3o3dDlIbVZZaU5UU1paTC1V?oc=5",
+     "published": "2026-12-01T02:04:47Z"
+    }
+   ],
+   "published": "2026-12-01T02:30:00Z",
+   "price": {
+    "price": 10.36,
+    "chg_1d": 0.0,
+    "chg_1w": 2.17,
+    "chg_1m": 3.39
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "f4a7a972c90a9358",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Tenaga Nasional 与 Google 合作开发清洁能源与 AI 解决方案",
+   "analysis": "Tenaga Nasional 与 Google 签署合作协议，利用清洁能源为其在马来西亚的数据中心供电，并结合人工智能提升能源管理。此举提升了公司在新能源和数字化转型领域的布局。",
+   "short_term": {
+    "view": "利好",
+    "why": "合作消息曝光后可能在数天至数周内推动股价小幅上扬"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "清洁能源与 AI 项目有望带来长期收入增长并提升公司可持续竞争力"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Tenaga Nasional, Google explore clean energy, AI partnership",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrcFZHdmZIR1RyRG9RZUxUckF0RUMwLVdERkVLc05BaV9KaVJ5NDI3VkhvZFZ3ZDIzM3RXdlFXWG5BS3Z5MS14Y19ZeUNDZUNP?oc=5",
+     "published": "2026-11-30T08:31:50Z"
+    },
+    {
+     "title": "TNB, Google teroka bekalan tenaga bersih sokong pusat data di Malaysia",
+     "source": "Berita Harian",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPazMxNGxEbWtmWmx5LXhvS2VvM1NuQ0VKVUZTd2pyczhRQUJxOUxMVzZLbUhicGJ6MUhmdDFPVzZfekR5UEFESVJ5NExIek9ESy14WENrM0VCSDFCZFc4bGRTQm1pZlp6MnYtLVJ6U1BZMFY5Q2pyTzZ5R25YQms5SktoQWJZM3MzWEtPWWlnVVFVTVpsWUJmdzFRclJodWZTX2ZmOHh1a1lDV2lZcllWSHFpZzNJWW1FWjBJNXhwVE7SAcABQVVfeXFMT2szMTRsRG1rZlpseS14b0tlbzNTbkNFSlVGU3dqcnM4UUFCcTlMTFc2S21IYnBiejFIZnQxT1c2X3pEeVBBRElSeTRMSHpPREsteFhDazNFQkgxQmRXOGxkU0JtaWZaejJ2LS1SelNQWTBWOUNqck82eUduWEJrOUpLaEFiWTNzM1hLT1lpZ1VRVU1abFlCZncxUXJSaHVmU19mZjh4dWtZQ1dpWXJZVkhxaWczSVltRVowSTV4cFRO?oc=5",
+     "published": "2026-11-30T07:51:46Z"
+    },
+    {
+     "title": "TNB, Google meterai kerjasama pacu masa depan digital Malaysia menerusi tenaga bersih dan AI",
+     "source": "DagangNews",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjRRUFMxeXJvN1FydDdBMUk4M2VBdnBDTC16NHE5MmVKZThJRTkycVJjNHByM3JhRjNNaUVhdHlIQ2kxM0xLb0FERFQ0RlJrWU9fRXdMWGVpMUJuQmVfWjlXelFOT2tnaTZiR3ZZQ3Jyc2tkWDFMc0hrWDZNQmg5eTRTNmNNcWtxeWYtdjhicllBbHFScmE1dFlDLTkyanpYa3hPeEE4Tzd0QWZhbVRMaHRkdlZPZDR5UUNWTllLYWV1M19rU1ZvZlBKRjBXcWw2MF9aaWR4SQ?oc=5",
+     "published": "2026-11-30T06:31:00Z"
+    }
+   ],
+   "published": "2026-11-30T08:31:50Z",
+   "price": {
+    "price": 13.04,
+    "chg_1d": 1.09,
+    "chg_1w": 4.82,
+    "chg_1m": -1.95
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  }
+ ],
  "note": "AI 只看了新闻标题和摘要，重要新闻请点链接看原文。影响判断仅供参考，不构成投资建议。",
  "sources": {
   "Malay Mail": {
@@ -58,10 +245,9 @@
    "how": "RSS"
   },
   "The Malaysian Reserve": {
-   "ok": false,
-   "n": 0,
-   "error": "403 Client Error: Forbidden for url: https://themalaysianreserve.com/feed/",
-   "how": "RSS"
+   "ok": true,
+   "n": 99,
+   "how": "Google 新闻"
   },
   "Bernama": {
    "ok": true,
@@ -75,7 +261,7 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 77,
+   "n": 83,
    "how": "Google 新闻"
   },
   "NST": {
@@ -85,7 +271,7 @@
   },
   "星洲日报": {
    "ok": true,
-   "n": 0,
+   "n": 20,
    "how": "Google 新闻"
   },
   "南洋商报": {
@@ -95,12 +281,12 @@
   },
   "东方日报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   },
   "中国报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   }
  },
