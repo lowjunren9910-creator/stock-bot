@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:11 UTC",
+ "updated": "2026-12-01 12:17 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 38,
+   "n": 42,
    "how": "RSS"
   },
   "Business Today": {
@@ -33,17 +33,17 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 83,
+   "n": 81,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 86,
+   "n": 100,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 20,
+   "n": 22,
    "how": "Google 新闻"
   },
   "南洋商报": {
