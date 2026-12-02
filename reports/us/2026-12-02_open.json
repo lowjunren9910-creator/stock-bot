@@ -1,0 +1,583 @@
+{
+ "market": "us",
+ "market_name": "🇺🇸 美股",
+ "currency": "USD",
+ "session": "open",
+ "session_name": "开市报告",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02 10:01 EST",
+ "partial_day": 0.1,
+ "breadth": {
+  "scanned": 159,
+  "up": 113,
+  "down": 46,
+  "flat": 0,
+  "avg_change": 0.53,
+  "filtered_out": [
+   "JPM-PC",
+   "JPM-PD",
+   "TM",
+   "BML-PG",
+   "BML-PH",
+   "MUFG",
+   "BAC-PB",
+   "BAC-PK",
+   "BML-PL",
+   "BML-PJ",
+   "BAC-PE",
+   "SAN",
+   "WFC-PY",
+   "WFC-PL",
+   "SMFG",
+   "UBS",
+   "BBVA",
+   "MFG"
+  ]
+ },
+ "watchlist": [
+  {
+   "price": 149.4,
+   "change_pct": -2.78,
+   "gap_pct": -5.89,
+   "range_pct": 7.08,
+   "volume": 14394676.0,
+   "vol_ratio": 4.34,
+   "turnover": 2150566044.06,
+   "avg_turnover": 4884928159.54,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 43.7,
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "tags": [
+    "放量大跌",
+    "跳空低开"
+   ],
+   "score": 9.91
+  },
+  {
+   "price": 208.28,
+   "change_pct": 0.97,
+   "gap_pct": -1.7,
+   "range_pct": 9.18,
+   "volume": 2232627.0,
+   "vol_ratio": 4.31,
+   "turnover": 465011548.83,
+   "avg_turnover": 990074291.85,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 55.11,
+   "ticker": "OKTA",
+   "name": "Okta",
+   "tags": [
+    "成交量 4.3 倍",
+    "跳空低开"
+   ],
+   "score": 8.69
+  },
+  {
+   "price": 482.73,
+   "change_pct": 3.45,
+   "gap_pct": 1.38,
+   "range_pct": 2.83,
+   "volume": 389710.0,
+   "vol_ratio": 1.33,
+   "turnover": 188124712.58,
+   "avg_turnover": 1348208952.79,
+   "new_high": true,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 63.52,
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "tags": [
+    "创 52 周新高"
+   ],
+   "score": 6.8
+  },
+  {
+   "price": 60.12,
+   "change_pct": -3.87,
+   "gap_pct": -2.78,
+   "range_pct": 3.6,
+   "volume": 19458031.0,
+   "vol_ratio": 1.43,
+   "turnover": 1169816802.94,
+   "avg_turnover": 7735874860.58,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 43.85,
+   "ticker": "INTC",
+   "name": "Intel",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 5.6
+  },
+  {
+   "price": 153.38,
+   "change_pct": 3.07,
+   "gap_pct": 1.85,
+   "range_pct": 1.28,
+   "volume": 325655.0,
+   "vol_ratio": 1.62,
+   "turnover": 49948965.49,
+   "avg_turnover": 315352266.06,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 47.71,
+   "ticker": "NVS",
+   "name": "Novartis AG",
+   "tags": [
+    "放量大涨",
+    "跳空高开",
+    "突破 50 日均线"
+   ],
+   "score": 5.39
+  }
+ ],
+ "gainers": [
+  {
+   "price": 537.74,
+   "change_pct": 3.47,
+   "gap_pct": 1.16,
+   "range_pct": 2.75,
+   "volume": 140141.0,
+   "vol_ratio": 0.89,
+   "turnover": 75359419.97,
+   "avg_turnover": 848192766.37,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 51.29,
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorpor",
+   "tags": [
+    "突破 50 日均线"
+   ],
+   "score": 5.29
+  },
+  {
+   "price": 482.73,
+   "change_pct": 3.45,
+   "gap_pct": 1.38,
+   "range_pct": 2.83,
+   "volume": 389710.0,
+   "vol_ratio": 1.33,
+   "turnover": 188124712.58,
+   "avg_turnover": 1348208952.79,
+   "new_high": true,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 63.52,
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "tags": [
+    "创 52 周新高"
+   ],
+   "score": 6.8
+  },
+  {
+   "price": 697.82,
+   "change_pct": 3.08,
+   "gap_pct": -0.14,
+   "range_pct": 3.23,
+   "volume": 133395.0,
+   "vol_ratio": 0.7,
+   "turnover": 93085032.25,
+   "avg_turnover": 1330987142.58,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 53.54,
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific Inc",
+   "tags": [
+    "突破 50 日均线"
+   ],
+   "score": 5.05
+  },
+  {
+   "price": 153.38,
+   "change_pct": 3.07,
+   "gap_pct": 1.85,
+   "range_pct": 1.28,
+   "volume": 325655.0,
+   "vol_ratio": 1.62,
+   "turnover": 49948965.49,
+   "avg_turnover": 315352266.06,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 47.71,
+   "ticker": "NVS",
+   "name": "Novartis AG",
+   "tags": [
+    "放量大涨",
+    "跳空高开",
+    "突破 50 日均线"
+   ],
+   "score": 5.39
+  },
+  {
+   "price": 145.13,
+   "change_pct": 2.86,
+   "gap_pct": 1.27,
+   "range_pct": 2.08,
+   "volume": 627055.0,
+   "vol_ratio": 0.59,
+   "turnover": 91007623.98,
+   "avg_turnover": 1498304769.33,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 53.85,
+   "ticker": "MRK",
+   "name": "Merck",
+   "tags": [
+    "突破 50 日均线"
+   ],
+   "score": 4.48
+  }
+ ],
+ "losers": [
+  {
+   "price": 150.36,
+   "change_pct": -4.03,
+   "gap_pct": -2.3,
+   "range_pct": 1.89,
+   "volume": 42030636.0,
+   "vol_ratio": 1.14,
+   "turnover": 6319726454.61,
+   "avg_turnover": 59107188246.74,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 39.16,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 4.81
+  },
+  {
+   "price": 60.12,
+   "change_pct": -3.87,
+   "gap_pct": -2.78,
+   "range_pct": 3.6,
+   "volume": 19458031.0,
+   "vol_ratio": 1.43,
+   "turnover": 1169816802.94,
+   "avg_turnover": 7735874860.58,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 43.85,
+   "ticker": "INTC",
+   "name": "Intel",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 5.6
+  },
+  {
+   "price": 333.55,
+   "change_pct": -3.48,
+   "gap_pct": -2.0,
+   "range_pct": 2.45,
+   "volume": 670132.0,
+   "vol_ratio": 0.74,
+   "turnover": 223522520.42,
+   "avg_turnover": 3135863764.33,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 43.5,
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 4.21
+  },
+  {
+   "price": 200.06,
+   "change_pct": -3.42,
+   "gap_pct": -2.71,
+   "range_pct": 2.29,
+   "volume": 1354255.0,
+   "vol_ratio": 0.93,
+   "turnover": 270932251.99,
+   "avg_turnover": 2989877800.44,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 42.74,
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 4.11
+  },
+  {
+   "price": 225.71,
+   "change_pct": -3.12,
+   "gap_pct": -2.12,
+   "range_pct": 3.64,
+   "volume": 1645064.0,
+   "vol_ratio": 1.36,
+   "turnover": 371307406.48,
+   "avg_turnover": 2693464024.24,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 47.56,
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 4.75
+  }
+ ],
+ "volume_surge": [
+  {
+   "price": 149.4,
+   "change_pct": -2.78,
+   "gap_pct": -5.89,
+   "range_pct": 7.08,
+   "volume": 14394676.0,
+   "vol_ratio": 4.34,
+   "turnover": 2150566044.06,
+   "avg_turnover": 4884928159.54,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 43.7,
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "tags": [
+    "放量大跌",
+    "跳空低开"
+   ],
+   "score": 9.91
+  },
+  {
+   "price": 208.28,
+   "change_pct": 0.97,
+   "gap_pct": -1.7,
+   "range_pct": 9.18,
+   "volume": 2232627.0,
+   "vol_ratio": 4.31,
+   "turnover": 465011548.83,
+   "avg_turnover": 990074291.85,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 55.11,
+   "ticker": "OKTA",
+   "name": "Okta",
+   "tags": [
+    "成交量 4.3 倍",
+    "跳空低开"
+   ],
+   "score": 8.69
+  },
+  {
+   "price": 66.43,
+   "change_pct": 0.72,
+   "gap_pct": 0.82,
+   "range_pct": 1.44,
+   "volume": 5216904.0,
+   "vol_ratio": 2.7,
+   "turnover": 346585004.5,
+   "avg_turnover": 1304149685.47,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 46.33,
+   "ticker": "UBER",
+   "name": "Uber Technologies,",
+   "tags": [
+    "成交量 2.7 倍"
+   ],
+   "score": 3.71
+  },
+  {
+   "price": 264.03,
+   "change_pct": 0.59,
+   "gap_pct": 0.9,
+   "range_pct": 1.45,
+   "volume": 12780698.0,
+   "vol_ratio": 2.59,
+   "turnover": 3374486507.23,
+   "avg_turnover": 12803318483.3,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 54.69,
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "tags": [
+    "成交量 2.6 倍"
+   ],
+   "score": 3.41
+  },
+  {
+   "price": 855133.62,
+   "change_pct": -0.54,
+   "gap_pct": -1.0,
+   "range_pct": 0.91,
+   "volume": 55.0,
+   "vol_ratio": 2.44,
+   "turnover": 47032349.38,
+   "avg_turnover": 194730800.0,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 52.49,
+   "ticker": "BRK-A",
+   "name": "Berkshire Hathaway",
+   "tags": [
+    "成交量 2.4 倍"
+   ],
+   "score": 2.98
+  }
+ ],
+ "turnover_top": [
+  {
+   "price": 742.21,
+   "change_pct": 1.45,
+   "gap_pct": -2.49,
+   "range_pct": 6.38,
+   "volume": 8786080.0,
+   "vol_ratio": 2.3,
+   "turnover": 6521087671.83,
+   "avg_turnover": 26701830072.56,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 49.01,
+   "ticker": "MU",
+   "name": "Micron",
+   "tags": [
+    "成交量 2.3 倍",
+    "跳空低开"
+   ],
+   "score": 5.32
+  },
+  {
+   "price": 150.36,
+   "change_pct": -4.03,
+   "gap_pct": -2.3,
+   "range_pct": 1.89,
+   "volume": 42030636.0,
+   "vol_ratio": 1.14,
+   "turnover": 6319726454.61,
+   "avg_turnover": 59107188246.74,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 39.16,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 4.81
+  },
+  {
+   "price": 264.03,
+   "change_pct": 0.59,
+   "gap_pct": 0.9,
+   "range_pct": 1.45,
+   "volume": 12780698.0,
+   "vol_ratio": 2.59,
+   "turnover": 3374486507.23,
+   "avg_turnover": 12803318483.3,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 54.69,
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "tags": [
+    "成交量 2.6 倍"
+   ],
+   "score": 3.41
+  },
+  {
+   "price": 465.32,
+   "change_pct": 0.35,
+   "gap_pct": -2.11,
+   "range_pct": 3.75,
+   "volume": 4663932.0,
+   "vol_ratio": 1.0,
+   "turnover": 2170209201.18,
+   "avg_turnover": 22291525228.08,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 47.0,
+   "ticker": "AMD",
+   "name": "AMD",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 1.47
+  },
+  {
+   "price": 149.4,
+   "change_pct": -2.78,
+   "gap_pct": -5.89,
+   "range_pct": 7.08,
+   "volume": 14394676.0,
+   "vol_ratio": 4.34,
+   "turnover": 2150566044.06,
+   "avg_turnover": 4884928159.54,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 43.7,
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "tags": [
+    "放量大跌",
+    "跳空低开"
+   ],
+   "score": 9.91
+  }
+ ],
+ "ai_comment": "今日美股开盘气氛偏弱，涨跌比为113比46，整体上行动能受抑。关注Marvell（MRVL）——放量大跌且跳空低开，跌幅近3%提示短线抛压；Okta（OKTA）成交放大4倍，虽仅小幅上涨但低开后快速回补，或受机构买入驱动；Novartis（NVS）放量高开并突破50日均线，涨超3%创52周新高，受利好驱动。投资仍需警惕成交异常导致的快速波动。"
+}
