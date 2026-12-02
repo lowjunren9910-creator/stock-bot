@@ -2,8 +2,8 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-01",
- "generated_at": "2026-12-01 16:31 WIB",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02 16:31 WIB",
  "tracked": 108,
  "universe_size": 109,
  "new_today": [],
@@ -3927,57 +3927,6 @@
    "watch": false,
    "found": null
   },
-  "BTPN.JK": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "yoy_period": "2025-06-30",
-   "revenue": 4008772000000.0,
-   "net": 947731000000.0,
-   "eps": null,
-   "rev_yoy": -10.7,
-   "net_yoy": 93.2,
-   "rev_qoq": -10.0,
-   "net_qoq": 108.0,
-   "net_margin": 23.6,
-   "net_margin_yoy": 10.9,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30"
-    ],
-    "revenue": [
-     4487282000000.0,
-     4530799000000.0,
-     4646085000000.0,
-     4455393000000.0,
-     4008772000000.0
-    ],
-    "net": [
-     490515000000.0,
-     473499000000.0,
-     -968039000000.0,
-     455690000000.0,
-     947731000000.0
-    ]
-   },
-   "score": 1,
-   "verdict": "一般",
-   "icon": "😐",
-   "reasons": [
-    "营收按年 -10.7%",
-    "净利按年 +93.2%",
-    "净利率升到 23.6%（去年 10.9%）"
-   ],
-   "ticker": "BTPN.JK",
-   "name": "Bank SMBC Indonesia",
-   "currency": "IDR",
-   "watch": false,
-   "found": null
-  },
   "BUKA.JK": {
    "period": "2026-09-30",
    "prev_period": "2026-06-30",
@@ -5384,56 +5333,6 @@
    "watch": false,
    "found": null
   },
-  "BBHI.JK": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": null,
-   "revenue": 579149924251.0,
-   "net": 104428200151.0,
-   "eps": null,
-   "rev_yoy": null,
-   "net_yoy": null,
-   "rev_qoq": 7.5,
-   "net_qoq": -19.4,
-   "net_margin": 18.0,
-   "net_margin_yoy": null,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     442674964547.0,
-     606651449379.0,
-     489837216380.0,
-     538542256348.0,
-     579149924251.0
-    ],
-    "net": [
-     114531866393.0,
-     194383599090.0,
-     104062237589.0,
-     129611651392.0,
-     104428200151.0
-    ]
-   },
-   "score": 0,
-   "verdict": "一般",
-   "icon": "😐",
-   "reasons": [
-    "营收按季 +7.5%",
-    "净利按季 -19.4%"
-   ],
-   "ticker": "BBHI.JK",
-   "name": "Allo Bank Indonesia",
-   "currency": "IDR",
-   "watch": false,
-   "found": null
-  },
   "MPRO.JK": {
    "period": "2026-09-30",
    "prev_period": "2026-06-30",
@@ -5480,6 +5379,107 @@
    ],
    "ticker": "MPRO.JK",
    "name": "Maha Properti Indonesia",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "JRPT.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 874591436000.0,
+   "net": 342205147000.0,
+   "eps": null,
+   "rev_yoy": 10.3,
+   "net_yoy": 7.5,
+   "rev_qoq": -6.1,
+   "net_qoq": -10.3,
+   "net_margin": 39.1,
+   "net_margin_yoy": 40.1,
+   "gross_margin": 54.1,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     792981643000.0,
+     1010204267000.0,
+     733724631000.0,
+     931743945000.0,
+     874591436000.0
+    ],
+    "net": [
+     318196768000.0,
+     400055436000.0,
+     285343795000.0,
+     381594052000.0,
+     342205147000.0
+    ]
+   },
+   "score": 2,
+   "verdict": "稳健",
+   "icon": "👍",
+   "reasons": [
+    "营收按年 +10.3%",
+    "净利按年 +7.5%",
+    "净利率降到 39.1%（去年 40.1%）"
+   ],
+   "ticker": "JRPT.JK",
+   "name": "Jaya Real Property",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "PWON.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": null,
+   "revenue": 1833940717000.0,
+   "net": 387189962000.0,
+   "eps": null,
+   "rev_yoy": null,
+   "net_yoy": null,
+   "rev_qoq": 6.1,
+   "net_qoq": -37.2,
+   "net_margin": 21.1,
+   "net_margin_yoy": null,
+   "gross_margin": 56.6,
+   "trend": {
+    "periods": [
+     "2025-06-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     1818299858000.0,
+     1993390649000.0,
+     1645854130000.0,
+     1728022085000.0,
+     1833940717000.0
+    ],
+    "net": [
+     834431169000.0,
+     619594411000.0,
+     389992883000.0,
+     616277248000.0,
+     387189962000.0
+    ]
+   },
+   "score": 0,
+   "verdict": "一般",
+   "icon": "😐",
+   "reasons": [
+    "营收按季 +6.1%",
+    "净利按季 -37.2%"
+   ],
+   "ticker": "PWON.JK",
+   "name": "Pakuwon Jati",
    "currency": "IDR",
    "watch": false,
    "found": null
