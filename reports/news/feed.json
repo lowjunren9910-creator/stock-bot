@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 12:18 UTC",
+ "updated": "2026-12-02 11:24 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -45,6 +45,336 @@
  "events": [
   {
    "type": "macro",
+   "id": "95dc5f121ee8f343",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利好",
+      "why": "AI算力需求增加带动GPU销量"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "电动化趋势持续提升AI硬件需求"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "欧盟电动车销量首次超过汽油车，电动汽车需求激增",
+   "analysis": "电动汽车需求上升提升数据中心和AI算力需求，间接推动对高性能GPU的需求，利好Nvidia。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "World : Battery-Electric Cars Outsell Petrol Vehicles In EU Over 12-month Period For 1st Time",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2642749",
+     "published": "2026-12-02T11:19:38Z"
+    }
+   ],
+   "published": "2026-12-02T11:19:38Z",
+   "topic": "宏观",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "4e67d4a6009a29e6",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "汇率贬值提升外币负债折算成本"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "汇率波动可通过对冲部分抵消"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "进口设备和燃料的美元成本上升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期合同和本地化供应可缓冲影响"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "林吉特兑美元走低，市场在FOMC会议前保持谨慎情绪",
+   "analysis": "马来西亚林吉特贬值提升了外币负债的本币成本，对银行的净息差和外汇业务产生影响，同时也增加了电力公司进口设备的美元成本。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Ringgit ends lower vs greenback on cautious sentiment ahead of FOMC meeting",
+     "source": "Malay Mail",
+     "link": "https://www.malaymail.com/news/money/2026/12/02/ringgit-ends-lower-vs-greenback-on-cautious-sentiment-ahead-of-fomc-meeting/245683",
+     "published": "2026-12-02T11:07:00Z"
+    }
+   ],
+   "published": "2026-12-02T11:07:00Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "06c51c5b65302a77",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "需求上升提升粮油业务收入"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "全球需求增长支撑业绩增长"
+     }
+    }
+   ],
+   "importance": 2,
+   "headline_zh": "印度11月棕榈油进口创15个月新高，因价格下降刺激采购",
+   "analysis": "印度是全球最大棕榈油进口国，需求激增将推高全球棕榈油价格，利好从事棕榈油及相关谷物业务的公司。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "India’s November palm oil imports hit 15-month high as price drop spurs buying",
+     "source": "FMT",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/02/india-s-november-palm-oil-imports-hit-15-month-high-as-price-drop-spurs-buying",
+     "published": "2026-12-02T10:15:00Z"
+    }
+   ],
+   "published": "2026-12-02T10:15:00Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a28549ac83a91425",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "潜在罚款及出口限制削弱销售"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "监管压力可能限制业务扩张"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国议员称Nvidia高管承认部分芯片被转用于中国，监管风险上升",
+   "analysis": "美国监管部门可能对Nvidia实施更严格的出口管制或罚款，直接影响其收入和供应链。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US lawmaker says Nvidia chief acknowledged some chips ‘diverted’ to China",
+     "source": "FMT",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/02/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
+     "published": "2026-12-02T09:41:27Z"
+    },
+    {
+     "title": "How Nvidia is still minting money despite losing over US$1t in value and the Jensen Huang scandal",
+     "source": "Malay Mail",
+     "link": "https://www.malaymail.com/news/money/2026/12/02/how-nvidia-is-still-minting-money-despite-losing-over-us1t-in-value-and-the-jensen-huang-scandal/245661",
+     "published": "2026-12-02T09:03:00Z"
+    }
+   ],
+   "published": "2026-12-02T09:41:27Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "7777901a49622d66",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "NVIDIA CEO承认AI芯片被转售至中国，引发监管与治理关注",
+   "analysis": "Jensen Huang在证词中承认公司高价值AI芯片被转移至中国，否认多年对美国出口限制的违背；同时媒体讨论公司董事会和治理改革的难度。此事涉及潜在违规和监管风险，可能导致处罚或业务限制。",
+   "short_term": {
+    "view": "利空",
+    "why": "投资者对合规风险担忧，股价在数天至数周内可能继续下跌"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能整改并恢复合规，长期业务影响可有限，但监管处罚仍可能拖累盈利"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
+     "source": "Bloomberg",
+     "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html",
+     "published": "2026-12-02T04:06:20Z"
+    },
+    {
+     "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
+     "published": "2026-12-01T23:00:00Z"
+    },
+    {
+     "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
+     "published": "2026-12-01T22:22:50Z"
+    },
+    {
+     "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
+     "published": "2026-12-01T22:08:26Z"
+    },
+    {
+     "title": "Is Jensen Huang Nvidia's biggest risk?",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
+     "published": "2026-12-01T21:44:35Z"
+    },
+    {
+     "title": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html",
+     "published": "2026-12-01T21:33:46Z"
+    }
+   ],
+   "published": "2026-12-02T04:06:20Z",
+   "price": {
+    "price": 156.67,
+    "chg_1d": 2.7,
+    "chg_1w": -5.08,
+    "chg_1m": -23.44
+   },
+   "topic": "监管法律|管",
+   "img": "https://s.yimg.com/lo/mysterio/api/59934b5ed9387e3da8cfa8f7748364c8dcf9234dbc6738cc7dec03c428dcb6f8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F28e2715ffdafa4256344e3296695d6a6.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/59934b5ed9387e3da8cfa8f7748364c8dcf9234dbc6738cc7dec03c428dcb6f8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F28e2715ffdafa4256344e3296695d6a6.jpg"
+  },
+  {
+   "id": "43abec3c8b8e7bcb",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "NVIDIA与Broadcom领涨，芯片股12月开盘创30年最佳表现",
+   "analysis": "受芯片需求提振，NVIDIA等公司在12月开盘表现强劲，推动整体芯片板块上涨。",
+   "short_term": {
+    "view": "利好",
+    "why": "短期内市场情绪提升，股价可能继续走高几天至几周"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "季节性需求波动对一年后业绩影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
+     "published": "2026-12-01T20:23:46Z"
+    }
+   ],
+   "published": "2026-12-01T20:23:46Z",
+   "price": {
+    "price": 156.67,
+    "chg_1d": 2.7,
+    "chg_1w": -5.08,
+    "chg_1m": -23.44
+   },
+   "topic": "行业动态",
+   "img": "https://s.yimg.com/lo/mysterio/api/8899f5bcd9b6608f64dcdb26ae00ca9e5e357429e9946f3886c4077b0a53fb67/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa510c2fa-d3a0-4bca-a09f-0ad89bc535ba",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/8899f5bcd9b6608f64dcdb26ae00ca9e5e357429e9946f3886c4077b0a53fb67/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa510c2fa-d3a0-4bca-a09f-0ad89bc535ba"
+  },
+  {
+   "id": "81b1ffcddaa2c2ea",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "NVIDIA与Lululemon股价折价背后是创始人持股影响",
+   "analysis": "文章指出NVIDIA股价出现创始人折价现象，与Lululemon相似，暗示市场对高管持股的估值疑虑。",
+   "short_term": {
+    "view": "中性",
+    "why": "对股价短期波动影响有限，可能维持现有趋势"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "创始人持股结构对公司基本面影响不大"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/the-billionaire-founder-discount-is-real-just-ask-lululemon-and-nvidia-shareholders-200000394.html",
+     "published": "2026-12-01T20:00:00Z"
+    }
+   ],
+   "published": "2026-12-01T20:00:00Z",
+   "price": {
+    "price": 156.67,
+    "chg_1d": 2.7,
+    "chg_1w": -5.08,
+    "chg_1m": -23.44
+   },
+   "topic": "管理层",
+   "img": "https://s.yimg.com/lo/mysterio/api/9e1369650cbc939aa7e2530bfab5737d5f26215df6b0d5eab33999a6fda6a2b9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1392b3e4-ed07-4067-938a-29157eb53224",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/9e1369650cbc939aa7e2530bfab5737d5f26215df6b0d5eab33999a6fda6a2b9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1392b3e4-ed07-4067-938a-29157eb53224"
+  },
+  {
+   "type": "macro",
    "id": "755d318a9c836d97",
    "ticker": null,
    "name": "宏观",
@@ -83,45 +413,6 @@
    "topic": "宏观",
    "photo_key": "bank",
    "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "640d27f58239745d",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "Cerebras 与 NVIDIA 签署多年度 AI 推理合作协议",
-   "analysis": "Cerebras 系统宣布与 NVIDIA 达成多年度合作，双方将在 AI 推理芯片上深度合作。此举将扩大 NVIDIA 在推理市场的布局，并为其数据中心业务带来新订单。",
-   "short_term": {
-    "view": "利好",
-    "why": "合作宣布后数天内可能推动股价小幅上扬"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "持续的推理芯片需求将提升 NVIDIA 长期收入和利润"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Cerebras soars 22% on multiyear AI inference deal with Nvidia",
-     "source": "Investing.com",
-     "link": "https://finance.yahoo.com/technology/ai/articles/cerebras-soars-22-multiyear-ai-121127376.html",
-     "published": "2026-12-01T12:11:27Z"
-    }
-   ],
-   "published": "2026-12-01T12:11:27Z",
-   "price": {
-    "price": 152.55,
-    "chg_1d": 1.37,
-    "chg_1w": 21.52,
-    "chg_1m": -28.6
-   },
-   "topic": "合约订单",
-   "img": null,
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
   },
   {
    "id": "3d2627e1851ae356",
@@ -519,7 +810,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 42,
+   "n": 49,
    "how": "RSS"
   },
   "Business Today": {
@@ -528,8 +819,9 @@
    "how": "RSS"
   },
   "The Malaysian Reserve": {
-   "ok": true,
-   "n": 99,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athemalaysianreserve.com+when:",
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -538,38 +830,45 @@
    "how": "RSS"
   },
   "The Star": {
-   "ok": true,
-   "n": 100,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athestar.com.my/business+when:",
    "how": "Google 新闻"
   },
   "The Edge": {
-   "ok": true,
-   "n": 81,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atheedgemalaysia.com+when:2d&h",
    "how": "Google 新闻"
   },
   "NST": {
-   "ok": true,
-   "n": 100,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anst.com.my/business+when:2d&h",
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": true,
-   "n": 22,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asinchew.com.my+when:2d&hl=zh-",
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": true,
+   "ok": false,
    "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-CN&",
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": true,
-   "n": 1,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aorientaldaily.com.my+when:2d&",
    "how": "Google 新闻"
   },
   "中国报": {
-   "ok": true,
-   "n": 1,
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Achinapress.com.my+when:2d&hl=",
    "how": "Google 新闻"
   }
  },
