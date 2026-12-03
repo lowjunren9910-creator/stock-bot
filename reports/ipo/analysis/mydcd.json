@@ -1,0 +1,73 @@
+{
+ "name": "Mydcd Berhad",
+ "market": "ACE",
+ "ipo_price": 0.56,
+ "enlarged_shares_m": null,
+ "market_cap_rm_m": null,
+ "public_issue_m": 335,
+ "offer_for_sale_m": null,
+ "proceeds_rm_m": 187.6,
+ "pe": null,
+ "pe_basis": null,
+ "fy": [],
+ "proceeds": [
+  {
+   "use": null,
+   "rm_m": null,
+   "pct": null,
+   "growth": null
+  }
+ ],
+ "dividend_policy": null,
+ "major_shareholders": null,
+ "moratorium": null,
+ "application_open": null,
+ "application_close": null,
+ "listing_date": "2026-11-17",
+ "business_zh": "MyDCD 是一家工程服务公司，主要为数据中心及相关基础设施提供设计、施工与维护服务，客户包括大型企业及政府机构。",
+ "model_zh": "通过项目合同获取收入，并在项目完成后提供维护服务实现持续收益。",
+ "strengths_zh": [],
+ "risks_zh": [],
+ "red_flags_zh": [],
+ "summary_zh": "根据新闻（未读招股书），MyDCD 以每股 0.56 马币在 ACE 市场发行 335 万股，目标募集约 1.876 亿马币。公司主营数据中心工程，行业前景看好，但新闻未透露估值指标、股权结构及具体募资用途，估值合理性仍有不确定性。",
+ "basis": "news",
+ "basis_zh": "新闻（没有找到招股书）",
+ "source": "Google 新闻",
+ "score": {
+  "items": [
+   {
+    "name": "估值（本益比）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "盈利成长（年复合）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "净利率（最新一年）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "募资用在扩张的比例",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "旧股东套现比例（越低越好）",
+    "score": null,
+    "value": "—"
+   }
+  ],
+  "avg": null,
+  "level": null,
+  "pe": null,
+  "pat_cagr": null,
+  "margin": null,
+  "growth_pct": null,
+  "ofs_pct": null
+ },
+ "analyzed": "2026-12-03"
+}

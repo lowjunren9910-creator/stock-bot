@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:24 UTC",
+ "updated": "2026-12-03 13:51 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,484 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "7ff8fcc1c6496b9f",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "订单可能被暂停或取消"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过多元化市场和技术创新化解风险"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国对Nvidia芯片实施出口管制引发监管与合规担忧",
+   "analysis": "美国政府加强对高性能AI芯片的出口控制，涉及Nvidia的H200等产品，引发合规风险和潜在的订单削减，通过监管限制影响公司收入与供应链。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94M1U2bG1TcHVwRmV0YTJJRFloN0ZoQmtoQ3VDenpteU5ERDBfS0NEZmZ1UmlxTVJoOVVfWW5KQ1NiSmpvWm1pM2FlcC0wQmlBY1lSYkF3TGt6YWhrSHBBZWlKdHBtQ2FsT0VlSDB5V1VZNk1JZVZr0gF8QVVfeXFMUDRTVWhyMk16czNibnNSdjVQcjNvUDBtZHZWZURCVVpJSnY4b2tyZ0g1My16dTlkUXlBakFZdTBqdmE5dkhjNGJ3LVZvVzJZTTY4OE5lcXpLME9Da2ZtbUZ0NG1LSExMbHBCeWN5ekgtU1g1VGZRRFpvOXpsTA?oc=5",
+     "published": "2026-12-03T13:41:08Z"
+    },
+    {
+     "title": "Senator Cotton claims China accessed Nvidia’s H200 chips despite export controls",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrNlE2a1hfTFZkUGlTYkhiV05IYktqOW10eU9nZFl3MmpjQ1AtazFSNk1WcW10TUhlZ2ZaLUhheXRWSENyd1JaMFp3aUdrRXlDSWdSclNfdmRmRy1Bc1BOYk9uUlp0d3RqMU9GdERlN25xREE?oc=5",
+     "published": "2026-12-03T13:36:32Z"
+    },
+    {
+     "title": "Nvidia AI Chips Export Controls Central to National Security Case",
+     "source": "The Cryptonomist",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyalFydmU0NDVGSlFmSnJaZXRuZ1otaEVBREhEdEJCZkE5WGMtY3BGaXNUX2RyTmxyRWpUQXU4WlNaLWRVQm9JU09US2tfNXdGZEFrRThaRmRvcmdMZ0ZMT0Q3cnRZalNGemx2TVVBbDhVcGNEdmlJdGV3?oc=5",
+     "published": "2026-12-03T13:31:24Z"
+    },
+    {
+     "title": "Nvidia's alleged chip smuggling probe reveals export control gaps",
+     "source": "Fox News",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZMm9FdkVmSV9ucXhyV09JZmE1ZXAzU3drcFdPM1ZqRVV4OHJfWE1adFpwWmczRDF2V19qaHBvSGNNbERBOFFEUUEzN3hVVXd0UGd1azVB?oc=5",
+     "published": "2026-12-03T13:23:18Z"
+    }
+   ],
+   "published": "2026-12-03T13:41:08Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "86daf2c33d542b54",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "美国参议院听证会聚焦NVIDIA高层与对华芯片出口监管",
+   "analysis": "美国参议院将对NVIDIA CEO黄仁勋进行公开听证，聚焦公司向中国的芯片出口及涉嫌走私问题；司法部已发出传票调查。多家媒体报导此事导致股价短线下跌。",
+   "short_term": {
+    "view": "利空",
+    "why": "听证和监管调查预期在几天至几周内压制股价，已出现板块跌幅。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能配合调查并调整出口合规，长期业务基本面仍受AI需求驱动，影响有限。"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing",
+     "source": "The Detroit News",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORUVWbG9rZDR2LTRYM0k5di1zTFVyM01nbElBTTg0Vkl3Y3pRZU93TlpLZERJWEotR2NPdXdEdi1MMjZERDgzaG1RR080VDc3NmE0WDctY184VEo0S292Q0M2V2ZNWXNNeUgtYXV2MU04UUUyblRnNXE5eElFb0hTWVVDZTl4aTd5UG1nMnZ6Yng3b3Q0WmVPUGN1eGtaUlVTZnhxVG1uQkhBOUdMRmJhU2ZjRTBSaVlXODMyb29TWXBza1RiZHREQ0FNc2FSamQtbXJWUEV2NVVDTU1yd3dV?oc=5",
+     "published": "2026-12-03T13:41:00Z"
+    },
+    {
+     "title": "Jensen Huang Promises to Be “a Better CEO the Second Time Around.” A DOJ Subpoena Keeps Nvidia’s Discount in Place",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/nvidia-doj-subpoena-jensen-huang-ceo-return-valuation?ref=yahoofinance&tlnk=yf-261203-8wjfcfv8",
+     "published": "2026-12-03T13:31:53Z"
+    },
+    {
+     "title": "Nvidia Chips Were Used To Train The AI Of a Chinese Satellite That Was Sold To Iranian Military: Report",
+     "source": "International Business Times",
+     "link": "https://www.ibtimes.com/nvidia-chips-iranian-satellite-military-target-identification-3810462",
+     "published": "2026-12-03T13:30:22Z"
+    },
+    {
+     "title": "Trump Is Serious About a U.S. Government Stake in Nvidia. Earnings Are Still Driving NVDA Stock for Now, Not Washington.",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTEtYdmxrQWpsa3FSYy1aYS1kVXkxbVQ0SUtfdjZkdTkwb19kQlhRcEhIWGZmRXJLOUF4M0swSi0xWDlqQlFxcnpaMFpITXpTOU5pTUVDaHdzaDNlX0N0SllvcjJqZFhxZGt5bUpvcU50VFA4NmNHVDFIcXVfNUhERUxCc2doNkpZMnNzMmNSZlJKRVlYd2dhanJRSlQ0RUFHcnJvV0czeTVXekJOd2JKb3g3Wks1ZlltdEhEUmZOZFUwcVpZdFd5eEZtbllhbE5BTkZUVFNrRlhMSjZfSHRCYzNERlY2RWRDNkVqUXNZUTluUQ?oc=5",
+     "published": "2026-12-03T13:27:34Z"
+    },
+    {
+     "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+     "source": "Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
+     "published": "2026-12-03T13:01:00Z"
+    },
+    {
+     "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVmdHV2FGQ0M4SmRnaFo1b2p4NTlVdzE5Ym9pY0hGRU5oSzBIN2I3RXczWFNlb2tiYWVRZ3NvSi1QdS12aHlEa3h4Y1gwVm4xUnBmSWROWTlvWC03YWxYcmhRWVZ1b2ZsU3BTdlhKU2Z4Nkk3YTUzZWdMUnFKS3YtclZIWGpaOUxrYkZPVkM2U3ZFSG1WQXVmeGhUQVFkU0EzV29XeElPdFJWUzViSU9BVWlCSDRIMkprcUxESWhCRzJPTGFSS01TWFoyVXZrekMyLWtZYVZ0eVZQQUFWYU1R?oc=5",
+     "published": "2026-12-03T13:00:03Z"
+    },
+    {
+     "title": "Stock futures decline on an Nvidia drop and concerns that AI could threaten encryption security",
+     "source": "Quartz",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXNDRENIRWhRaktIaFpoaUZyUkVfZVUxUUFZR3BKczBid1BhcUJIOWxIblFzcVNJN21IOVdjQzZKcnNRS3JwekRHcHZ3LWxBTlYzV1E0WV9RVG9pOWpUc1FZZGsxUDg3ODc3b3JWMDNSeW1IdEdNanVaQVJwejRIdWJ6QzY?oc=5",
+     "published": "2026-12-03T12:49:10Z"
+    },
+    {
+     "title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fOUlBd1pNbDNXclhVT1dUYnE0T1dTRDQ0aWNyaTVfRl9wd3Zydno2OHR6Zm5pSDJ2blZZSkNSbVdUN2c5T3pQZmdlaHg2czNxNHAtaENSVEdHVHd5c01EbElkU3Q?oc=5",
+     "published": "2026-12-03T12:41:00Z"
+    },
+    {
+     "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
+     "published": "2026-12-03T12:33:23Z"
+    },
+    {
+     "title": "Buying NVIDIA shares: order types and volatility considerations",
+     "source": "Technology Org",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1RxTDhUM3JsQW9qaHY5TzZTcEFqcVludWNTVWxoMktKbGJNcDRPQnRkSHBueDVVQ3ljXzRyMU9URXo2QnJlMlJPRGljOThOTTJ6ODllWXIyWGpweWJrcnF0SU5ldy1vamNGN3dYZnJtR1A5Snp3M1JjeHN6QmR4SURJY2JIN3FEZXJSYldqSnJRaDB3eDVXanZmWk1FbEZlYlBV?oc=5",
+     "published": "2026-12-03T12:30:08Z"
+    },
+    {
+     "title": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock",
+     "source": "Fox Business",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNC1yb2tZTDRmWHdhdHoyLWpaTU5QdGs3RldHaENwYklRSnVMYkFmSFNBZk45aGNDR1hMNXFFbjQ1d2VsanMxMFJwMGd3NC00RnNXT2dqVDQycTA?oc=5",
+     "published": "2026-12-03T12:27:12Z"
+    },
+    {
+     "title": "Nvidia shares slip ahead of Huang appearance before Senate committee",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0E4aDdINHY4dDU3TnFYdjlKbUZNUVJNQ3Z5UUxtQTc1akkxejZBalVSb1dGcVZXVEFsQVB2WkMxZEQybV92RnY4YmhUYm1BWS14b3Z1YlZzamNnVjVnbXdMX05jeUc1OWpGeXVZT3AxbkR4Njk4UmFBVC0zUTlRWk5JR216bGhjX3ZFODF6bndiQ1VUcVFaeWN1eHBpOU1LZVdsdE9PbjREWkhyWk1KYjE3WnM0S1VSOVVQSmJvT1B5N1k?oc=5",
+     "published": "2026-12-03T12:22:30Z"
+    }
+   ],
+   "published": "2026-12-03T13:41:00Z",
+   "price": {
+    "price": 151.72,
+    "chg_1d": -3.16,
+    "chg_1w": -2.36,
+    "chg_1m": -24.91
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/1e5640d00c8e1702e0d700aeaaec1bdc679c9586a3a9efe40833461dddf0932c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fe60e74903cdf9ba2887f1878c4129534",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/1e5640d00c8e1702e0d700aeaaec1bdc679c9586a3a9efe40833461dddf0932c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fe60e74903cdf9ba2887f1878c4129534"
+  },
+  {
+   "type": "macro",
+   "id": "1a5f26fff3de5f3e",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "企业融资需求上升，银行信贷风险加大"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "银行可通过调整贷款组合和费率管理风险"
+     }
+    },
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利空",
+      "why": "出口成本上升，利润受压"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可转向国内市场或提升产品附加值"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美国对马来西亚商品征收最高28%关税",
+   "analysis": "美方威胁对马来西亚出口产品征收高额关税，提升进口成本并压缩企业利润，影响当地企业的出口和跨境融资需求。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US tariffs on Malaysian goods could reach 28pct, says Johari",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDFJSGFjZVpSRU9MVnY5bzJEWDh3SUpNQVBqWXRYdmtzamZWRmRVaFBBWE9acTZwVmJmemxvNTZDeFlEcVBJRmxEN0lnUE8wSDktSE1QeGU5b1A0Y3Q3cGtxLXNyWDBCRmFuQTlBTnRZYTNXUTZDeWFyOFFzTlBKR2RQbFJNTzZfS2hEdnVNNndHZ0hzcmNrR191VVlFdTZUWnZ5ZWJXaWhiQnfSAbABQVVfeXFMUDRHYjROeUp6cV9UM0NEbkF5OUV4a0swR3k0eXNod0VOYmM4T2NXc3lJaWtrZFdNYlhDMV9EOGV1ZE0ydUFTRl9xZGU2di14QTBLc1hoaEdCOHZMazUzTnhXRi15XzVNUkliSTlXR3dDa0hQS1h5VFp2ODRldFZaN01zN3lPX0E5dkVJR1ozZmlDN1l1dEZxUnlkb3lraVhLQndoZTVZUjJCNHM0YTQ2QTk?oc=5",
+     "published": "2026-12-03T13:14:31Z"
+    }
+   ],
+   "published": "2026-12-03T13:14:31Z",
+   "topic": "宏观",
+   "photo_key": "industrial",
+   "image": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "22b40afedb4a99c0",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "发电成本下降提升利润率"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期仍受能源结构转型影响"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "油价下跌因供应增加及海上运输风险",
+   "analysis": "全球油价因供应充足与海上运输安全担忧而走低，降低能源成本，对电力公司成本结构产生正面影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks",
+     "source": "NST",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUYxSWdheDJ5d3Y4dzBKQVltVkl2RFJ2cy1VTE1NNEVyazQyV1Z2SGE0WFZQdmNPeUhEblZqUkl5eGxQWXlhaGVqTng0R3RjMU1WRl9tRTJLQmV1c2lxOVZudFRsa3Itb2NONDRUcnVYcVFIck9aSmMzRF9mZjZmQXIyMnZQSXZqWVNINm9ZQmhyV1g0YkFVUHR0Ql9Ec0VxRnZnZHZpVnRXd3hWZnlQSVp5VWd1QjRpakhr0gHAAUFVX3lxTE9ZQ3p6QnJpWEo2d3U1dHJDUmtkcGYtMWRmNm1nVEppeFBLd09wdWlkX1duSS1Ob0lxSVFrRkJTWU8tcWNnUkZ3ci13OU1OajdkWHB1Q1BHMWFqRnJtQUw0WmJuWGFHZFlCT1JOYnJkYXdqcEtadGVmbzNjUGFWV1ZGWV9kc3otc1EwVkdzMS12X0VHN3hhQ2Q4c3AzODliSHpxS0pnQnc4T19EeUoxSVFnU1ozdklMZE1aTXpQMVZhbw?oc=5",
+     "published": "2026-12-03T13:05:49Z"
+    }
+   ],
+   "published": "2026-12-03T13:05:49Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "9840bc56ac983a65",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "分析师指出Maybank估值下降，股息与利润率成为关注焦点",
+   "analysis": "分析师评论Maybank的公平价值下调，提示投资者需关注其股息支撑和利润率表现。",
+   "short_term": {
+    "view": "中性",
+    "why": "估值下调可能导致短期卖压，但股息关注亦可能吸引收益型投资者"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司维持稳健的股息和利润率，长期表现仍取决于业务基本面"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "MAYBANK: Lower Fair Value Leaves Dividend Support And Margins In Focus",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOYTVOZGhXMS04Qms5VFZjZmtyMWEtNlkyXzI2WENkX3pQdFgwOGM1djlERHZGOThvNjVfLThEaTNNOWNJbm9xbFBLZDFjb3lacDYwelpHVDExbE9LV05UNmVDVEVfV3RqWFVCMUtHeklaVlhtb2w2RGE1bWhvakpDU2pWRFZMWnlZZHE1eVZ4NTBnSWJpSUduS25WcXFXSnNsSTh4OHFjZ1J1MFdaVVNlTWRKNlhKV0pQaXFhYk84Um1nRGJlWkdJUTdiYWo0akd3MTJjbW9PR0l3dFh6dndoWGx3aWRzRkdwNExiOU1xMklVSDRGUTR6YWZJdV9iNHRwcVRZSl9HelBYVGh1WWNja1NYTWN4RExLMVRfU1hqV0RoX1NBdmRwSVdwYXM5b3JFd0NxeF9hbnFXdGNYX0RkN3dHazVmMmQ0OTRUZUZrT28zRkRyRDk4TlJ0UWl6Z2V5cTNYcTFudjNxckRTeExqRTF3?oc=5",
+     "published": "2026-12-03T05:59:23Z"
+    }
+   ],
+   "published": "2026-12-03T05:59:23Z",
+   "price": {
+    "price": 10.36,
+    "chg_1d": 0.39,
+    "chg_1w": 1.17,
+    "chg_1m": 3.19
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "a256b080036fb898",
+   "ticker": "4065.KL",
+   "name": "PPB",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "PPB因Wilmar中国法院案遭受约1.67亿马币盈利冲击",
+   "analysis": "Wilmar（PPB的关联公司）在中国的子公司因欺诈案被判罚1.62亿元人民币（约1.67亿马币），将直接冲击PPB本期利润。MBSB维持买入评级并指出公司整体预测仍保持完整。",
+   "short_term": {
+    "view": "利空",
+    "why": "预计在未来几天至数周内，盈利预警可能导致股价进一步回调"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能够从其他业务板块补偿冲击，长期业务和盈利影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "PPB faces earnings impact from Wilmar court case in China, MBSB maintains buy call",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGIwQ0podzNwWEM2NTBIYW0tUHp1X1U1NWFXZEV0WVF5T1NJMVhRME9XNGNfUHNJTFVNaUpUV1J6cko3b29ZcHIzenlYZGlMdXNaNjVrNmZzaWIxN1NfTGFrUEFuOHpKaFRGTWN1TzBXbE5OSzQwRlROVV9WeG5zdmtLSmVWc3FMNW84?oc=5",
+     "published": "2026-12-03T04:11:33Z"
+    },
+    {
+     "title": "PPB faces RM167 mil earnings hit from Wilmar's China court case — MBSB Research",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SY1YxSDFOb3RWYlNUZ3g5Y1F5cmRIOElsUmxVZHhfMC12T18tcXlETzZ6MXRDZ1dNNTJPbDdPOHJJaHRhdEpPSHdMR05Zdkp0?oc=5",
+     "published": "2026-12-03T03:59:12Z"
+    },
+    {
+     "title": "PPB Group Forecast Intact Despite RM167 Million Earnings Hit From Wilmar China Case",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDRVd19Xc2l0OGd6d1NydllfaWpIVmRMZ1FEUGZ5dkxGR1NUc1pLN0IteEpwd2ZHNzROb3o4R1o4eFQ4LTBKNzNUTDVzX3BhYjBOaWVoX2loU25nc1Nzd2xnOFpqUWRiS3pxZFFpT2ZkdmtlSDJDSkhtMnZrMmZLbU44SGhSNThnMHotTE9aLTlwc1lST1E2ejNVNTVJczdHS21MaHJiRTJYdk41Z0RiamtDUV84cy1GT2ZodnA2TjEyTzZNVU13?oc=5",
+     "published": "2026-12-03T03:05:31Z"
+    },
+    {
+     "title": "PPB associate Wilmar hit with RM1.1 bil charge after China unit loses fraud appeal",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ud0JqRGhaNlNUczZBcGhESVVhY0VWcHBQRHdpdE82TU5pWG8wMUowLS1xTlp4WWlSV0NZN0d1UXpQMlBVZ1g3Z1pmRjRBSWFO?oc=5",
+     "published": "2026-12-02T12:33:35Z"
+    },
+    {
+     "title": "PPB flags 1.62b yuan charge at Wilmar’s China unit after fraud conviction upheld",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbTRiTGxWaU42cjlRcF9vc1NXZjRIMTMwNkxGQWc1TnAwZG1GOHFqSVVOS0ZvZU1XVzBZSExVcVh5RkxzOFk0MElUQXJGc2RyNHRlMTNZbkNnZ1EwcUthdERwMDJCMWltbkstUUd5aDlkTXJadGtuYnpRSzZsYmxJWGZ3WGhkb3ZfdHFGV0lIY1hVb0JQZWlmSGs2TXdnZkJ2dUM3ZG02XzRhMmd0SkNjS2llUVVudGlyTnljd3M1eS0?oc=5",
+     "published": "2026-12-02T12:01:40Z"
+    }
+   ],
+   "published": "2026-12-03T04:11:33Z",
+   "price": {
+    "price": 9.23,
+    "chg_1d": -2.84,
+    "chg_1w": 3.82,
+    "chg_1m": 3.82
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Consumer Defensive",
+   "photo_key": "staples",
+   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "9f78b3f23bac22f0",
+   "ticker": "4065.KL",
+   "name": "PPB",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "PPB参与多项合作与投资活动",
+   "analysis": "新闻列出PPB与多家公司（如Bintulu Port、Capital A等）共同出现在一份合作或投资名单中，未透露具体细节。",
+   "short_term": {
+    "view": "中性",
+    "why": "缺乏具体信息，短期对股价影响有限"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若后续有实质合作，可能对业务有正面贡献，但目前难以判断"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Bintulu Port, Capital A, WTS Capital, Astro, Gamuda, PPB, Pertama Digital, Solarvest, EcoWorld, IWCity, Tegra, Adnex & Spritzer",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrTWt6RGpWNzNYTUdJSnkzUmtNUUxMaHhKNmljN1U2V2JTNTI1aXIxSTBIT25QSEZUODM4dkE5YkpzNk55ekwtTmRNQnAxY2RQ?oc=5",
+     "published": "2026-12-02T14:56:39Z"
+    }
+   ],
+   "published": "2026-12-02T14:56:39Z",
+   "price": {
+    "price": 9.23,
+    "chg_1d": -2.84,
+    "chg_1w": 3.82,
+    "chg_1m": 3.82
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Consumer Defensive",
+   "photo_key": "staples",
+   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "9d249e8999445171",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "Maybank第三季度净利润小幅上升，营收下降20亿令市场关注",
+   "analysis": "Maybank公布2026年第三季度业绩，净利润仅比上年同期略增，但收入下降约20亿马币。盈利仍维持正增长显示成本控制得当，但营收大幅下滑可能预示业务压力。",
+   "short_term": {
+    "view": "中性",
+    "why": "利润小幅增长利好，收入大跌利空，短期股价可能震荡数日至数周"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若收入持续下降，长期盈利能力和股息支付压力将加大"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Maybank's 3Q Net Profit Rises Marginally Despite RM2 Billion Revenue Decline",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2xDUkcwVFItTmFRbzdEWTFtOGl3WDVXYm9UeHJIWV8xOERVMnljcVZSWmVKcG4yU1JjOEx6WGJHUGNzSk0wU2o1WFZxVWhlQUdBd3ZQckZpRmFCOW05ZVpLbU5ENnhNcHhlWlVKZGVuNF9pSGh0cFpnbURiLUd4TlRjWnNQQUZUN0hJTlVRNTducDd6OTdReUpCcEExSE1uSDc3bnctRQ?oc=5",
+     "published": "2026-12-02T13:42:51Z"
+    }
+   ],
+   "published": "2026-12-02T13:42:51Z",
+   "price": {
+    "price": 10.36,
+    "chg_1d": 0.39,
+    "chg_1w": 1.17,
+    "chg_1m": 3.19
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "f4dd5e77a7e6dcaa",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "Fv医院获Maybank提供3000万美元信用额度用于新楼建设",
+   "analysis": "Maybank向Fv医院发放30亿美元信用额度，支持其新建筑项目，显示银行在企业融资领域的活跃度。",
+   "short_term": {
+    "view": "中性",
+    "why": "单笔授信对整体业绩影响有限，短期股价波动可能不大"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的企业授信业务有助于提升利息收入和客户黏性"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Fv Hospital Secures Usd 30 Million Credit Facility from Malayan Banking Berhad to Finance Construction of New Building H",
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeWNraXcweDI2MmxZUFUwMnVMYVp4b2FaTktzSXRkUW1iM0w2WGwzRXhtbmtmNjZzYW5HajNKTl9MbXVYekFjS19hZ3NOMFBDazBIbWJvUXNPckJ2QmV4SGtaRjF0RlBXcGxOR3RBS0k3SW5BVzkzQlQ5UzluaWdaVnRlY3ZYQlA5by0xemk0cVdUZXgtSG1malNndHJPRFhYa205MjRLZkkteFBNMUxQRkVIWGRLVzV0SVU2OU8wOENvQ1p3cW5yelNKaHZrMVZRcmxIc3NXbGNzNTBIU2N4dVNtUXc3azFq?oc=5",
+     "published": "2026-12-02T12:23:14Z"
+    }
+   ],
+   "published": "2026-12-02T12:23:14Z",
+   "price": {
+    "price": 10.36,
+    "chg_1d": 0.39,
+    "chg_1w": 1.17,
+    "chg_1m": 3.19
+   },
+   "topic": "合约订单",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "95dc5f121ee8f343",
@@ -227,151 +705,88 @@
    "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
   },
   {
-   "id": "7777901a49622d66",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 5,
-   "headline_zh": "NVIDIA CEO承认AI芯片被转售至中国，引发监管与治理关注",
-   "analysis": "Jensen Huang在证词中承认公司高价值AI芯片被转移至中国，否认多年对美国出口限制的违背；同时媒体讨论公司董事会和治理改革的难度。此事涉及潜在违规和监管风险，可能导致处罚或业务限制。",
-   "short_term": {
-    "view": "利空",
-    "why": "投资者对合规风险担忧，股价在数天至数周内可能继续下跌"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "若公司能整改并恢复合规，长期业务影响可有限，但监管处罚仍可能拖累盈利"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
-     "source": "Bloomberg",
-     "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html",
-     "published": "2026-12-02T04:06:20Z"
-    },
-    {
-     "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
-     "published": "2026-12-01T23:00:00Z"
-    },
-    {
-     "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-     "published": "2026-12-01T22:22:50Z"
-    },
-    {
-     "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
-     "published": "2026-12-01T22:08:26Z"
-    },
-    {
-     "title": "Is Jensen Huang Nvidia's biggest risk?",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
-     "published": "2026-12-01T21:44:35Z"
-    },
-    {
-     "title": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html",
-     "published": "2026-12-01T21:33:46Z"
-    }
-   ],
-   "published": "2026-12-02T04:06:20Z",
-   "price": {
-    "price": 156.67,
-    "chg_1d": 2.7,
-    "chg_1w": -5.08,
-    "chg_1m": -23.44
-   },
-   "topic": "监管法律|管",
-   "img": "https://s.yimg.com/lo/mysterio/api/59934b5ed9387e3da8cfa8f7748364c8dcf9234dbc6738cc7dec03c428dcb6f8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F28e2715ffdafa4256344e3296695d6a6.jpg",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/59934b5ed9387e3da8cfa8f7748364c8dcf9234dbc6738cc7dec03c428dcb6f8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F28e2715ffdafa4256344e3296695d6a6.jpg"
-  },
-  {
-   "id": "43abec3c8b8e7bcb",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
+   "id": "ed7134fb4338e8c1",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
    "relevant": true,
    "importance": 3,
-   "headline_zh": "NVIDIA与Broadcom领涨，芯片股12月开盘创30年最佳表现",
-   "analysis": "受芯片需求提振，NVIDIA等公司在12月开盘表现强劲，推动整体芯片板块上涨。",
+   "headline_zh": "BIMB将Tenaga Nasional评级下调至持有，因数据中心和关税风险",
+   "analysis": "马来西亚银行BIMB因担忧数据中心业务和电价关税风险，将Tenaga Nasional的评级下调为持有。此举显示分析师对公司未来盈利的不确定性。",
    "short_term": {
-    "view": "利好",
-    "why": "短期内市场情绪提升，股价可能继续走高几天至几周"
+    "view": "利空",
+    "why": "降级消息可能在数天至数周内压制股价"
    },
    "long_term": {
     "view": "中性",
-    "why": "季节性需求波动对一年后业绩影响有限"
+    "why": "若公司能有效管理数据中心和关税风险，长期影响有限"
    },
    "confidence": "高",
    "articles": [
     {
-     "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
-     "published": "2026-12-01T20:23:46Z"
+     "title": "BIMB downgrades Tenaga to hold amid data centre, tariff risks",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TWFBVTkF5YnVqa09RWkdnVXEtRTFFUHY3VUVCaW5YaTgyU2dpaHM2Wk1vcGpWa2dJai1zSTZTU3R5TVZ6WXYwVlZVcFNlYUdv?oc=5",
+     "published": "2026-12-02T02:17:25Z"
     }
    ],
-   "published": "2026-12-01T20:23:46Z",
+   "published": "2026-12-02T02:17:25Z",
    "price": {
-    "price": 156.67,
-    "chg_1d": 2.7,
-    "chg_1w": -5.08,
-    "chg_1m": -23.44
+    "price": 13.02,
+    "chg_1d": -0.15,
+    "chg_1w": 4.16,
+    "chg_1m": -1.06
    },
-   "topic": "行业动态",
-   "img": "https://s.yimg.com/lo/mysterio/api/8899f5bcd9b6608f64dcdb26ae00ca9e5e357429e9946f3886c4077b0a53fb67/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa510c2fa-d3a0-4bca-a09f-0ad89bc535ba",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/8899f5bcd9b6608f64dcdb26ae00ca9e5e357429e9946f3886c4077b0a53fb67/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa510c2fa-d3a0-4bca-a09f-0ad89bc535ba"
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
   },
   {
-   "id": "81b1ffcddaa2c2ea",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
+   "id": "aa86e7a393b2e134",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
    "relevant": true,
-   "importance": 2,
-   "headline_zh": "NVIDIA与Lululemon股价折价背后是创始人持股影响",
-   "analysis": "文章指出NVIDIA股价出现创始人折价现象，与Lululemon相似，暗示市场对高管持股的估值疑虑。",
+   "importance": 3,
+   "headline_zh": "Maybank与MCMTC合作，强化中小企业融资支持",
+   "analysis": "Maybank与马来西亚中小企业信贷公司(MCMTC)达成合作，推出专门针对中型企业的金融产品，旨在提升该细分市场的贷款业务。",
    "short_term": {
-    "view": "中性",
-    "why": "对股价短期波动影响有限，可能维持现有趋势"
+    "view": "利好",
+    "why": "合作公告短期内可能提升市场对银行增长潜力的预期，股价有望在数天至数周内上扬"
    },
    "long_term": {
-    "view": "中性",
-    "why": "创始人持股结构对公司基本面影响不大"
+    "view": "利好",
+    "why": "若能有效拓展中小企业客户，长期将为贷款业务和利差收入提供稳健增长"
    },
-   "confidence": "中",
+   "confidence": "高",
    "articles": [
     {
-     "title": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/the-billionaire-founder-discount-is-real-just-ask-lululemon-and-nvidia-shareholders-200000394.html",
-     "published": "2026-12-01T20:00:00Z"
+     "title": "Maybank in MCMTC tie-up to support mid-tier companies’ growth",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0hNc3dHM3VZU1ltUmlQNUoxcnE1SGgxenlRUktoYTI3TVNLa0o2a250RlhPb0lOMjZhV01lSTBHWnFxMFRlN3o3ZzBOYkd4cFFUVTFrRUVrQVBhZml3c2VnS0J6SkVCVExOb2R3bFlpTXgtV3ZiWktya1FKWHZsdkpfcDNvSDBQVWZaV1dNa2ZndFozWm5ZU0NLTnhkMllmVjJzblZGNVpDUTBsZ0hN?oc=5",
+     "published": "2026-12-02T01:09:41Z"
+    },
+    {
+     "title": "Maybank, MCMTC perkukuh segmen syarikat pertengahan",
+     "source": "Utusan Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcy1OLWtjdTBnZDBzZjhUam1INTVUNDlqcWoyYWRkX2FUMmMtM2dZaVBWSXgzd2drMGNhU3NtMmFNcW9tX0tOUl9fUjI4SlBWSmFnRktxNVhnLUo4Njh2UjNHeUgyb2tacWxFb09sQTVRZm1va0dCR2pfOVM5WnlFQ3RyVkFXM284MWRadW9oakF5MU1scFVPaTV3?oc=5",
+     "published": "2026-12-02T00:48:00Z"
     }
    ],
-   "published": "2026-12-01T20:00:00Z",
+   "published": "2026-12-02T01:09:41Z",
    "price": {
-    "price": 156.67,
-    "chg_1d": 2.7,
-    "chg_1w": -5.08,
-    "chg_1m": -23.44
+    "price": 10.36,
+    "chg_1d": 0.39,
+    "chg_1w": 1.17,
+    "chg_1m": 3.19
    },
-   "topic": "管理层",
-   "img": "https://s.yimg.com/lo/mysterio/api/9e1369650cbc939aa7e2530bfab5737d5f26215df6b0d5eab33999a6fda6a2b9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1392b3e4-ed07-4067-938a-29157eb53224",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/9e1369650cbc939aa7e2530bfab5737d5f26215df6b0d5eab33999a6fda6a2b9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1392b3e4-ed07-4067-938a-29157eb53224"
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
   },
   {
    "type": "macro",
@@ -805,12 +1220,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 28,
+   "n": 27,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 49,
+   "n": 46,
    "how": "RSS"
   },
   "Business Today": {
@@ -819,9 +1234,8 @@
    "how": "RSS"
   },
   "The Malaysian Reserve": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athemalaysianreserve.com+when:",
+   "ok": true,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -830,45 +1244,38 @@
    "how": "RSS"
   },
   "The Star": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athestar.com.my/business+when:",
+   "ok": true,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atheedgemalaysia.com+when:2d&h",
+   "ok": true,
+   "n": 86,
    "how": "Google 新闻"
   },
   "NST": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anst.com.my/business+when:2d&h",
+   "ok": true,
+   "n": 95,
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asinchew.com.my+when:2d&hl=zh-",
+   "ok": true,
+   "n": 26,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-CN&",
+   "ok": true,
+   "n": 5,
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aorientaldaily.com.my+when:2d&",
    "how": "Google 新闻"
   },
   "中国报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Achinapress.com.my+when:2d&hl=",
    "how": "Google 新闻"
   }
  },

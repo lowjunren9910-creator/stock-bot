@@ -52,17 +52,42 @@
    "name": "Big Caring Group Bhd",
    "slug": "big-caring",
    "first_seen": "2026-11-17",
-   "stage": "招股中",
-   "articles": [],
+   "stage": "已上市",
+   "articles": [
+    {
+     "title": "Big Caring Group successfully lists on Bursa Malaysia",
+     "source": "Law.asia",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ESUNZaWFzV04tMUVhVXBJVkJHSDcwZzlZbDJqMlI1anBWUjdYTGU5YW1QUXlnM2NuWnVsOWhVcFBWM0Y0dVVUWFZ6YnM3UC1UcHpVS0hYamF1QTQ?oc=5",
+     "published": "2026-12-01T12:50:10Z"
+    }
+   ],
    "history": [
     {
      "date": "2026-11-17",
      "stage": "招股中"
+    },
+    {
+     "date": "2026-12-03",
+     "stage": "已上市"
     }
    ],
    "ipo_price": 1.08,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-11-20"
+   "updated": "2026-12-03",
+   "market": "Main",
+   "listing_date": "2026-12-01",
+   "ticker": "5358.KL",
+   "perf": {
+    "first_open": 1.15,
+    "first_close": 1.18,
+    "first_day_pct": 9.3,
+    "first_open_pct": 6.5,
+    "last": 1.18,
+    "since_ipo_pct": 9.3,
+    "high": 1.19,
+    "days": 3,
+    "as_of": "2026-12-03"
+   }
   },
   "mydcd": {
    "name": "Mydcd Berhad",
@@ -78,23 +103,54 @@
    ],
    "ipo_price": 0.56,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-11-18"
+   "updated": "2026-11-18",
+   "analysis": {
+    "level": null,
+    "avg": null,
+    "summary": "根据新闻（未读招股书），MyDCD 以每股 0.56 马币在 ACE 市场发行 335 万股，目标募集约 1.876 亿马币。公司主营数据中心工程，行业前景看好，但新闻未透露估值指标、股权结构及具体募资用途，估值合理性仍有不确定性。",
+    "date": "2026-12-03",
+    "file": "analysis/mydcd.json",
+    "basis": "news"
+   },
+   "proceeds_rm_m": 187.6,
+   "business": "MyDCD 是一家工程服务公司，主要为数据中心及相关基础设施提供设计、施工与维护服务，客户包括大型企业及政府机构。"
   },
   "sca-solutions": {
    "name": "Sca Solutions Berhad",
    "slug": "sca-solutions",
    "first_seen": "2026-11-19",
-   "stage": "招股中",
-   "articles": [],
+   "stage": "已上市",
+   "articles": [
+    {
+     "title": "SCA Solutions IPO 2.67x Oversubscribed, All Placement Shares Placed Out",
+     "source": "Minichart",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWFLME1LZjFHUXlxdjY4UlZmRFBKMlV4cHRPd29QSFBQSXdYZ2pfdXFOVUhxcFk5dUh1dHQ1UkJnYV9lUFFOc0M5bG5TZmktdHlGblZWREdRbzM4Tm41Y2VscThuektZemhxS3J0cWtNRkQ1QjJaVXJWUFhySjUzVmhtdFFmTkxzNURGWXViWFVCX3FoMm5xSFRFNUp1V2R4OUxMemxDVW9JNUQ2VXphVFBtT1ZMdWowajA2ZWtJYmg0d2k2ZUlVdERzS2hlMjRPTVRKVy12QUR1bG5zbXRXajlpSEtRRlk?oc=5",
+     "published": "2026-12-01T06:43:00Z"
+    },
+    {
+     "title": "SCA Solutions’ IPO oversubscribed",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFRBRzhVV1gyU2pUMnJpTlpqdXh0ejlCMXRMUWZzYnVHbUFRajRUNjdYRXc0ZjZWcXNWVkxKUkc2MEJVbHRKME4yd0treEtCNFJqWXZMdnpXVk1KY2M5am05RVNfcEotWmwyU2MtRE42UWtaRWNIeW1BQUNHUmtmTWNaeWZfekxtcUdKU0NTbV9KLWgzbFVISg?oc=5",
+     "published": "2026-11-30T23:04:05Z"
+    }
+   ],
    "history": [
     {
      "date": "2026-11-19",
      "stage": "招股中"
+    },
+    {
+     "date": "2026-12-03",
+     "stage": "已上市"
     }
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03",
+   "market": "Main",
+   "listing_date": "2026-12-01",
+   "oversub_times": 2.67,
+   "ticker": null
   },
   "empg": {
    "name": "Empg Group Berhad",
@@ -110,14 +166,55 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03",
+   "analysis": {
+    "level": "强",
+    "avg": 5.0,
+    "summary": "根据新闻（未读招股书），EMPG 以 0.28 令吉发行价募得约 3405 万令吉用于零售扩张，估值被部分机构认为偏高，缺乏财务数据导致估值合理性存疑，最大疑问在于其未来盈利增长能否支撑当前股价。",
+    "date": "2026-12-03",
+    "file": "analysis/empg.json",
+    "basis": "news"
+   },
+   "proceeds_rm_m": 34.05,
+   "business": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。"
   },
   "unioleo": {
    "name": "Unioleo Holdings Berhad",
    "slug": "unioleo",
    "first_seen": "2026-12-02",
    "stage": "招股中",
-   "articles": [],
+   "articles": [
+    {
+     "title": "Waste tyre recycler Unioleo to raise RM20m in ACE Market IPO at 20 sen a share",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDNMV2l3T1FuejVyQWJvZnFrMEctbkx0V2h2dmx6UTY0VEk1MFRCZnZraHQ3aE96SWQydERWYXNLMzRkcDlvTEpMUUFPeUx6cDZ1WEpweGgxd25vZlRKTlJnNjNxZFV0UUdzQ1drOGdpMWdPQkt4TkNMSTdaMElkZ3I2TEc1T1pkMVVIUTAxblV4QWxlWmRQbWVndjd4S0lsQW1hd240ZWVJVU45Yk4xMlZuV1FhejZMYjhzcTg3bw?oc=5",
+     "published": "2026-12-02T09:21:08Z"
+    },
+    {
+     "title": "Unioleo eyes RM20m from ACE Market IPO",
+     "source": "The Sun Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUWttX2J5T3dVRWUxQjZhQUxpTVJkVnRKSUlydVROY0gzSkRYVWpvYWM2eFJaNkt5M1BBZkpkbUl0ZW90ZFlQOFBSQm1TVEt4Q3FpcGR0SVFuSTZEWHNDUU5sZjVqSlFvd0pqd3lINVAxSkhU?oc=5",
+     "published": "2026-12-02T08:34:30Z"
+    },
+    {
+     "title": "Unioleo to raise RM20mil from ACE Market IPO",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVNLemZPMkVpSUY3cW9xUGx4Mmk1OE1FY1J3SnB4bXZsSUc5Qk5VY0VkR0lCcmNFZTZ0UDQ4UWZaWjMyNUMzTi11RVRIdUh3cngtZldqRFg2QVdWcHRIallrd2doMlItaVg4Y3RyMThCYnVqNG9MSVZJaFI2YUR5ajJ0bkk2dWZCRHY2UnlFdS1uTmxDTF9HTjB3?oc=5",
+     "published": "2026-12-02T05:35:18Z"
+    },
+    {
+     "title": "Waste tyre recycler Unioleo launches ACE Market IPO at 20 sen per share",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42Z2pKVUt1bDRnamU1UUdINGI4UG9CdFplY3RSbmttNUxQbC1PYU9iZXNjREJvYklES3FPWUZLU2lVYUZMbV9YUXhSWEFrSzho?oc=5",
+     "published": "2026-12-02T05:36:27Z"
+    },
+    {
+     "title": "Unioleo Holdings Launches IPO At 20 Sen, Targets Listing On December 22",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNHQ4SEJndW1vVjVmZmstd2FSVE4xNEVuWU4tbEVLMFNfMGJnZlg1emRNQVJ6T0JueHFZTnU5THFOczRKQ2M1VjdOZlJ3cnZDQjhkSENmT2I2WUVkbGNLZ0ZGdjQyQmtZZm5sQWpaSkd2WlgyZ2dSdk1fOHA2S2NNVlB2ZXQ5Zm9yTzFlTlRQV0psaHl5eGh6UHlyRGYwNGh4aElOVEtiODhmS3UySU5XTHRkSjE?oc=5",
+     "published": "2026-12-02T04:32:57Z"
+    }
+   ],
    "history": [
     {
      "date": "2026-12-02",
@@ -126,8 +223,38 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03",
+   "market": "ACE",
+   "shares_offered_m": 100.0,
+   "proceeds_rm_m": 20.0,
+   "listing_date": "2026-12-22",
+   "business": "废旧轮胎回收",
+   "sector": "废料回收"
+  },
+  "egh": {
+   "name": "EGH International",
+   "slug": "egh",
+   "first_seen": "2026-12-03",
+   "stage": "已上市",
+   "articles": [
+    {
+     "title": "EGH International sees boardroom changes less than two months after ACE Market debut",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmR2WGE2czBEbGdTblQ4YjRwRzVDUHdHeWNuZFRsZEZrTEpnbzNyNWNfMjR0M3VOM2JlVmRiU2FfdmxRcldnZXZDNHJCWDRIWmIwS2MzQXhqQVhtV3dEUW81dlh5QUlLZVBoWUxEVWxUcU1SN1pWSW1iYzAxQ1dwdzYwM3ZuQ01YbGlCOFJZOGdEM2hSWVROajRtLS1ySG5CdkJFSmZTbHQ0QnlEQXhlVExiU2N1WUZUYVNJNEZIVzYxemhSY0FIR2dMWEthU1k?oc=5",
+     "published": "2026-12-01T10:45:52Z"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "已上市"
+    }
+   ],
+   "market": "ACE",
+   "listing_date": "2026-12-01",
+   "updated": "2026-12-03",
+   "ticker": "0472.KL"
   }
  },
- "updated": "2026-12-02 11:25 UTC"
+ "updated": "2026-12-03 13:52 UTC"
 }

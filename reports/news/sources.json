@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02 11:20 UTC",
+ "updated": "2026-12-03 13:51 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 28,
+   "n": 27,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 49,
+   "n": 46,
    "how": "RSS"
   },
   "Business Today": {
@@ -17,9 +17,8 @@
    "how": "RSS"
   },
   "The Malaysian Reserve": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athemalaysianreserve.com+when:",
+   "ok": true,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -28,45 +27,38 @@
    "how": "RSS"
   },
   "The Star": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athestar.com.my/business+when:",
+   "ok": true,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atheedgemalaysia.com+when:2d&h",
+   "ok": true,
+   "n": 86,
    "how": "Google 新闻"
   },
   "NST": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anst.com.my/business+when:2d&h",
+   "ok": true,
+   "n": 95,
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asinchew.com.my+when:2d&hl=zh-",
+   "ok": true,
+   "n": 26,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-CN&",
+   "ok": true,
+   "n": 5,
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aorientaldaily.com.my+when:2d&",
    "how": "Google 新闻"
   },
   "中国报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Achinapress.com.my+when:2d&hl=",
    "how": "Google 新闻"
   }
  }
