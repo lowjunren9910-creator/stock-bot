@@ -1378,282 +1378,282 @@
  },
  "BBCA.JK": {
   "name": "Bank Central Asia",
-  "price": 6175.0,
-  "chg_1d": 1.65,
+  "price": 5950.0,
+  "chg_1d": -3.64,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BBRI.JK": {
   "name": "Bank Rakyat",
-  "price": 3100.0,
-  "chg_1d": -0.64,
+  "price": 3070.0,
+  "chg_1d": -0.97,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BMRI.JK": {
   "name": "Bank Mandiri",
-  "price": 4040.0,
-  "chg_1d": -2.18,
+  "price": 4000.0,
+  "chg_1d": -0.99,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BRIS.JK": {
   "name": "Bank Syariah",
-  "price": 1185.0,
-  "chg_1d": -0.84,
+  "price": 1140.0,
+  "chg_1d": -3.8,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ARTO.JK": {
   "name": "Bank Jago",
-  "price": 580.0,
-  "chg_1d": -0.85,
+  "price": 575.0,
+  "chg_1d": -0.86,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BBNI.JK": {
   "name": "Bank Negara",
-  "price": 3650.0,
-  "chg_1d": -1.08,
+  "price": 3620.0,
+  "chg_1d": -0.82,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "TPIA.JK": {
   "name": "Chandra Asri",
-  "price": 1380.0,
-  "chg_1d": 1.1,
+  "price": 1425.0,
+  "chg_1d": 3.26,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BRPT.JK": {
   "name": "Barito Pacific",
-  "price": 745.0,
-  "chg_1d": -3.87,
+  "price": 760.0,
+  "chg_1d": 2.01,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "UNTR.JK": {
   "name": "United Tractors",
-  "price": 24750.0,
-  "chg_1d": 0.2,
+  "price": 25000.0,
+  "chg_1d": 1.01,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ANTM.JK": {
   "name": "Aneka Tambang",
-  "price": 2740.0,
-  "chg_1d": -1.44,
+  "price": 2800.0,
+  "chg_1d": 2.19,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MDKA.JK": {
   "name": "Merdeka Copper",
-  "price": 2030.0,
-  "chg_1d": -1.46,
+  "price": 2040.0,
+  "chg_1d": 0.49,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "INKP.JK": {
   "name": "Indah Kiat",
-  "price": 6300.0,
-  "chg_1d": 1.2,
+  "price": 6225.0,
+  "chg_1d": -1.19,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "INCO.JK": {
   "name": "Vale Indonesia",
-  "price": 3820.0,
-  "chg_1d": -2.05,
+  "price": 3770.0,
+  "chg_1d": -1.31,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SMGR.JK": {
   "name": "Semen Indonesia",
-  "price": 1560.0,
-  "chg_1d": -1.27,
+  "price": 1535.0,
+  "chg_1d": -1.6,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "HRUM.JK": {
   "name": "Harum Energy",
   "price": 685.0,
-  "chg_1d": -2.14,
-  "currency": "IDR",
-  "market": "idx",
-  "sector": "原材料",
-  "date": "2026-12-02"
- },
- "TLKM.JK": {
-  "name": "Telkom",
-  "price": 2070.0,
-  "chg_1d": -4.17,
-  "currency": "IDR",
-  "market": "idx",
-  "sector": "电讯媒体",
-  "date": "2026-12-02"
- },
- "ISAT.JK": {
-  "name": "Indosat",
-  "price": 1470.0,
-  "chg_1d": 1.73,
-  "currency": "IDR",
-  "market": "idx",
-  "sector": "电讯媒体",
-  "date": "2026-12-02"
- },
- "EXCL.JK": {
-  "name": "XL Axiata",
-  "price": 1810.0,
-  "chg_1d": -0.55,
-  "currency": "IDR",
-  "market": "idx",
-  "sector": "电讯媒体",
-  "date": "2026-12-02"
- },
- "ICBP.JK": {
-  "name": "Indofood CBP",
-  "price": 7200.0,
   "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
+  "sector": "原材料",
+  "date": "2026-12-03"
+ },
+ "TLKM.JK": {
+  "name": "Telkom",
+  "price": 2080.0,
+  "chg_1d": 0.48,
+  "currency": "IDR",
+  "market": "idx",
+  "sector": "电讯媒体",
+  "date": "2026-12-03"
+ },
+ "ISAT.JK": {
+  "name": "Indosat",
+  "price": 1450.0,
+  "chg_1d": -1.36,
+  "currency": "IDR",
+  "market": "idx",
+  "sector": "电讯媒体",
+  "date": "2026-12-03"
+ },
+ "EXCL.JK": {
+  "name": "XL Axiata",
+  "price": 1835.0,
+  "chg_1d": 1.38,
+  "currency": "IDR",
+  "market": "idx",
+  "sector": "电讯媒体",
+  "date": "2026-12-03"
+ },
+ "ICBP.JK": {
+  "name": "Indofood CBP",
+  "price": 7225.0,
+  "chg_1d": 0.35,
+  "currency": "IDR",
+  "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "INDF.JK": {
   "name": "Indofood",
   "price": 7375.0,
-  "chg_1d": 1.03,
-  "currency": "IDR",
-  "market": "idx",
-  "sector": "必需消费",
-  "date": "2026-12-02"
- },
- "UNVR.JK": {
-  "name": "Unilever ID",
-  "price": 1665.0,
   "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
+ },
+ "UNVR.JK": {
+  "name": "Unilever ID",
+  "price": 1650.0,
+  "chg_1d": -0.9,
+  "currency": "IDR",
+  "market": "idx",
+  "sector": "必需消费",
+  "date": "2026-12-03"
  },
  "AMRT.JK": {
   "name": "Alfamart",
-  "price": 1060.0,
+  "price": 1055.0,
   "chg_1d": -0.47,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SIDO.JK": {
   "name": "Sido Muncul",
-  "price": 334.0,
-  "chg_1d": -2.34,
+  "price": 338.0,
+  "chg_1d": 1.2,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ASII.JK": {
   "name": "Astra",
-  "price": 5775.0,
-  "chg_1d": -2.12,
+  "price": 5575.0,
+  "chg_1d": -3.46,
   "currency": "IDR",
   "market": "idx",
   "sector": "工业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "JSMR.JK": {
   "name": "Jasa Marga",
-  "price": 2620.0,
-  "chg_1d": 1.95,
+  "price": 2650.0,
+  "chg_1d": 1.15,
   "currency": "IDR",
   "market": "idx",
   "sector": "工业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ADRO.JK": {
   "name": "Adaro",
-  "price": 2600.0,
-  "chg_1d": 0.0,
+  "price": 2610.0,
+  "chg_1d": 0.38,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PTBA.JK": {
   "name": "Bukit Asam",
-  "price": 3150.0,
-  "chg_1d": 1.94,
+  "price": 3200.0,
+  "chg_1d": 1.59,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MEDC.JK": {
   "name": "Medco",
-  "price": 1295.0,
-  "chg_1d": 4.02,
+  "price": 1265.0,
+  "chg_1d": -2.32,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ITMG.JK": {
   "name": "Indo Tambangraya",
   "price": 25000.0,
-  "chg_1d": -0.2,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "AKRA.JK": {
   "name": "AKR",
-  "price": 1255.0,
-  "chg_1d": -2.71,
+  "price": 1265.0,
+  "chg_1d": 0.8,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "CPIN.JK": {
   "name": "Charoen Pokphand",
-  "price": 2390.0,
-  "chg_1d": -0.83,
+  "price": 2330.0,
+  "chg_1d": -2.51,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "KLBF.JK": {
   "name": "Kalbe Farma",
@@ -1662,43 +1662,43 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "医疗保健",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PGAS.JK": {
   "name": "PGN",
-  "price": 1600.0,
-  "chg_1d": 0.63,
+  "price": 1590.0,
+  "chg_1d": -0.62,
   "currency": "IDR",
   "market": "idx",
   "sector": "公用事业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "GOTO.JK": {
   "name": "GoTo",
-  "price": 26.0,
-  "chg_1d": 0.0,
+  "price": 27.0,
+  "chg_1d": 3.85,
   "currency": "IDR",
   "market": "idx",
   "sector": "科技",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MAPI.JK": {
   "name": "Mitra Adiperkasa",
-  "price": 1060.0,
-  "chg_1d": 1.44,
+  "price": 1055.0,
+  "chg_1d": -0.47,
   "currency": "IDR",
   "market": "idx",
   "sector": "非必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "TOWR.JK": {
   "name": "Sarana Menara",
-  "price": 378.0,
-  "chg_1d": -0.53,
+  "price": 374.0,
+  "chg_1d": -1.06,
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "8621.KL": {
   "name": "Lpi",
@@ -3080,38 +3080,38 @@
  "CASA.JK": {
   "name": "Capital Financial Indonesia",
   "price": 1875.0,
-  "chg_1d": 0.27,
-  "currency": "IDR",
-  "market": "idx",
-  "sector": "金融",
-  "date": "2026-12-02"
- },
- "MEGA.JK": {
-  "name": "Bank Mega",
-  "price": 1970.0,
   "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
+ },
+ "MEGA.JK": {
+  "name": "Bank Mega",
+  "price": 1965.0,
+  "chg_1d": -0.25,
+  "currency": "IDR",
+  "market": "idx",
+  "sector": "金融",
+  "date": "2026-12-03"
  },
  "BSWD.JK": {
   "name": "Bank Of India Indonesia",
-  "price": 4240.0,
-  "chg_1d": 0.95,
+  "price": 4230.0,
+  "chg_1d": -0.24,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "NISP.JK": {
   "name": "Bank OCBC NISP",
-  "price": 1210.0,
-  "chg_1d": 1.68,
+  "price": 1215.0,
+  "chg_1d": 0.41,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BTPN.JK": {
   "name": "Bank SMBC Indonesia",
@@ -3124,48 +3124,48 @@
  },
  "SRTG.JK": {
   "name": "Saratoga Investama Sedaya",
-  "price": 1740.0,
-  "chg_1d": -1.69,
+  "price": 1735.0,
+  "chg_1d": -0.29,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BINA.JK": {
   "name": "Bank Ina Perdana",
-  "price": 4030.0,
-  "chg_1d": 2.28,
+  "price": 3990.0,
+  "chg_1d": -0.99,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "LIFE.JK": {
   "name": "MSIG Life Insurance Indonesia T",
-  "price": 9150.0,
-  "chg_1d": -1.88,
+  "price": 9200.0,
+  "chg_1d": 0.55,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PNBN.JK": {
   "name": "Bank Pan Indonesia",
-  "price": 800.0,
-  "chg_1d": 0.63,
+  "price": 795.0,
+  "chg_1d": -0.62,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BBTN.JK": {
   "name": "Bank Tabungan Negara",
-  "price": 1015.0,
-  "chg_1d": -3.79,
+  "price": 1000.0,
+  "chg_1d": -1.48,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SMMA.JK": {
   "name": "Sinarmas Multiartha",
@@ -3174,187 +3174,187 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BDMN.JK": {
   "name": "Bank Danamon Indonesia",
-  "price": 4950.0,
-  "chg_1d": 4.21,
+  "price": 4940.0,
+  "chg_1d": -0.2,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BNGA.JK": {
   "name": "CIMB Niaga",
-  "price": 1635.0,
-  "chg_1d": 0.31,
+  "price": 1650.0,
+  "chg_1d": 0.92,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BNLI.JK": {
   "name": "Bank Permata",
-  "price": 1725.0,
-  "chg_1d": 25.0,
+  "price": 1605.0,
+  "chg_1d": -6.96,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "AMMN.JK": {
   "name": "Amman Mineral Internasional",
-  "price": 3580.0,
-  "chg_1d": -1.92,
+  "price": 3740.0,
+  "chg_1d": 4.47,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "EMAS.JK": {
   "name": "Merdeka Gold Resources",
-  "price": 4780.0,
-  "chg_1d": -0.62,
+  "price": 5100.0,
+  "chg_1d": 6.69,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ADMR.JK": {
   "name": "Alamtri Minerals Indonesia",
   "price": 1215.0,
-  "chg_1d": 0.83,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "NCKL.JK": {
   "name": "Trimegah Bangun (Harita Nickel)",
-  "price": 735.0,
+  "price": 730.0,
   "chg_1d": -0.68,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MBMA.JK": {
   "name": "Merdeka Battery",
-  "price": 400.0,
-  "chg_1d": 1.01,
+  "price": 396.0,
+  "chg_1d": -1.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "TINS.JK": {
   "name": "TIMAH (Persero)",
-  "price": 3180.0,
-  "chg_1d": -1.24,
+  "price": 3270.0,
+  "chg_1d": 2.83,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ARCI.JK": {
   "name": "Archi Indonesia",
-  "price": 865.0,
-  "chg_1d": -1.7,
+  "price": 900.0,
+  "chg_1d": 4.05,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PTRO.JK": {
   "name": "Petrosea",
-  "price": 2510.0,
-  "chg_1d": -1.95,
+  "price": 2490.0,
+  "chg_1d": -0.8,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "TKIM.JK": {
   "name": "Pabrik Kertas Tjiwi Kimia",
   "price": 5600.0,
-  "chg_1d": -1.32,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "INTP.JK": {
   "name": "Indocement Tunggal Prakarsa",
-  "price": 6225.0,
-  "chg_1d": -1.19,
+  "price": 6300.0,
+  "chg_1d": 1.2,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "AVIA.JK": {
   "name": "Avia Avian",
-  "price": 334.0,
-  "chg_1d": -1.18,
+  "price": 338.0,
+  "chg_1d": 1.2,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BRMS.JK": {
   "name": "Bumi Resources Minerals",
-  "price": 314.0,
-  "chg_1d": -6.55,
+  "price": 320.0,
+  "chg_1d": 1.91,
   "currency": "IDR",
   "market": "idx",
   "sector": "原材料",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BYAN.JK": {
   "name": "Bayan Resources",
   "price": 9675.0,
-  "chg_1d": -1.28,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "DSSA.JK": {
   "name": "Dian Swastatika Sentosa",
-  "price": 595.0,
-  "chg_1d": -4.03,
+  "price": 610.0,
+  "chg_1d": 2.52,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "AADI.JK": {
   "name": "Adaro Andalan",
-  "price": 10700.0,
-  "chg_1d": -1.38,
+  "price": 10675.0,
+  "chg_1d": -0.23,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BUMI.JK": {
   "name": "Bumi Resources",
-  "price": 147.0,
-  "chg_1d": -2.0,
+  "price": 151.0,
+  "chg_1d": 2.72,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "CUAN.JK": {
   "name": "Petrindo Jaya Kreasi",
-  "price": 392.0,
-  "chg_1d": -3.92,
+  "price": 390.0,
+  "chg_1d": -0.51,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "GEMS.JK": {
   "name": "Golden Energy Mines",
@@ -3363,34 +3363,34 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ENRG.JK": {
   "name": "Energi Mega Persada",
-  "price": 725.0,
-  "chg_1d": 4.32,
+  "price": 705.0,
+  "chg_1d": -2.76,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "INDY.JK": {
   "name": "Indika Energy",
-  "price": 1675.0,
-  "chg_1d": 1.21,
+  "price": 1690.0,
+  "chg_1d": 0.9,
   "currency": "IDR",
   "market": "idx",
   "sector": "能源",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "DCII.JK": {
   "name": "DCI Indonesia",
-  "price": 134975.0,
-  "chg_1d": -0.07,
+  "price": 135000.0,
+  "chg_1d": 0.02,
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MPRO.JK": {
   "name": "Maha Properti Indonesia",
@@ -3399,25 +3399,25 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PANI.JK": {
   "name": "Pantai Indah Kapuk Dua",
-  "price": 3400.0,
-  "chg_1d": -3.41,
+  "price": 3320.0,
+  "chg_1d": -2.35,
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MKPI.JK": {
   "name": "Metropolitan Kentjana",
-  "price": 17300.0,
-  "chg_1d": -1.14,
+  "price": 17275.0,
+  "chg_1d": -0.14,
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "CBDK.JK": {
   "name": "Bangun Kosambi Sukses",
@@ -3435,16 +3435,16 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "DNET.JK": {
   "name": "Indoritel Makmur Internasional",
-  "price": 9925.0,
-  "chg_1d": -4.57,
+  "price": 9700.0,
+  "chg_1d": -2.27,
   "currency": "IDR",
   "market": "idx",
   "sector": "电讯媒体",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MORA.JK": {
   "name": "Ekamas Mora Republik",
@@ -3453,196 +3453,196 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "电讯媒体",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MTEL.JK": {
   "name": "Dayamitra Telekomunikasi",
-  "price": 266.0,
-  "chg_1d": -1.48,
+  "price": 258.0,
+  "chg_1d": -3.01,
   "currency": "IDR",
   "market": "idx",
   "sector": "电讯媒体",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "TBIG.JK": {
   "name": "Tower Bersama Infrastructure Tb",
-  "price": 1365.0,
-  "chg_1d": 0.0,
+  "price": 1380.0,
+  "chg_1d": 1.1,
   "currency": "IDR",
   "market": "idx",
   "sector": "电讯媒体",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "EMTK.JK": {
   "name": "Elang Mahkota",
-  "price": 290.0,
+  "price": 292.0,
   "chg_1d": 0.69,
   "currency": "IDR",
   "market": "idx",
   "sector": "电讯媒体",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "HMSP.JK": {
   "name": "H.M. Sampoerna",
-  "price": 675.0,
-  "chg_1d": 3.85,
+  "price": 650.0,
+  "chg_1d": -3.7,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "CMRY.JK": {
   "name": "Cisarua Mountain Dairy",
-  "price": 4300.0,
-  "chg_1d": -0.92,
+  "price": 4400.0,
+  "chg_1d": 2.33,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MYOR.JK": {
   "name": "Mayora Indah",
-  "price": 1510.0,
-  "chg_1d": -1.31,
+  "price": 1500.0,
+  "chg_1d": -0.66,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "GGRM.JK": {
   "name": "Gudang Garam",
-  "price": 17000.0,
-  "chg_1d": 2.1,
+  "price": 17400.0,
+  "chg_1d": 2.35,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ULTJ.JK": {
   "name": "Ultrajaya Milk Industry & Tradi",
-  "price": 2010.0,
-  "chg_1d": 0.0,
+  "price": 2000.0,
+  "chg_1d": -0.5,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "ADES.JK": {
   "name": "Akasha Wira International",
-  "price": 27800.0,
-  "chg_1d": -0.71,
+  "price": 29000.0,
+  "chg_1d": 4.32,
   "currency": "IDR",
   "market": "idx",
   "sector": "必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BREN.JK": {
   "name": "Barito Renewables",
-  "price": 2930.0,
-  "chg_1d": 5.4,
+  "price": 2800.0,
+  "chg_1d": -4.44,
   "currency": "IDR",
   "market": "idx",
   "sector": "公用事业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "CDIA.JK": {
   "name": "Chandra Daya Investasi",
-  "price": 396.0,
-  "chg_1d": -2.94,
+  "price": 398.0,
+  "chg_1d": 0.51,
   "currency": "IDR",
   "market": "idx",
   "sector": "公用事业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PGEO.JK": {
   "name": "Pertamina Geothermal",
-  "price": 895.0,
-  "chg_1d": 2.87,
+  "price": 890.0,
+  "chg_1d": -0.56,
   "currency": "IDR",
   "market": "idx",
   "sector": "公用事业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "POWR.JK": {
   "name": "Cikarang Listrindo",
-  "price": 900.0,
-  "chg_1d": -0.55,
+  "price": 880.0,
+  "chg_1d": -2.22,
   "currency": "IDR",
   "market": "idx",
   "sector": "公用事业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "IMPC.JK": {
   "name": "Impack Pratama Industri",
-  "price": 750.0,
-  "chg_1d": 0.67,
+  "price": 740.0,
+  "chg_1d": -1.33,
   "currency": "IDR",
   "market": "idx",
   "sector": "工业",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "PGUN.JK": {
   "name": "Pradiksi Gunatama",
   "price": 8100.0,
-  "chg_1d": -0.61,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "TAPG.JK": {
   "name": "Triputra Agro Persada",
   "price": 1730.0,
-  "chg_1d": -0.29,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "FAPA.JK": {
   "name": "FAP Agri",
-  "price": 7150.0,
-  "chg_1d": -0.35,
+  "price": 7175.0,
+  "chg_1d": 0.35,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "JARR.JK": {
   "name": "Jhonlin Agro Raya",
-  "price": 2240.0,
-  "chg_1d": -0.44,
+  "price": 2210.0,
+  "chg_1d": -1.34,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SMAR.JK": {
   "name": "Sinar Mas Agro Resources and Te",
-  "price": 5975.0,
-  "chg_1d": 0.84,
+  "price": 5800.0,
+  "chg_1d": -2.93,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "AALI.JK": {
   "name": "Astra Agro Lestari",
-  "price": 9575.0,
-  "chg_1d": 4.08,
+  "price": 9550.0,
+  "chg_1d": -0.26,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "JPFA.JK": {
   "name": "Japfa Comfeed Indonesia",
-  "price": 1485.0,
-  "chg_1d": -1.66,
+  "price": 1450.0,
+  "chg_1d": -2.36,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SRAJ.JK": {
   "name": "Sejahteraraya Anugrahjaya",
@@ -3651,52 +3651,52 @@
   "currency": "IDR",
   "market": "idx",
   "sector": "医疗保健",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SILO.JK": {
   "name": "Siloam International Hospitals",
-  "price": 1645.0,
-  "chg_1d": -0.3,
+  "price": 1600.0,
+  "chg_1d": -2.74,
   "currency": "IDR",
   "market": "idx",
   "sector": "医疗保健",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MIKA.JK": {
   "name": "Mitra Keluarga Karyasehat",
-  "price": 1485.0,
-  "chg_1d": -1.0,
+  "price": 1460.0,
+  "chg_1d": -1.68,
   "currency": "IDR",
   "market": "idx",
   "sector": "医疗保健",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "BELI.JK": {
   "name": "Global Digital Niaga",
   "price": 189.0,
-  "chg_1d": -0.53,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "非必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MDIY.JK": {
   "name": "Daya Intiguna Yasa",
   "price": 750.0,
-  "chg_1d": -3.23,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "非必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MAPA.JK": {
   "name": "Map Aktif Adiperkasa",
   "price": 615.0,
-  "chg_1d": -3.91,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "非必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MGLV.JK": {
   "name": "NexAI Digital Infrastruktur",
@@ -3718,21 +3718,21 @@
  },
  "BUKA.JK": {
   "name": "Bukalapak",
-  "price": 113.0,
-  "chg_1d": -2.59,
+  "price": 111.0,
+  "chg_1d": -1.77,
   "currency": "IDR",
   "market": "idx",
   "sector": "非必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "MLPT.JK": {
   "name": "Multipolar Technology",
-  "price": 330.0,
-  "chg_1d": 0.0,
+  "price": 328.0,
+  "chg_1d": -0.61,
   "currency": "IDR",
   "market": "idx",
   "sector": "科技",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "SKHY": {
   "name": "SK hynix",
@@ -5014,30 +5014,30 @@
  },
  "BSIM.JK": {
   "name": "Bank Sinarmas",
-  "price": 750.0,
-  "chg_1d": -0.66,
+  "price": 740.0,
+  "chg_1d": -1.33,
   "currency": "IDR",
   "market": "idx",
   "sector": "金融",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "NSSS.JK": {
   "name": "Nusantara Sawit Sejahtera",
   "price": 680.0,
-  "chg_1d": -5.56,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "种植",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "VKTR.JK": {
   "name": "VKTR Teknologi Mobilitas",
   "price": 316.0,
-  "chg_1d": -2.47,
+  "chg_1d": 0.0,
   "currency": "IDR",
   "market": "idx",
   "sector": "非必需消费",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "WFC-PL": {
   "name": "Wells Fargo & Company 7.50% Non",
@@ -5104,12 +5104,12 @@
  },
  "PWON.JK": {
   "name": "Pakuwon Jati",
-  "price": 326.0,
-  "chg_1d": 0.62,
+  "price": 324.0,
+  "chg_1d": -0.61,
   "currency": "IDR",
   "market": "idx",
   "sector": "房地产",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "WDC": {
   "name": "Western Digital",
