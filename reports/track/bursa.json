@@ -2,7 +2,7 @@
  "market": "bursa",
  "market_name": "🇲🇾 大马股市 Bursa",
  "benchmark": "FBM KLCI",
- "updated": "2026-12-02 09:16 UTC",
+ "updated": "2026-12-03 09:16 UTC",
  "horizons": {
   "1w": "1 周",
   "1m": "1 个月",
@@ -12,18 +12,18 @@
  "summary": {
   "focus": {
    "name": "每日焦点",
-   "picks": 105,
+   "picks": 110,
    "1w": {
-    "n": 80,
-    "avg_ret": -1.19,
-    "avg_excess": -0.76,
-    "hit_rate": 35
+    "n": 85,
+    "avg_ret": -0.4,
+    "avg_excess": -0.1,
+    "hit_rate": 36
    },
    "1m": {
-    "n": 0,
-    "avg_ret": null,
-    "avg_excess": null,
-    "hit_rate": null
+    "n": 5,
+    "avg_ret": -8.07,
+    "avg_excess": -6.48,
+    "hit_rate": 40
    },
    "3m": {
     "n": 0,
@@ -32,26 +32,26 @@
     "hit_rate": null
    },
    "now": {
-    "n": 100,
-    "avg_ret": 2.78,
-    "avg_excess": 1.84,
-    "hit_rate": 44
+    "n": 105,
+    "avg_ret": 4.41,
+    "avg_excess": 3.93,
+    "hit_rate": 50
    }
   },
   "oversold": {
    "name": "错杀股",
-   "picks": 105,
+   "picks": 110,
    "1w": {
-    "n": 80,
-    "avg_ret": -1.23,
-    "avg_excess": -0.81,
-    "hit_rate": 51
+    "n": 85,
+    "avg_ret": -0.62,
+    "avg_excess": -0.32,
+    "hit_rate": 54
    },
    "1m": {
-    "n": 0,
-    "avg_ret": null,
-    "avg_excess": null,
-    "hit_rate": null
+    "n": 5,
+    "avg_ret": -0.93,
+    "avg_excess": 0.66,
+    "hit_rate": 60
    },
    "3m": {
     "n": 0,
@@ -60,26 +60,26 @@
     "hit_rate": null
    },
    "now": {
-    "n": 100,
-    "avg_ret": 0.72,
-    "avg_excess": -0.22,
+    "n": 105,
+    "avg_ret": 0.57,
+    "avg_excess": 0.09,
     "hit_rate": 56
    }
   },
   "growth": {
    "name": "成长股",
-   "picks": 105,
+   "picks": 110,
    "1w": {
-    "n": 80,
-    "avg_ret": -4.78,
-    "avg_excess": -4.36,
-    "hit_rate": 26
+    "n": 85,
+    "avg_ret": -4.05,
+    "avg_excess": -3.74,
+    "hit_rate": 29
    },
    "1m": {
-    "n": 0,
-    "avg_ret": null,
-    "avg_excess": null,
-    "hit_rate": null
+    "n": 5,
+    "avg_ret": -9.23,
+    "avg_excess": -7.64,
+    "hit_rate": 0
    },
    "3m": {
     "n": 0,
@@ -88,26 +88,26 @@
     "hit_rate": null
    },
    "now": {
-    "n": 100,
-    "avg_ret": -2.97,
-    "avg_excess": -3.91,
-    "hit_rate": 36
+    "n": 105,
+    "avg_ret": -2.17,
+    "avg_excess": -2.64,
+    "hit_rate": 38
    }
   },
   "double_kill": {
    "name": "双杀股",
-   "picks": 55,
+   "picks": 56,
    "1w": {
-    "n": 50,
-    "avg_ret": -2.5,
-    "avg_excess": -1.63,
-    "hit_rate": 68
+    "n": 51,
+    "avg_ret": -2.34,
+    "avg_excess": -1.52,
+    "hit_rate": 67
    },
    "1m": {
-    "n": 0,
-    "avg_ret": null,
-    "avg_excess": null,
-    "hit_rate": null
+    "n": 3,
+    "avg_ret": -5.46,
+    "avg_excess": -3.87,
+    "hit_rate": 67
    },
    "3m": {
     "n": 0,
@@ -116,19 +116,19 @@
     "hit_rate": null
    },
    "now": {
-    "n": 54,
-    "avg_ret": -1.08,
-    "avg_excess": -1.79,
-    "hit_rate": 59
+    "n": 55,
+    "avg_ret": -0.85,
+    "avg_excess": -1.13,
+    "hit_rate": 55
    }
   }
  },
  "picks": [
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "focus",
-   "ticker": "3255.KL",
-   "name": "Heineken Malaysia",
+   "ticker": "0291.KL",
+   "name": "Chb",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -140,37 +140,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
-   "strategy": "focus",
-   "ticker": "5168.KL",
-   "name": "Hartalega",
-   "ret_1w": null,
-   "ex_1w": null,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": null,
-   "ex_now": null,
-   "days": 0.0
-  },
-  {
-   "date": "2026-12-02",
-   "strategy": "focus",
-   "ticker": "0245.KL",
-   "name": "Mnhldg",
-   "ret_1w": null,
-   "ex_1w": null,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": null,
-   "ex_now": null,
-   "days": 0.0
-  },
-  {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "focus",
    "ticker": "0270.KL",
    "name": "NationGate",
@@ -185,10 +155,10 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "focus",
-   "ticker": "5555.KL",
-   "name": "Sunway Healthcare",
+   "ticker": "5327.KL",
+   "name": "Megafb",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -200,7 +170,37 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "strategy": "focus",
+   "ticker": "5272.KL",
+   "name": "Ranhill Utilities",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": null,
+   "ex_now": null,
+   "days": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "strategy": "focus",
+   "ticker": "0245.KL",
+   "name": "Mnhldg",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": null,
+   "ex_now": null,
+   "days": 0.0
+  },
+  {
+   "date": "2026-12-03",
    "strategy": "oversold",
    "ticker": "4324.KL",
    "name": "Hengyuan",
@@ -215,7 +215,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "oversold",
    "ticker": "5199.KL",
    "name": "Hibiscus Petroleum",
@@ -230,7 +230,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "oversold",
    "ticker": "4707.KL",
    "name": "Nestle",
@@ -245,22 +245,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
-   "strategy": "oversold",
-   "ticker": "0223.KL",
-   "name": "Samaiden",
-   "ret_1w": null,
-   "ex_1w": null,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": null,
-   "ex_now": null,
-   "days": 0.0
-  },
-  {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "oversold",
    "ticker": "8869.KL",
    "name": "Press Metal",
@@ -275,7 +260,22 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "strategy": "oversold",
+   "ticker": "0223.KL",
+   "name": "Samaiden",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": null,
+   "ex_now": null,
+   "days": 0.0
+  },
+  {
+   "date": "2026-12-03",
    "strategy": "growth",
    "ticker": "0097.KL",
    "name": "ViTrox",
@@ -290,7 +290,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "growth",
    "ticker": "4324.KL",
    "name": "Hengyuan",
@@ -305,7 +305,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "growth",
    "ticker": "5292.KL",
    "name": "UWC",
@@ -320,7 +320,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "growth",
    "ticker": "0291.KL",
    "name": "Chb",
@@ -335,7 +335,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "growth",
    "ticker": "5199.KL",
    "name": "Hibiscus Petroleum",
@@ -350,7 +350,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "strategy": "double_kill",
    "ticker": "3255.KL",
    "name": "Heineken Malaysia",
@@ -365,6 +365,246 @@
    "days": 0.0
   },
   {
+   "date": "2026-12-02",
+   "strategy": "focus",
+   "ticker": "3255.KL",
+   "name": "Heineken Malaysia",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.0,
+   "ex_now": 0.41,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "focus",
+   "ticker": "5168.KL",
+   "name": "Hartalega",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -3.7,
+   "ex_now": -3.29,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "focus",
+   "ticker": "0245.KL",
+   "name": "Mnhldg",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 4.33,
+   "ex_now": 4.75,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "focus",
+   "ticker": "0270.KL",
+   "name": "NationGate",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 6.43,
+   "ex_now": 6.85,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "focus",
+   "ticker": "5555.KL",
+   "name": "Sunway Healthcare",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.0,
+   "ex_now": 0.41,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "oversold",
+   "ticker": "4324.KL",
+   "name": "Hengyuan",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -3.15,
+   "ex_now": -2.73,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "oversold",
+   "ticker": "5199.KL",
+   "name": "Hibiscus Petroleum",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -1.08,
+   "ex_now": -0.67,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "oversold",
+   "ticker": "4707.KL",
+   "name": "Nestle",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -0.08,
+   "ex_now": 0.33,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "oversold",
+   "ticker": "0223.KL",
+   "name": "Samaiden",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 2.86,
+   "ex_now": 3.27,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "oversold",
+   "ticker": "8869.KL",
+   "name": "Press Metal",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -1.23,
+   "ex_now": -0.81,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "growth",
+   "ticker": "0097.KL",
+   "name": "ViTrox",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 1.05,
+   "ex_now": 1.47,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "growth",
+   "ticker": "4324.KL",
+   "name": "Hengyuan",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -3.15,
+   "ex_now": -2.73,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "growth",
+   "ticker": "5292.KL",
+   "name": "UWC",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.99,
+   "ex_now": 1.41,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "growth",
+   "ticker": "0291.KL",
+   "name": "Chb",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 11.22,
+   "ex_now": 11.63,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "growth",
+   "ticker": "5199.KL",
+   "name": "Hibiscus Petroleum",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -1.08,
+   "ex_now": -0.67,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "double_kill",
+   "ticker": "3255.KL",
+   "name": "Heineken Malaysia",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.0,
+   "ex_now": 0.41,
+   "days": 1.0
+  },
+  {
    "date": "2026-12-01",
    "strategy": "focus",
    "ticker": "5227.KL",
@@ -375,9 +615,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.11,
-   "ex_now": 1.46,
-   "days": 1.0
+   "ret_now": 0.74,
+   "ex_now": 1.5,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -390,9 +630,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -2.54,
-   "ex_now": -2.18,
-   "days": 1.0
+   "ret_now": -3.73,
+   "ex_now": -2.97,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -405,9 +645,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.78,
-   "ex_now": 2.13,
-   "days": 1.0
+   "ret_now": 4.14,
+   "ex_now": 4.91,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -420,9 +660,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.26,
-   "ex_now": 0.61,
-   "days": 1.0
+   "ret_now": -2.09,
+   "ex_now": -1.32,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -435,9 +675,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -1.08,
-   "ex_now": -0.72,
-   "days": 1.0
+   "ret_now": -1.29,
+   "ex_now": -0.52,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -450,9 +690,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.62,
-   "ex_now": 3.98,
-   "days": 1.0
+   "ret_now": 0.36,
+   "ex_now": 1.13,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -465,9 +705,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.78,
-   "ex_now": 3.13,
-   "days": 1.0
+   "ret_now": 1.67,
+   "ex_now": 2.43,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -480,9 +720,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.02,
-   "ex_now": 0.37,
-   "days": 1.0
+   "ret_now": -0.06,
+   "ex_now": 0.7,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -495,9 +735,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.82,
-   "ex_now": 1.18,
-   "days": 1.0
+   "ret_now": 3.7,
+   "ex_now": 4.47,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -510,9 +750,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -2.54,
-   "ex_now": -2.18,
-   "days": 1.0
+   "ret_now": -3.73,
+   "ex_now": -2.97,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -525,9 +765,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.15,
-   "ex_now": 2.5,
-   "days": 1.0
+   "ret_now": 3.23,
+   "ex_now": 3.99,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -540,9 +780,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.62,
-   "ex_now": 3.98,
-   "days": 1.0
+   "ret_now": 0.36,
+   "ex_now": 1.13,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -555,9 +795,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.17,
-   "ex_now": 1.52,
-   "days": 1.0
+   "ret_now": 2.17,
+   "ex_now": 2.94,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -570,9 +810,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.02,
-   "ex_now": 3.37,
-   "days": 1.0
+   "ret_now": 14.57,
+   "ex_now": 15.34,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -585,9 +825,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.78,
-   "ex_now": 3.13,
-   "days": 1.0
+   "ret_now": 1.67,
+   "ex_now": 2.43,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -601,8 +841,8 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 3.82,
-   "ex_now": 4.18,
-   "days": 1.0
+   "ex_now": 4.59,
+   "days": 2.0
   },
   {
    "date": "2026-11-30",
@@ -615,9 +855,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -0.79,
-   "ex_now": -0.38,
-   "days": 2.0
+   "ret_now": -3.97,
+   "ex_now": -3.14,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -630,9 +870,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.68,
-   "ex_now": 3.09,
-   "days": 2.0
+   "ret_now": 2.46,
+   "ex_now": 3.28,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -645,9 +885,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -1.19,
-   "ex_now": -0.77,
-   "days": 2.0
+   "ret_now": -1.3,
+   "ex_now": -0.48,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -660,9 +900,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.31,
-   "ex_now": 2.72,
-   "days": 2.0
+   "ret_now": 3.08,
+   "ex_now": 3.91,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -675,9 +915,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -6.27,
-   "ex_now": -5.86,
-   "days": 2.0
+   "ret_now": -2.21,
+   "ex_now": -1.38,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -690,9 +930,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.72,
-   "ex_now": 7.13,
-   "days": 2.0
+   "ret_now": 3.36,
+   "ex_now": 4.19,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -705,9 +945,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.65,
-   "ex_now": 2.06,
-   "days": 2.0
+   "ret_now": 0.55,
+   "ex_now": 1.38,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -720,9 +960,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.4,
-   "ex_now": 1.82,
-   "days": 2.0
+   "ret_now": 1.32,
+   "ex_now": 2.15,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -735,9 +975,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.94,
-   "ex_now": 3.36,
-   "days": 2.0
+   "ret_now": 5.88,
+   "ex_now": 6.71,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -750,9 +990,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.68,
-   "ex_now": 3.09,
-   "days": 2.0
+   "ret_now": 2.46,
+   "ex_now": 3.28,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -765,9 +1005,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.96,
-   "ex_now": 1.37,
-   "days": 2.0
+   "ret_now": 2.02,
+   "ex_now": 2.85,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -780,9 +1020,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.72,
-   "ex_now": 7.13,
-   "days": 2.0
+   "ret_now": 3.36,
+   "ex_now": 4.19,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -795,9 +1035,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.72,
-   "ex_now": 3.13,
-   "days": 2.0
+   "ret_now": 3.74,
+   "ex_now": 4.56,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -810,9 +1050,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.65,
-   "ex_now": 2.06,
-   "days": 2.0
+   "ret_now": 0.55,
+   "ex_now": 1.38,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -825,9 +1065,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.99,
-   "ex_now": 2.41,
-   "days": 2.0
+   "ret_now": 2.17,
+   "ex_now": 3.0,
+   "days": 3.0
   },
   {
    "date": "2026-11-30",
@@ -841,8 +1081,8 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 4.14,
-   "ex_now": 4.56,
-   "days": 2.0
+   "ex_now": 4.97,
+   "days": 3.0
   },
   {
    "date": "2026-11-27",
@@ -855,9 +1095,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.0,
-   "ex_now": 8.15,
-   "days": 3.0
+   "ret_now": 10.5,
+   "ex_now": 10.07,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -870,9 +1110,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.79,
-   "ex_now": -0.05,
-   "days": 3.0
+   "ret_now": 5.16,
+   "ex_now": 4.73,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -886,8 +1126,8 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 11.11,
-   "ex_now": 10.26,
-   "days": 3.0
+   "ex_now": 10.68,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -900,9 +1140,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 14.77,
-   "ex_now": 13.92,
-   "days": 3.0
+   "ret_now": 22.15,
+   "ex_now": 21.72,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -915,9 +1155,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.96,
-   "ex_now": 7.12,
-   "days": 3.0
+   "ret_now": 10.32,
+   "ex_now": 9.9,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -930,9 +1170,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.54,
-   "ex_now": -0.3,
-   "days": 3.0
+   "ret_now": -0.54,
+   "ex_now": -0.97,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -945,9 +1185,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 5.15,
-   "ex_now": 4.3,
-   "days": 3.0
+   "ret_now": 8.15,
+   "ex_now": 7.73,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -960,9 +1200,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.79,
-   "ex_now": -0.05,
-   "days": 3.0
+   "ret_now": 5.16,
+   "ex_now": 4.73,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -975,9 +1215,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.26,
-   "ex_now": 8.42,
-   "days": 3.0
+   "ret_now": 9.03,
+   "ex_now": 8.6,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -990,9 +1230,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.4,
-   "ex_now": 0.55,
-   "days": 3.0
+   "ret_now": 1.32,
+   "ex_now": 0.89,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -1005,9 +1245,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.15,
-   "ex_now": 1.3,
-   "days": 3.0
+   "ret_now": 3.23,
+   "ex_now": 2.8,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -1020,9 +1260,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.7,
-   "ex_now": 5.85,
-   "days": 3.0
+   "ret_now": 7.76,
+   "ex_now": 7.33,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -1035,9 +1275,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.54,
-   "ex_now": -0.3,
-   "days": 3.0
+   "ret_now": -0.54,
+   "ex_now": -0.97,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -1050,9 +1290,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.43,
-   "ex_now": 6.58,
-   "days": 3.0
+   "ret_now": 7.62,
+   "ex_now": 7.19,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -1066,8 +1306,8 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 0.72,
-   "ex_now": -0.13,
-   "days": 3.0
+   "ex_now": 0.29,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -1081,248 +1321,248 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 4.46,
-   "ex_now": 3.61,
-   "days": 3.0
+   "ex_now": 4.03,
+   "days": 4.0
   },
   {
    "date": "2026-11-26",
    "strategy": "focus",
    "ticker": "0245.KL",
    "name": "Mnhldg",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 22.12,
+   "ex_1w": 20.52,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 17.05,
-   "ex_now": 15.03,
-   "days": 4.0
+   "ret_now": 22.12,
+   "ex_now": 20.52,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "focus",
    "ticker": "0225.KL",
    "name": "Scgbhd",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 29.24,
+   "ex_1w": 27.64,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 27.49,
-   "ex_now": 25.47,
-   "days": 4.0
+   "ret_now": 29.24,
+   "ex_now": 27.64,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "focus",
    "ticker": "4707.KL",
    "name": "Nestle",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 1.38,
+   "ex_1w": -0.22,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.46,
-   "ex_now": -0.55,
-   "days": 4.0
+   "ret_now": 1.38,
+   "ex_now": -0.22,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "focus",
    "ticker": "5102.KL",
    "name": "Gcb",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 9.88,
+   "ex_1w": 8.28,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.79,
-   "ex_now": 4.77,
-   "days": 4.0
+   "ret_now": 9.88,
+   "ex_now": 8.28,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "focus",
    "ticker": "4197.KL",
    "name": "Sime Darby",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": -1.9,
+   "ex_1w": -3.5,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -5.71,
-   "ex_now": -7.73,
-   "days": 4.0
+   "ret_now": -1.9,
+   "ex_now": -3.5,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "oversold",
    "ticker": "0097.KL",
    "name": "ViTrox",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 8.47,
+   "ex_1w": 6.88,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.34,
-   "ex_now": 5.33,
-   "days": 4.0
+   "ret_now": 8.47,
+   "ex_now": 6.88,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "oversold",
    "ticker": "5199.KL",
    "name": "Hibiscus Petroleum",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 2.23,
+   "ex_1w": 0.64,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.35,
-   "ex_now": 1.33,
-   "days": 4.0
+   "ret_now": 2.23,
+   "ex_now": 0.64,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "oversold",
    "ticker": "0245.KL",
    "name": "Mnhldg",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 22.12,
+   "ex_1w": 20.52,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 17.05,
-   "ex_now": 15.03,
-   "days": 4.0
+   "ret_now": 22.12,
+   "ex_now": 20.52,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "oversold",
    "ticker": "0223.KL",
    "name": "Samaiden",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 10.04,
+   "ex_1w": 8.45,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.99,
-   "ex_now": 4.97,
-   "days": 4.0
+   "ret_now": 10.04,
+   "ex_now": 8.45,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "oversold",
    "ticker": "3794.KL",
    "name": "Malayan Cement",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 2.39,
+   "ex_1w": 0.8,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.74,
-   "ex_now": -0.28,
-   "days": 4.0
+   "ret_now": 2.39,
+   "ex_now": 0.8,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "growth",
    "ticker": "0097.KL",
    "name": "ViTrox",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 8.47,
+   "ex_1w": 6.88,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.34,
-   "ex_now": 5.33,
-   "days": 4.0
+   "ret_now": 8.47,
+   "ex_now": 6.88,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "growth",
    "ticker": "5292.KL",
    "name": "UWC",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 12.52,
+   "ex_1w": 10.93,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.42,
-   "ex_now": 9.4,
-   "days": 4.0
+   "ret_now": 12.52,
+   "ex_now": 10.93,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "growth",
    "ticker": "5199.KL",
    "name": "Hibiscus Petroleum",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 2.23,
+   "ex_1w": 0.64,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.35,
-   "ex_now": 1.33,
-   "days": 4.0
+   "ret_now": 2.23,
+   "ex_now": 0.64,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "growth",
    "ticker": "5286.KL",
    "name": "Mi Technovation",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 14.14,
+   "ex_1w": 12.55,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 13.94,
-   "ex_now": 11.92,
-   "days": 4.0
+   "ret_now": 14.14,
+   "ex_now": 12.55,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "growth",
    "ticker": "5246.KL",
    "name": "Westports",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 1.45,
+   "ex_1w": -0.15,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 1.45,
-   "ex_now": -0.57,
-   "days": 4.0
+   "ex_now": -0.15,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
    "strategy": "double_kill",
    "ticker": "3255.KL",
    "name": "Heineken Malaysia",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 5.93,
+   "ex_1w": 4.33,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 5.93,
-   "ex_now": 3.91,
-   "days": 4.0
+   "ex_now": 4.33,
+   "days": 5.0
   },
   {
    "date": "2026-11-25",
@@ -1335,9 +1575,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.73,
-   "ex_now": 5.14,
-   "days": 5.0
+   "ret_now": 8.7,
+   "ex_now": 6.53,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1350,9 +1590,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.6,
-   "ex_now": 1.02,
-   "days": 5.0
+   "ret_now": 2.25,
+   "ex_now": 0.09,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1365,9 +1605,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -3.35,
-   "ex_now": -5.94,
-   "days": 5.0
+   "ret_now": -0.56,
+   "ex_now": -2.72,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1380,9 +1620,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 19.58,
-   "ex_now": 16.99,
-   "days": 5.0
+   "ret_now": 27.27,
+   "ex_now": 25.11,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1395,9 +1635,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.69,
-   "ex_now": 2.11,
-   "days": 5.0
+   "ret_now": 7.51,
+   "ex_now": 5.35,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1410,9 +1650,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.35,
-   "ex_now": 0.77,
-   "days": 5.0
+   "ret_now": 2.23,
+   "ex_now": 0.07,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1425,9 +1665,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.65,
-   "ex_now": -1.94,
-   "days": 5.0
+   "ret_now": 1.29,
+   "ex_now": -0.87,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1440,9 +1680,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.82,
-   "ex_now": -1.76,
-   "days": 5.0
+   "ret_now": 3.7,
+   "ex_now": 1.54,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1455,9 +1695,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.82,
-   "ex_now": 1.23,
-   "days": 5.0
+   "ret_now": 2.54,
+   "ex_now": 0.38,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1470,9 +1710,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 12.2,
-   "ex_now": 9.61,
-   "days": 5.0
+   "ret_now": 11.95,
+   "ex_now": 9.79,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1485,9 +1725,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.26,
-   "ex_now": 0.67,
-   "days": 5.0
+   "ret_now": 4.35,
+   "ex_now": 2.19,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1500,9 +1740,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 5.58,
-   "ex_now": 3.0,
-   "days": 5.0
+   "ret_now": 6.63,
+   "ex_now": 4.47,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1515,9 +1755,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.35,
-   "ex_now": 0.77,
-   "days": 5.0
+   "ret_now": 2.23,
+   "ex_now": 0.07,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1530,9 +1770,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.21,
-   "ex_now": 3.63,
-   "days": 5.0
+   "ret_now": 6.4,
+   "ex_now": 4.24,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1546,8 +1786,8 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 0.0,
-   "ex_now": -2.59,
-   "days": 5.0
+   "ex_now": -2.16,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1560,9 +1800,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.88,
-   "ex_now": -1.7,
-   "days": 5.0
+   "ret_now": 0.0,
+   "ex_now": -2.16,
+   "days": 6.0
   },
   {
    "date": "2026-11-25",
@@ -1576,8 +1816,8 @@
    "ret_3m": null,
    "ex_3m": null,
    "ret_now": 7.27,
-   "ex_now": 4.68,
-   "days": 5.0
+   "ex_now": 5.11,
+   "days": 6.0
   },
   {
    "date": "2026-11-24",
@@ -1590,9 +1830,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.03,
-   "ex_now": -1.6,
-   "days": 6.0
+   "ret_now": 7.22,
+   "ex_now": 5.02,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -1605,9 +1845,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -4.17,
-   "ex_now": -6.79,
-   "days": 6.0
+   "ret_now": -5.42,
+   "ex_now": -7.62,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -1620,9 +1860,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -4.51,
-   "ex_now": -7.14,
-   "days": 6.0
+   "ret_now": -0.38,
+   "ex_now": -2.58,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -1635,9 +1875,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.55,
-   "ex_now": 4.92,
-   "days": 6.0
+   "ret_now": 14.47,
+   "ex_now": 12.26,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -1650,9 +1890,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.96,
-   "ex_now": -1.67,
-   "days": 6.0
+   "ret_now": 0.89,
+   "ex_now": -1.31,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -1665,9 +1905,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.52,
-   "ex_now": 1.89,
-   "days": 6.0
+   "ret_now": 3.39,
+   "ex_now": 1.19,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -1680,248 +1920,8 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -1.68,
-   "ex_now": -4.31,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "oversold",
-   "ticker": "5211.KL",
-   "name": "Sunway",
-   "ret_1w": 12.59,
-   "ex_1w": 9.6,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 11.38,
-   "ex_now": 8.75,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "oversold",
-   "ticker": "8869.KL",
-   "name": "Press Metal",
-   "ret_1w": 4.69,
-   "ex_1w": 1.7,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 2.03,
-   "ex_now": -0.6,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "oversold",
-   "ticker": "0223.KL",
-   "name": "Samaiden",
-   "ret_1w": -3.19,
-   "ex_1w": -6.18,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": -2.39,
-   "ex_now": -5.02,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "growth",
-   "ticker": "0097.KL",
-   "name": "ViTrox",
-   "ret_1w": 1.09,
-   "ex_1w": -1.9,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 3.26,
-   "ex_now": 0.63,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "growth",
-   "ticker": "5292.KL",
-   "name": "UWC",
-   "ret_1w": -1.16,
-   "ex_1w": -4.15,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 0.0,
-   "ex_now": -2.63,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "growth",
-   "ticker": "5199.KL",
-   "name": "Hibiscus Petroleum",
-   "ret_1w": 1.69,
-   "ex_1w": -1.29,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 4.52,
-   "ex_now": 1.89,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "growth",
-   "ticker": "5286.KL",
-   "name": "Mi Technovation",
-   "ret_1w": -2.79,
-   "ex_1w": -5.78,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": -1.74,
-   "ex_now": -4.37,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "growth",
-   "ticker": "5246.KL",
-   "name": "Westports",
-   "ret_1w": 1.15,
-   "ex_1w": -1.84,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 0.86,
-   "ex_now": -1.76,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "double_kill",
-   "ticker": "4715.KL",
-   "name": "Genting Malaysia",
-   "ret_1w": 1.75,
-   "ex_1w": -1.24,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 0.0,
-   "ex_now": -2.63,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-24",
-   "strategy": "double_kill",
-   "ticker": "3255.KL",
-   "name": "Heineken Malaysia",
-   "ret_1w": 3.81,
-   "ex_1w": 0.82,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 7.78,
-   "ex_now": 5.15,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-23",
-   "strategy": "focus",
-   "ticker": "5327.KL",
-   "name": "Megafb",
-   "ret_1w": 26.14,
-   "ex_1w": 22.25,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 28.1,
-   "ex_now": 24.64,
-   "days": 7.0
-  },
-  {
-   "date": "2026-11-23",
-   "strategy": "focus",
-   "ticker": "5102.KL",
-   "name": "Gcb",
-   "ret_1w": 4.94,
-   "ex_1w": 1.04,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 6.79,
-   "ex_now": 3.33,
-   "days": 7.0
-  },
-  {
-   "date": "2026-11-23",
-   "strategy": "focus",
-   "ticker": "0225.KL",
-   "name": "Scgbhd",
-   "ret_1w": -1.9,
-   "ex_1w": -5.8,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 3.81,
-   "ex_now": 0.35,
-   "days": 7.0
-  },
-  {
-   "date": "2026-11-23",
-   "strategy": "focus",
-   "ticker": "4677.KL",
-   "name": "YTL Corp",
-   "ret_1w": 6.21,
-   "ex_1w": 2.32,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 8.7,
-   "ex_now": 5.23,
-   "days": 7.0
-  },
-  {
-   "date": "2026-11-23",
-   "strategy": "focus",
-   "ticker": "7293.KL",
-   "name": "Yinson",
-   "ret_1w": -1.4,
-   "ex_1w": -5.3,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 2.34,
-   "ex_now": -1.13,
-   "days": 7.0
-  },
-  {
-   "date": "2026-11-23",
-   "strategy": "oversold",
-   "ticker": "0097.KL",
-   "name": "ViTrox",
-   "ret_1w": 7.54,
-   "ex_1w": 3.65,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 8.57,
-   "ex_now": 5.11,
+   "ret_now": -1.05,
+   "ex_now": -3.25,
    "days": 7.0
   }
  ],
@@ -1932,7 +1932,7 @@
    "title": "价值投资派",
    "emoji": "🧓",
    "n": 0,
-   "pending": 0,
+   "pending": 3,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1942,7 +1942,7 @@
    "title": "成长股猎手",
    "emoji": "🚀",
    "n": 0,
-   "pending": 0,
+   "pending": 3,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1952,7 +1952,7 @@
    "title": "技术派交易员",
    "emoji": "📊",
    "n": 0,
-   "pending": 0,
+   "pending": 3,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1962,7 +1962,7 @@
    "title": "收息派老手",
    "emoji": "💰",
    "n": 0,
-   "pending": 0,
+   "pending": 3,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1972,12 +1972,54 @@
    "title": "风控官·唱反调",
    "emoji": "🐻",
    "n": 0,
-   "pending": 0,
+   "pending": 3,
    "hit_rate": null,
    "bull_avg_excess": null
   }
  ],
  "panels": [
+  {
+   "date": "2026-12-02",
+   "ticker": "1155.KL",
+   "name": "Malayan Banking Berhad",
+   "ratings": {
+    "value": "持有",
+    "growth": "买入",
+    "technical": "持有",
+    "dividend": "持有",
+    "bear": "持有"
+   },
+   "ex_now": 0.8,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "5347.KL",
+   "name": "Tenaga Nasional Berhad",
+   "ratings": {
+    "value": "持有",
+    "growth": "持有",
+    "technical": "持有",
+    "dividend": "持有",
+    "bear": "减持"
+   },
+   "ex_now": 0.26,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "4065.KL",
+   "name": "PPB Group Berhad",
+   "ratings": {
+    "value": "持有",
+    "growth": "减持",
+    "technical": "持有",
+    "dividend": "买入",
+    "bear": "卖出"
+   },
+   "ex_now": -2.43,
+   "days": 1.0
+  },
   {
    "date": "2026-12-01",
    "ticker": "1155.KL",
@@ -1989,8 +2031,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -0.03,
-   "days": 1.0
+   "ex_now": 0.77,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -2003,8 +2045,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 0.35,
-   "days": 1.0
+   "ex_now": 0.61,
+   "days": 2.0
   },
   {
    "date": "2026-12-01",
@@ -2017,8 +2059,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 0.35,
-   "days": 1.0
+   "ex_now": -2.08,
+   "days": 2.0
   },
   {
    "date": "2026-11-30",
@@ -2031,8 +2073,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 0.03,
-   "days": 2.0
+   "ex_now": 0.83,
+   "days": 3.0
   },
   {
    "date": "2026-11-27",
@@ -2045,8 +2087,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -1.04,
-   "days": 3.0
+   "ex_now": -0.24,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -2059,8 +2101,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 3.47,
-   "days": 3.0
+   "ex_now": 3.73,
+   "days": 4.0
   },
   {
    "date": "2026-11-27",
@@ -2073,8 +2115,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 2.98,
-   "days": 3.0
+   "ex_now": 0.45,
+   "days": 4.0
   },
   {
    "date": "2026-11-26",
@@ -2087,8 +2129,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -1.24,
-   "days": 4.0
+   "ex_now": -0.42,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
@@ -2101,8 +2143,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 2.3,
-   "days": 4.0
+   "ex_now": 2.56,
+   "days": 5.0
   },
   {
    "date": "2026-11-26",
@@ -2115,8 +2157,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 4.84,
-   "days": 4.0
+   "ex_now": 2.23,
+   "days": 5.0
   },
   {
    "date": "2026-11-25",
@@ -2129,8 +2171,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -1.01,
-   "days": 5.0
+   "ex_now": -0.19,
+   "days": 6.0
   },
   {
    "date": "2026-11-24",
@@ -2143,8 +2185,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -0.85,
-   "days": 6.0
+   "ex_now": -0.03,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -2157,8 +2199,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 2.2,
-   "days": 6.0
+   "ex_now": 2.46,
+   "days": 7.0
   },
   {
    "date": "2026-11-24",
@@ -2171,25 +2213,25 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 11.01,
-   "days": 6.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "1155.KL",
-   "name": "Malayan Banking Berhad",
-   "ratings": {
-    "value": null,
-    "growth": null,
-    "technical": null,
-    "dividend": null,
-    "bear": null
-   },
-   "ex_now": 0.88,
+   "ex_now": 8.21,
    "days": 7.0
   },
   {
    "date": "2026-11-23",
+   "ticker": "1155.KL",
+   "name": "Malayan Banking Berhad",
+   "ratings": {
+    "value": null,
+    "growth": null,
+    "technical": null,
+    "dividend": null,
+    "bear": null
+   },
+   "ex_now": 1.72,
+   "days": 8.0
+  },
+  {
+   "date": "2026-11-23",
    "ticker": "5347.KL",
    "name": "Tenaga Nasional Berhad",
    "ratings": {
@@ -2199,8 +2241,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.19,
-   "days": 7.0
+   "ex_now": 1.46,
+   "days": 8.0
   },
   {
    "date": "2026-11-23",
@@ -2213,25 +2255,25 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 10.72,
-   "days": 7.0
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "1155.KL",
-   "name": "Malayan Banking Berhad",
-   "ratings": {
-    "value": null,
-    "growth": null,
-    "technical": null,
-    "dividend": null,
-    "bear": null
-   },
-   "ex_now": 1.59,
+   "ex_now": 7.9,
    "days": 8.0
   },
   {
    "date": "2026-11-20",
+   "ticker": "1155.KL",
+   "name": "Malayan Banking Berhad",
+   "ratings": {
+    "value": null,
+    "growth": null,
+    "technical": null,
+    "dividend": null,
+    "bear": null
+   },
+   "ex_now": 2.42,
+   "days": 9.0
+  },
+  {
+   "date": "2026-11-20",
    "ticker": "5347.KL",
    "name": "Tenaga Nasional Berhad",
    "ratings": {
@@ -2241,8 +2283,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -0.13,
-   "days": 8.0
+   "ex_now": 0.14,
+   "days": 9.0
   },
   {
    "date": "2026-11-20",
@@ -2255,8 +2297,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 9.59,
-   "days": 8.0
+   "ex_now": 6.82,
+   "days": 9.0
   },
   {
    "date": "2026-11-19",
@@ -2269,8 +2311,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.59,
-   "days": 9.0
+   "ex_now": 2.42,
+   "days": 10.0
   },
   {
    "date": "2026-11-19",
@@ -2283,8 +2325,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.16,
-   "days": 9.0
+   "ex_now": 1.42,
+   "days": 10.0
   },
   {
    "date": "2026-11-19",
@@ -2297,8 +2339,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 8.91,
-   "days": 9.0
+   "ex_now": 6.17,
+   "days": 10.0
   },
   {
    "date": "2026-11-18",
@@ -2311,8 +2353,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.74,
-   "days": 10.0
+   "ex_now": 2.56,
+   "days": 11.0
   },
   {
    "date": "2026-11-18",
@@ -2325,8 +2367,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.36,
-   "days": 10.0
+   "ex_now": 1.63,
+   "days": 11.0
   },
   {
    "date": "2026-11-18",
@@ -2339,8 +2381,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 8.69,
-   "days": 10.0
+   "ex_now": 5.96,
+   "days": 11.0
   },
   {
    "date": "2026-11-17",
@@ -2353,8 +2395,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.76,
-   "days": 11.0
+   "ex_now": 2.58,
+   "days": 12.0
   },
   {
    "date": "2026-11-17",
@@ -2367,8 +2409,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 1.91,
-   "days": 11.0
+   "ex_now": 2.17,
+   "days": 12.0
   },
   {
    "date": "2026-11-17",
@@ -2381,8 +2423,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 8.72,
-   "days": 11.0
+   "ex_now": 6.0,
+   "days": 12.0
   },
   {
    "date": "2026-11-16",
@@ -2395,25 +2437,25 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 2.48,
-   "days": 12.0
-  },
-  {
-   "date": "2026-11-13",
-   "ticker": "1155.KL",
-   "name": "Malayan Banking Berhad",
-   "ratings": {
-    "value": null,
-    "growth": null,
-    "technical": null,
-    "dividend": null,
-    "bear": null
-   },
-   "ex_now": 2.55,
+   "ex_now": 3.3,
    "days": 13.0
   },
   {
    "date": "2026-11-13",
+   "ticker": "1155.KL",
+   "name": "Malayan Banking Berhad",
+   "ratings": {
+    "value": null,
+    "growth": null,
+    "technical": null,
+    "dividend": null,
+    "bear": null
+   },
+   "ex_now": 3.37,
+   "days": 14.0
+  },
+  {
+   "date": "2026-11-13",
    "ticker": "5347.KL",
    "name": "Tenaga Nasional Berhad",
    "ratings": {
@@ -2423,8 +2465,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 0.92,
-   "days": 13.0
+   "ex_now": 1.19,
+   "days": 14.0
   },
   {
    "date": "2026-11-13",
@@ -2437,8 +2479,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 9.07,
-   "days": 13.0
+   "ex_now": 6.35,
+   "days": 14.0
   },
   {
    "date": "2026-11-12",
@@ -2451,8 +2493,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 3.08,
-   "days": 14.0
+   "ex_now": 3.9,
+   "days": 15.0
   },
   {
    "date": "2026-11-12",
@@ -2465,8 +2507,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 0.82,
-   "days": 14.0
+   "ex_now": 1.08,
+   "days": 15.0
   },
   {
    "date": "2026-11-12",
@@ -2479,8 +2521,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 8.77,
-   "days": 14.0
+   "ex_now": 6.07,
+   "days": 15.0
   },
   {
    "date": "2026-11-11",
@@ -2493,8 +2535,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 3.25,
-   "days": 15.0
+   "ex_now": 4.07,
+   "days": 16.0
   },
   {
    "date": "2026-11-11",
@@ -2507,8 +2549,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 0.15,
-   "days": 15.0
+   "ex_now": 0.41,
+   "days": 16.0
   },
   {
    "date": "2026-11-11",
@@ -2521,8 +2563,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 10.25,
-   "days": 15.0
+   "ex_now": 7.52,
+   "days": 16.0
   },
   {
    "date": "2026-11-10",
@@ -2535,8 +2577,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 2.67,
-   "days": 16.0
+   "ex_now": 3.48,
+   "days": 17.0
   },
   {
    "date": "2026-11-10",
@@ -2549,8 +2591,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -0.98,
-   "days": 16.0
+   "ex_now": -0.71,
+   "days": 17.0
   },
   {
    "date": "2026-11-10",
@@ -2563,8 +2605,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 10.42,
-   "days": 16.0
+   "ex_now": 7.7,
+   "days": 17.0
   }
  ]
 }
