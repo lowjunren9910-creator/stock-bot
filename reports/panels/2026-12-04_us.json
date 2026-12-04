@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-04",
+ "market": "us",
+ "panels": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "price": 138.80999755859375,
+   "opinions": [
+    {
+     "id": "value",
+     "name": "老陈",
+     "rating": "持有"
+    },
+    {
+     "id": "growth",
+     "name": "Kelly",
+     "rating": "买入"
+    },
+    {
+     "id": "technical",
+     "name": "阿杰",
+     "rating": "减持"
+    },
+    {
+     "id": "dividend",
+     "name": "Auntie Lim",
+     "rating": "减持"
+    },
+    {
+     "id": "bear",
+     "name": "冷面周",
+     "rating": "减持"
+    }
+   ]
+  }
+ ]
+}
