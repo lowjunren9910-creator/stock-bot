@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 01:22 UTC",
+ "updated": "2026-12-05 09:46 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 50,
+   "n": 43,
    "how": "RSS"
   },
   "Business Today": {
@@ -18,7 +18,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 99,
+   "n": 100,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -28,27 +28,27 @@
   },
   "The Star": {
    "ok": true,
-   "n": 100,
+   "n": 99,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 84,
+   "n": 82,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 100,
+   "n": 72,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 33,
+   "n": 27,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 6,
+   "n": 3,
    "how": "Google 新闻"
   },
   "东方日报": {

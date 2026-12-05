@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 01:22 UTC",
+ "updated": "2026-12-05 09:47 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,228 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "70fcea5548031567",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "多篇分析称Nvidia股价已跌至低位，出现买入机会",
+   "analysis": "多家媒体与分析师在同一天发布评论，指出Nvidia股价自年初大幅下跌近30%，目前已低于140美元，认为市场对其AI芯片需求的悲观预期可能被过度放大。由于供不应求的基本面仍在，短期可能出现超跌修复。",
+   "short_term": {
+    "view": "利好",
+    "why": "估值回落可能在数天至数周内吸引价值投资者买入，推升股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "AI芯片需求长期向好，但公司估值仍高度波动，需视供应链和竞争格局而定"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-facing-category-five-storm-dan-ives-but-sees-buying-opportunity/cN5Jz59R9st",
+     "published": "2026-12-05T09:36:39Z"
+    },
+    {
+     "title": "Is Nvidia Stock a Buy Below $140?",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRGpiRWRkVVlGeC1TbDhOVGtuSlUtTFZ4anZrNXJaUTNKXzVSRERwOG9DaFphenRkZXhUUS1HWHF6N1FBZDhfa3F2aGdUbXFGdlBYM3pPb0ZUN1ZSOHdCTFB3SEU5b1dWVHFwSWhEYXluMnoxcFJ4WHZzYkpjbUZzXzNQYw?oc=5",
+     "published": "2026-12-05T09:26:02Z"
+    },
+    {
+     "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/",
+     "published": "2026-12-05T09:15:02Z"
+    },
+    {
+     "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ2t1N21ZMGU3MGw3aWN6QUR5QnZITFZROEpSN1BFb05lWV9Ic1JqUWJ2Q1ZSdGZDdnpfbzF0dUptUFJGLU55ck5SR3BydjRRNXNtaGRZNU9MU1Y1dnltMDZtbG94MExiNUQtTUkwOHpXdWJtRmVSM2FNUnpzeXZfaF9PQ3VMbEVMNWxvYkRiMENGbEtFaEZqcGQ1S0RscmxIR0E2T0FobXhPc1lXd0VNeHhsMFdWS01pbW9DRm5oLXZqM3dSWm5PbVJZeXVnRTNOamFsakxqSklRQQ?oc=5",
+     "published": "2026-12-05T06:57:44Z"
+    },
+    {
+     "title": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGxWbG9HZjhiaHpibXlhb3g4Y2RqdGg4SUxGV3NFdE9jcTQ0a2ZWZ291cUNvREhoYUhCT0cxVGVEQWRQOG00UzJtRWdTTEVaeDFaR1d6Z0RCdW8tUkdOVWh1VXhpUUhLb0FQaDB3Ti1PcWlCSWRtYUZiMWNwR2p4RnRxbUJhNFhxaGMzcTQyZm4?oc=5",
+     "published": "2026-12-05T05:22:58Z"
+    },
+    {
+     "title": "NVDA Dec 2026 95.000 call (NVDA261207C00095000) Stock Historical Prices & Data - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xNFV1ZEd3M0VUVXlTWGlOeFZOVUFRc2VBeDlLQmc2ckFaaHhidURsUDVqdTBBVWFzZkVCNmFCRjBLSXRnQXpfMncxeEdwWERoVDlZQ0o2aVk2bVFzdkpsbGlXOVRMdzhWMkdjVzAzSHk?oc=5",
+     "published": "2026-12-05T04:33:58Z"
+    },
+    {
+     "title": "NVDA Dec 2026 242.500 call (NVDA261207C00242500) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHaWRsZW1fWS1tWW9KMDloWjZqMTJzVUtxV0xFb1NMQUxlTUZuejAwaVEwZ0hNaHN1TkEwTHhWQVlBdXZod1FfYTVPcWEwbEpQeC1maUNmaEI3UjZfb0tXemRNWWFNZw?oc=5",
+     "published": "2026-12-05T04:06:43Z"
+    },
+    {
+     "title": "NVDA Dec 2026 123.000 call (NVDA261207C00123000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55NWRwUWlOVTBlLVh4YnNxWlplbnpkY0tkX3JvRk9nMTlxUnFJTDdGZ25mMGVVNnpraXJVVHlfVzJXOFBSTDRtMFdoMDBnQUNzcUNQM1RBSmQ3cVVYVm9fSU9hTXQzdw?oc=5",
+     "published": "2026-12-05T04:00:43Z"
+    },
+    {
+     "title": "NVDA Dec 2026 116.000 call (NVDA261207C00116000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zTlhVdVZwMk5TU1BYTmNqUFQ4ajVMNURPYkxfQjVKVjNEZXRWOGNKbktmVVdobWlqcTJhQkR2OFdMaFpiWXFpM1UxMElTU2wtbTVSWjdrc0U3WVN6OEpuRG5PN1VLUQ?oc=5",
+     "published": "2026-12-05T04:00:43Z"
+    },
+    {
+     "title": "NVDA Dec 2026 157.500 put (NVDA261218P00157500) stock price, news, quote and history",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ITEVaeXBEXy1Gejh6ZEdhT25xclJnSjYyNGhzTzVZSGtYWjYyUjNNeGxoOG1TUTljN09sSTdaaWhwZDNtNVN2S2Y2Wkd6N2ZOdEJNWS1xTUs0bnBKUGQwRzJfTUtvQQ?oc=5",
+     "published": "2026-12-05T03:53:13Z"
+    }
+   ],
+   "published": "2026-12-05T09:36:39Z",
+   "price": {
+    "price": 138.81,
+    "chg_1d": -7.81,
+    "chg_1w": -7.76,
+    "chg_1m": -30.64
+   },
+   "topic": "业绩",
+   "img": "https://s.yimg.com/lo/mysterio/api/19d3926184cdc5be2efb4f5f7b378e5f40185ff3885218212347ba1dab7b23c2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3d055f1f6dabdb1131eb9d56e8840e44.jpg_up.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/19d3926184cdc5be2efb4f5f7b378e5f40185ff3885218212347ba1dab7b23c2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3d055f1f6dabdb1131eb9d56e8840e44.jpg_up.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "13ce5af2be8df2fb",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "发电成本下降提升利润率"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期能源需求仍受监管和转型约束"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "沙特削减亚洲原油价格，油价小幅回升",
+   "analysis": "沙特宣布2027年1月对亚洲全部原油降价，导致全球油价下降；随后中东风险使油价略有回升。油价下降降低了电力公司的发电成本，提振了能源股；油价波动也影响整体通胀预期。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Saudi Arabia cuts all oil prices to Asia for January 2027",
+     "source": "FMT",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+     "published": "2026-12-05T09:24:27Z"
+    },
+    {
+     "title": "Oil Prices Recover Slightly as Middle East Risks Threaten Supply on December 4",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vZGtFd2RSN2NhRTJtZU5ldnZRWUUwVkFWMmRZamt0b1M3TTFVRlJHLWdTLS1ETHBacGVSX2NNSHVPd3JkazF1QTZRSjUtU0ZDZDRxQ3J2RDRtS0twcHNPRmJsTkk2ZGxhWVFfaHZhUmljQXJJSUVr?oc=5",
+     "published": "2026-12-05T09:31:45Z"
+    }
+   ],
+   "published": "2026-12-05T09:31:45Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "d99f9829c5031578",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制可能削减对亚洲市场的收入"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过多元化市场缓解单一地区风险"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "马来西亚与新加坡共同探讨关税与芯片限制政策",
+   "analysis": "两国将合作制定关税及芯片出口限制策略，涉及半导体供应链。政策趋紧可能限制芯片出口，提升国内需求但增加合规成本，对芯片制造商产生影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Anwar: Malaysia, Singapore to jointly explore strategy on tariffs, chip restrictions",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3JSOUE4SExuOVl4M3VJSm03c3drQlRHRzlvSEszelJsdjdoUHJmY0RsUkxhYlN5bzFSVGZkS1BzanpKMF9MQWZrVENZQXRsYldCRm5KbXVTVTlKMXp5bHlOT0tLSXJkNEJ2M1czTUV3dnFfS3I0UXVEc0h6LWtCaklCbFJpZjMzQm1DN0c1WjlNOEdwOFUyZjRVaXUyY3RQcGNRQ3NxR1NIYUhKbDBORDRIMTllcE42d2lfandqSjVRa1U?oc=5",
+     "published": "2026-12-05T09:27:10Z"
+    }
+   ],
+   "published": "2026-12-05T09:27:10Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "bc0e4d072d9f550a",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出货受阻削减短期营收"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "合规成本上升可能持续影响利润率"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "Nvidia审查台湾芯片出货，因美国出口合规担忧",
+   "analysis": "美国监管部门对向台湾的芯片出口进行审查，可能导致出货延迟或受限。对Nvidia的供应链和收入产生直接冲击，尤其是数据中心和AI业务。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT19ZUnF6bE1yMUlBMjNGWi1GSlVFdWlVeE1pYUtVZGNlNFhNWG9WTUMySUFCTThLMDBNNC1tbU0wMGtpV2hoS2wyazlqWFk0SG14dkdLSWZPY3RIQ19iYVJxTkhEeW9wMm9Na054X1B5YlROOExMbmEtOFpVcFRlZ3d1R1F1akE0Qjl0X0NZelhyN0ZVLXVDSm1mc1plMk9QSEZGTW1KekE4RVl2R2VGSGQzZ1NDVW90NXhZajJ6T1g?oc=5",
+     "published": "2026-12-05T08:20:46Z"
+    }
+   ],
+   "published": "2026-12-05T08:20:46Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "e6b5a6d4899dbc1a",
@@ -333,90 +555,6 @@
     "chg_1m": -1.83
    },
    "topic": "业务扩张",
-   "img": null,
-   "sector": "Utilities",
-   "photo_key": "datacenter",
-   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "8394cf53d0016b5e",
-   "ticker": "4065.KL",
-   "name": "PPB",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "Wilmar 法律纠纷导致 PPB 评级下调并面临1.672亿元损失",
-   "analysis": "Kenanga 因 Wilmar 在中国和印尼的风险将 PPB 评级下调，同时法院判决 PPB 将承担约 1.672 亿马币的损失。此事直接冲击公司利润和信用评级。",
-   "short_term": {
-    "view": "利空",
-    "why": "法律费用和潜在赔偿在数天至数周内压制股价，已出现小幅上扬的行情可能被回吐"
-   },
-   "long_term": {
-    "view": "利空",
-    "why": "持续的法律风险和对 Wilmar 业务的负面影响可能削弱未来收入和利润增长"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Kenanga Downgrades PPB On Wilmar Risks In China And Indonesia",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcDk4ZVZhTTlJVVN0SjU3dkhHazlfRmREQW85ZGVFLUtwcTdaUzZadjZ6RWY1UVFkdnNrRktBTElkeFdjMGcxVG5KZVBkYTBhak01OGFyTm95UzFSY2xwR2ZEQTN0SGNyN2d4OVZpR21kZDRnRlhSVUhjcE9ESWFrdmVWeXpZMjB3YThiZFFYWlE3YXo3ODJpTkFoUU1nSy05elZMVzAyQTBoWnphb0VNMVhwN19NT1drVWdMQkthc1FzM2JiVUktVXRQaFVLMnlVcTJfNGNtc3Bzc0Vtc3Nkbkhsb0ZqWG5HRTZGeHRDd0dnMm5FanUwX3pBMHdZS1VqR19kTW9YUy1yVDFLTkF4cWMtZE12NnBaa1hidThQVHBzMTlrVy1jdXRJUjNpRWJjLXkyTFln?oc=5",
-     "published": "2026-12-04T02:06:24Z"
-    },
-    {
-     "title": "PPB faces RM167.2mil hit from Wilmar legal ruling",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHh0WFh2RzZDdEhQeXR2d0UzNWp1bGhlNEUxb1JOSmYwbURQQ19HN3RDSXdpcUpNQ2pQdTR3WGJudUtjM3poRkJNU3V5d2lvR2tDb2VpZ0RVNEhra2w1TGhEMG9DTkN1MXk4ZnlOMUlZZ285YzZCcWt6YkNPWV9zYUNBb09PQVNkT2xFdEk0Wk00czNjOFQ5Vkc0TTNpcGtB?oc=5",
-     "published": "2026-12-03T23:23:39Z"
-    }
-   ],
-   "published": "2026-12-04T02:06:24Z",
-   "price": {
-    "price": 9.28,
-    "chg_1d": 0.54,
-    "chg_1w": 1.42,
-    "chg_1m": 4.74
-   },
-   "topic": "监管法律",
-   "img": null,
-   "sector": "Consumer Defensive",
-   "photo_key": "staples",
-   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "bdd6f930e779bc5f",
-   "ticker": "5347.KL",
-   "name": "Tenaga",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "TNB 主席强调 ESG 治理与气候变化应对",
-   "analysis": "TNB 董事长在公开场合阐述公司推动 ESG 治理和气候变化措施，表明其在能源转型中的战略方向。",
-   "short_term": {
-    "view": "中性",
-    "why": " ESG 表态属于常规披露，短期内对股价影响有限"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "持续的 ESG 投入有助于提升公司形象并符合监管要求，长期利好业务可持续发展"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Memacu Tadbir Urus ESG, Usaha Tangani Perubahan Iklim Teras Peralihan Tenaga Inklusif - Pengerusi TNB",
-     "source": "Malaysia-China Insight",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdjRNZS1EOE1nakc1alBDeVBMclg0WnVVQXE5a0ItYkhnX2hTRXZjQjhyMURJUmtFMnJaUnIyVGZGdlV6NV9MUG05YUtobUx2TURheXZIanVVMmhtMjF5V290ajZ0LUVES1FKLThmbmlwQlc4ekUwZGlnNjhBcEgtenZwT0kyVVk4SUhWRWh3ZW9DRGt6dDFuNGRYNUlXcmUyWVBxQl8xV25wZk56OWRteXlxN1dFSWN4eURWUER5bFBJclJIdWlKZmRJWDZSODdRMnc?oc=5",
-     "published": "2026-12-03T23:58:04Z"
-    }
-   ],
-   "published": "2026-12-03T23:58:04Z",
-   "price": {
-    "price": 12.9,
-    "chg_1d": -0.92,
-    "chg_1w": 3.2,
-    "chg_1m": -1.83
-   },
-   "topic": "业绩",
    "img": null,
    "sector": "Utilities",
    "photo_key": "datacenter",
@@ -1565,7 +1703,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 50,
+   "n": 43,
    "how": "RSS"
   },
   "Business Today": {
@@ -1575,7 +1713,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 99,
+   "n": 100,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -1585,27 +1723,27 @@
   },
   "The Star": {
    "ok": true,
-   "n": 100,
+   "n": 99,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 84,
+   "n": 82,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 100,
+   "n": 72,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 33,
+   "n": 27,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 6,
+   "n": 3,
    "how": "Google 新闻"
   },
   "东方日报": {

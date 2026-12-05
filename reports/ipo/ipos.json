@@ -78,14 +78,14 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.15,
-    "first_close": 1.18,
-    "first_day_pct": 9.3,
-    "first_open_pct": 6.5,
+    "first_open": 1.19,
+    "first_close": 1.25,
+    "first_day_pct": 15.7,
+    "first_open_pct": 10.2,
     "last": 1.25,
     "since_ipo_pct": 15.7,
     "high": 1.25,
-    "days": 4,
+    "days": 1,
     "as_of": "2026-12-04"
    }
   },
@@ -122,6 +122,12 @@
    "stage": "已上市",
    "articles": [
     {
+     "title": "SCA Solutions eyes higher-value projects ahead of ACE Market listing",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWxCdWZHVkdXb3l2bDlrX0tMdHVEVUptemxYMURSUGVJWkJMU29yVnZyVjFsYmFzRXJENEtveTVJdXFTdGRHUEUzdUUtWGowNUhCdmlCMXpZSGF3Zjg4V096Y0pUT3BRMDRrQ1VQdTdpZk9HekQ0QVlBUy1Mbk1IY1R2RHJMRWphdEtPWWktNEFQeVNzaUYyU19Ic0J2VUppQmNBTTNsREVGWHdrcWg4Y0ZVTlVkV3ExSkE?oc=5",
+     "published": "2026-12-04T05:37:55Z"
+    },
+    {
      "title": "SCA Solutions IPO 2.67x Oversubscribed, All Placement Shares Placed Out",
      "source": "Minichart",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWFLME1LZjFHUXlxdjY4UlZmRFBKMlV4cHRPd29QSFBQSXdYZ2pfdXFOVUhxcFk5dUh1dHQ1UkJnYV9lUFFOc0M5bG5TZmktdHlGblZWREdRbzM4Tm41Y2VscThuektZemhxS3J0cWtNRkQ1QjJaVXJWUFhySjUzVmhtdFFmTkxzNURGWXViWFVCX3FoMm5xSFRFNUp1V2R4OUxMemxDVW9JNUQ2VXphVFBtT1ZMdWowajA2ZWtJYmg0d2k2ZUlVdERzS2hlMjRPTVRKVy12QUR1bG5zbXRXajlpSEtRRlk?oc=5",
@@ -147,7 +153,7 @@
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
    "updated": "2026-12-05",
-   "market": "Main",
+   "market": "ACE",
    "listing_date": "2026-12-01",
    "oversub_times": 2.67,
    "ticker": null
@@ -357,5 +363,5 @@
    "updated": "2026-12-05"
   }
  },
- "updated": "2026-12-05 01:23 UTC"
+ "updated": "2026-12-05 09:47 UTC"
 }
