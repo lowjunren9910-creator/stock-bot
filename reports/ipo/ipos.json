@@ -152,7 +152,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "market": "ACE",
    "listing_date": "2026-12-01",
    "oversub_times": 2.67,
@@ -172,7 +172,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -235,7 +235,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -282,6 +282,12 @@
    "stage": "认购结果",
    "articles": [
     {
+     "title": "KK Mart Prices IPO At RM0.53 Sen, Values Company At RM1.86 Billion",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHRHUi11MjlYbzQtRnRlMXdKX1NreGpLUG5hc2FiNkQ5ZzJRcnJZbndxd2Y1X1Y1WTRUOVR6UzN2YnRpOXUwNTJlcEdELVlETVZZMTRYWm1CUmhPVnhESTVYQWR2bjc5THFqY2szdldxSm5hVXZ4SlpkRF9FQ0x5c0wybndHLVVnLXBlS0FQRFlselRXRlFEUTF6LUg0d1ZaRkNoYzJ2SUI5b0dMRFNV?oc=5",
+     "published": "2026-12-04T10:20:09Z"
+    },
+    {
      "title": "KK Mart's $0.53-a-share IPO draws 11.33-fold oversubscription ahead of Bursa Malaysia debut",
      "source": "BigGo Finance",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yTFlLSXBQaVlUOEpETlFweFFKam14MzR5TXBoMGZ0VWx2MnpnSWdvMGJnZlhCd3A1RjVtdi1MZk8tdmd0YzBFbTMxY3JEM3lZRkFTUEN6dl9EaWJyVkRZS29QY2RnWkdfNFZDbGFKeTk1aUNtRmc?oc=5",
@@ -324,9 +330,9 @@
      "stage": "招股中"
     }
    ],
-   "ipo_price": 0.53,
+   "ipo_price": 0.0053,
    "oversub_times": 11.33,
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -363,5 +369,5 @@
    "updated": "2026-12-05"
   }
  },
- "updated": "2026-12-05 09:47 UTC"
+ "updated": "2026-12-05 18:58 UTC"
 }

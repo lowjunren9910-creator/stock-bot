@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 09:47 UTC",
+ "updated": "2026-12-05 18:58 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,398 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "1aac751173778820",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口管制削减了对中国高端AI芯片的销售"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过其他市场和产品线平衡影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "NVIDIA受出口管制冲击，部分AI芯片流入中国",
+   "analysis": "美国对高性能AI芯片实施更严格的出口管制，导致部分芯片仍进入中国市场，引发合规审查和潜在违规风险，可能限制NVIDIA的销量和利润。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia CEO admits some AI chips reached China despite export controls",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUnBob2ozU2VEcHF6NkVKWVlObEVFRzdMN0xHZmZWTmxNRDU3eEg2emNYUnRZS1oyYXJ4TnU3bHozU3J2blVCZkVHWXJPRE9CSXpoNnY2a19OVURiZWZxN3N2dkU0b3NZdndJWkdmSmkwWHpUTFdV?oc=5",
+     "published": "2026-12-05T18:49:37Z"
+    },
+    {
+     "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
+     "published": "2026-12-05T17:00:34Z"
+    },
+    {
+     "title": "Nvidia flags Taiwan chip shipments in compliance review",
+     "source": "Taipei Times",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZlNSYmdoY01DNkRpTEJubVFCb29CQUxoRFZCbWdmd1dtb1lyVFpvcHhmQ1hHLW02bVRjbUh1dEpveGc2TkNXamVHWnM1R09fc2NYb1JYd1AwUHY0V2w1WDlLUzhfalZYNGY5TExfZmJQSkVaUnA4cw?oc=5",
+     "published": "2026-12-05T16:00:00Z"
+    },
+    {
+     "title": "Jensen Huang Faces Questions Over Nvidia Chip Diversion",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UTFU4RWtZd0J6MHUwcjNESGlCVk8tMzZIQnZGVWNyQVQ3S2R6c01lYTZmZGdfX2I0RktqcGJoNkxFWEtwNGRKRUZ5c21pNHl6alJwYXNqdHZXMmh5OHJZWEgzcDJxblVKbVZZVQ?oc=5",
+     "published": "2026-12-05T16:52:08Z"
+    },
+    {
+     "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
+     "published": "2026-12-05T15:15:09Z"
+    },
+    {
+     "title": "The Boxes: What Jensen Huang Told the Senate About AI Chip Export Controls, and What It Leaves Unopened",
+     "source": "Kancelaria Prawna Skarbiec",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjY1OWU3UWhiRWUweDNLUUNkOXNEYmYtYl81dXRKUlR5SkFOM2NPT3NIZE9vOE1qblF6b195ZHk2UlZBSUc4TDZtbERNMlIzeng5MVpNeDNOaEptUkdWSjlQcmhEMTQxLUp5SktrcUktUlF4c0FkZ1VGOUJ0M2VDdkNMSndVSlJ3bHZiVjY3ZWEydw?oc=5",
+     "published": "2026-12-05T14:31:29Z"
+    }
+   ],
+   "published": "2026-12-05T18:49:37Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "ce2d2b25349febbf",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "更高的基准利率提升了银行的资金成本"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "净息差改善可在一定程度抵消成本上升"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美联储12月加息在即，利率或再度上调",
+   "analysis": "美联储预计再次上调基准利率，提升全球融资成本。对马来西亚的商业银行而言，贷款利率上升提升净息差但同时增加资金成本和不良贷款风险。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Fed Interest Rate Decision December 2026: When Is the Next FOMC Meeting and Will Rates Rise Again?",
+     "source": "Aktualita.co",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZlJfUi16c1hlc19yOW13dVpvMkNCbmJsekRxMUx5ZmRFaThqeThWSmd2VHFzb1ltR1VsaGpnUnlRZk00eG0xVVp4YkhwWndlei13Wk9mQ3VCTDJZUnY2akgwS1psaUVUekNDVXZiNU94SkpTb2drbXVaTVpfSUU?oc=5",
+     "published": "2026-12-05T18:49:31Z"
+    },
+    {
+     "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9rVnFVRWZqRFZNQ250RGtNQS0xNkNhQ19zV0JRZTN1aHY3d2p0M2Mwd2hMRURFTjB5OW5HYXpfblJKSWxJeVJidk0zMTdJUk80OF9KamxRSDFhUzc5V3dkQ21sam1tdm0yWnRvN01SU0VrVHNEZVhCRm5na1pYTFEtakZHdGRzdWpMMEdUcGJjZjlVY2pPa1hqeERidw?oc=5",
+     "published": "2026-12-05T17:40:02Z"
+    }
+   ],
+   "published": "2026-12-05T18:49:31Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "9080bb19751954e1",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia 延迟提交10-Q，引发市场担忧",
+   "analysis": "公司未能在季报截止日前提交10-Q，导致市场对其财务透明度和业绩预期产生疑虑。此类信息披露延迟常被视为潜在负面信号，尤其在AI热潮中。",
+   "short_term": {
+    "view": "利空",
+    "why": "股价在数天内可能继续下跌，已反映在近期7%跌幅中"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若后续业绩仍保持强劲，延迟的影响将在一年内被业务增长冲淡"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+     "published": "2026-12-05T18:46:24Z"
+    },
+    {
+     "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
+     "source": "Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+     "published": "2026-12-05T16:10:00Z"
+    },
+    {
+     "title": "SA Asks: What should Nvidia investors be watching for near term? (NVDA:NASDAQ)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUFtY3ladzI3RDl0VUs2WnZnSGhTXzYwNF91TU50OWYzNmViOHhMN3U4LXhSTWJKRHVHYlVsRmV5RTZRV3ZSU3JpN0hGY3hocTZKU0RnM0NBZjQwQl8xcVZDRVZseDVDNDJ6cXpFX2lNY0pmMG5WM1Q3VnNHQ1N4WkozUFRrNm1QaDNGTHBZbjI4QjhIR0FxQjY1b2dNaERYTmc?oc=5",
+     "published": "2026-12-05T16:00:22Z"
+    }
+   ],
+   "published": "2026-12-05T18:46:24Z",
+   "price": {
+    "price": 138.81,
+    "chg_1d": -7.81,
+    "chg_1w": -7.76,
+    "chg_1m": -30.64
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/316ca6a1451879b06281cf8f51d1155ccb20dc85b917e166a61bba0f95e7348d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F5337bcdd0fdaacd8ecab5ebc130a43bb.jpg_up.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/316ca6a1451879b06281cf8f51d1155ccb20dc85b917e166a61bba0f95e7348d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F5337bcdd0fdaacd8ecab5ebc130a43bb.jpg_up.jpg"
+  },
+  {
+   "id": "5761dae8b3e9c375",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "市场传闻Jensen Huang或将离职，股价受压",
+   "analysis": "在Polymarket平台上出现大量关于创始人兼CEO黄仁勋可能离职的投注，增加了投资者的不确定性。管理层变动风险在科技股中常被放大。",
+   "short_term": {
+    "view": "利空",
+    "why": "短期内可能加剧抛售压力，持续数天至数周"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司顺利交接，长期业务基本面不受根本冲击"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Stock At Risk as Polymarket Traders Bet on Jensen Huang Leaving Again",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXBsZGprRUJIWkNyMDJhdmJKWFJ5bWdUYXlSSmhKRmc5eDJrdW4wamlEOEFaTldEcWEzUF9vM3ZZR2YxVFhkZ2tSZG9WbW9tZ1EtcERiYld2cW5ncVJKZExzdWVreTdOUzRXelhNcTRpVmZvWFdXc1hYR0Jza29NQng1VHhiWUFUZ2RjYXFJZDJCR1pXSGRMQnpwWG5tNzBtTVdMT2hPRzBxMHI1dkVSRk1NLUhVSmFTUmE0SzhxUmxNbnBTV3k0aW5NNFRDdw?oc=5",
+     "published": "2026-12-05T18:45:05Z"
+    }
+   ],
+   "published": "2026-12-05T18:45:05Z",
+   "price": {
+    "price": 138.81,
+    "chg_1d": -7.81,
+    "chg_1w": -7.76,
+    "chg_1m": -30.64
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "e1a49b68f6521a6d",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "需求增长提升了公司产品的售价空间"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续的全球棕榈油需求支撑业务增长"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "棕榈油巨头利润大幅增长，价格压力显现",
+   "analysis": "尼日利亚棕榈油企业报告高额盈利，显示全球棕榈油需求强劲并推动价格上行。PPB集团作为全球粮油及农业业务的重要参与者，将受益于产品需求提升。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nigeria Palm Oil Giants Report N461.53bn Earnings Amid Price Pressures",
+     "source": "Head Topics",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGRmZmJqS19UdTRySWpKZWtkdFFOYzNqUzY2b2F2NzNqSVEyMm9wOEpQSnJpNVhGN3BOQjcwNFZhV3dYOTRfRVhWTExRTl9nOE5OT3U0ZENVWkQ4c3IwRU4xZkFZbDJLQmRJQWNmRWpzMXRBX0xzZlRNN0txNnlOWE83RUpBdmpoZG5ZR2t3SGdsamVRTkRXYkp3?oc=5",
+     "published": "2026-12-05T17:15:00Z"
+    },
+    {
+     "title": "Quoted Palm Oil Firms Post N461.53bn Gross Earnings In 9 Months",
+     "source": "LEADERSHIP Newspapers",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmR1eXA2SC0zVXJmbFJGTDBWWHIwSmJPdThCQWJRSUdBNnlDa09zSERRbXlBT0hBd0RXRUg4d0F0ZXlkTzM3UzBIZS1hUmtudm9Xb3ZYZDY0MC1IaVJpTG9KSWNQOWJPQ0FfbGRIYTB6RUtETnVqNDNPTGkwMWlfeExnR0NvVkQ2ZWlWYk10UQ?oc=5",
+     "published": "2026-12-05T17:10:24Z"
+    }
+   ],
+   "published": "2026-12-05T17:15:00Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "2b2e9a9a8d50b6be",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "巴菲特与克莱默点评Nvidia，提醒投资者谨慎",
+   "analysis": "巴菲特引用其投资哲学暗示Nvidia仍具长期价值，克莱默则警告股东可能面临回调。两位名人观点形成对比，提升了市场关注度。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期情绪可能波动，但已在近期跌幅中部分体现"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "名人背书有助于稳固长期投资者信心"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXFqaXc1ZTk5aVVnaHBaUWFyV3NnUVV5SlVCbnR0Y0ZzOEJ6WGJ0bGJJMWxqTVBqRmd6UFRYeF9wcUdvQUhyeHRENE95TW9BNi10YzZzNjdpWUtMc05jTmM3MUVIVF9RdVIxTGJKaXljeVRHa3hxSXc5MWl3Z3BPN0FoU3hFci1mUGlpal9KUHliNjdPUHhiMk5yN2o?oc=5",
+     "published": "2026-12-05T16:49:47Z"
+    },
+    {
+     "title": "“It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzJraXNrLTBaWUxPTmplS28weE1tY1JDbkI3ODJ1SzNycFB2TkZZVXJhZ2dITE53c0NIQnBoSlZJRGJzcWRVejVUUXF3eXlPb01VQURHTl8ybTJabDA5TVRwSWtrUnpoQThKaFBraEgyQ0U5Ymgwakh4V2FWNGphNi1felZqZ0pQa21hTFhybjdtYmExN0tJZlItNVZtNl9vRVE?oc=5",
+     "published": "2026-12-05T15:08:25Z"
+    }
+   ],
+   "published": "2026-12-05T16:49:47Z",
+   "price": {
+    "price": 138.81,
+    "chg_1d": -7.81,
+    "chg_1w": -7.76,
+    "chg_1m": -30.64
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "fda3bd511e234cdc",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "燃料成本上升推高电力生产成本"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过长期合约和能源结构调整平抑影响"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "OPEC+局势紧张，油价波动加大",
+   "analysis": "OPEC及其成员国政策不确定性导致原油价格上行，电力公司面临燃料成本上升压力，尤其是依赖油气发电的地区。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "OPEC, OPEC+ essential to global energy market stability, says Al-Ghais",
+     "source": "Kuwait Times",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlRLcGRiZzczSlVXSFRlWC0tSzVPOE8wVFpWc21MemRMVGZFRGE5Ym1zZHlpNzNHOHFhdmQ0SG9HRllCX05scllKeDdmOEpkVXlJdHc1RFZKV1lrN1NCOENYOTlYRWVOMmJDY0I2ajRxRlZCaTdoR0IwOWRKTV9NcW0xNzBZM1NCcTlzMk15bVpCS2QtaWQ4NDFYclVxNVJveHZoT2Y5WVpqMzVNenJaR3c4dTlPY29NMlHSAboBQVVfeXFMTTJUS3BkYmc3M0pVV0hUZVgtLUs1TzhPMFRaVnNtTHpkTFRmRURhOWJtc2R5aTczRzhxYXZkNEhvR0ZZQl9ObHJZSng3ZjhKZFV5SXR3NURWSldZazdTQjhDWDk5WEVlTjJiQ2NCNmo0cUZWQmk3aEdCMDlkSk1fTXFtMTcwWTNTQnE5czJNeW1aQktkLWlkODQxWHJVcTVSb3h2aE9mOVlaajM1TXpyWkd3OHU5T2NvTTJR?oc=5",
+     "published": "2026-12-05T16:09:00Z"
+    },
+    {
+     "title": "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
+     "source": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1R1UkcxcEl1QVg5MGtxOU10Y0ctaTVmOFN2bTlJdV9IU3Z1TDVNMGp2RHI0TVBIUDFYbEJuNW5PSTBxN25HR1IxTHlleU1pYUh0N05xLTVPZVB3N1FjRHhpSElkVVFDbjVLdjlIbVkwbDRFZ2dEWjlyYUI5S0duQ05hVWZnVkg2VUIyWjBxbENKZERZaEljRUZ3eDNWN1BrWmRhX25vb043MVZJ?oc=5",
+     "published": "2026-12-05T14:09:13Z"
+    },
+    {
+     "title": "World petrol body OPEC under strain as Iraq considers withdrawing",
+     "source": "DW.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5",
+     "published": "2026-12-05T13:58:08Z"
+    }
+   ],
+   "published": "2026-12-05T16:09:00Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "d43b8fbe3b337769",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Maybank 股价涨幅 73% 后仍被认为估值合理",
+   "analysis": "该报道指出Maybank 在过去一段时间内股价累计上涨73%，但分析师认为其估值仍在合理区间。对投资者而言，意味着股价已反映大部分正面预期。",
+   "short_term": {
+    "view": "中性",
+    "why": "估值仍合理，短期内股价可能维持当前区间或出现小幅震荡"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司基本面保持稳定，长期业绩增长将继续支撑估值"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Maybank (KLSE:MAYBANK) Stock Looks Fairly Valued Despite Its 73% Run",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXlCV1JoMGtxQXJ2OXNCRjRxczVUMWtfdGtMcjF4amZFdTB5dndRaGFQbFotU2EzNjJnUG9lVVAwUHQzYmNRLWhldEJDRVdrdF9JbFo0RHc1aHFoUV9pellLM0VvVnc4aG5uTFBobG0yZkFqV2xDbGw3U1pOSUNJNnh6M1hjVHJuRUo4MUxnc0pnVVI2Z0kxV3Y3ZUtxN1plT1NXTGd2MEpVTkZVbmFUMHROVm9OakMyNmVKVGpnS3NNRnkzR2ZDcDJEUTRuVl9hQ2N5VHRPaVRudHpTNlhJ0gHkAUFVX3lxTE1xVWVKWkhUb3ZmaWhaSFZIaDZiM0pLMzBIRHlOTXBGY0E3azZocUl0UXAyaW1tbE11Q0pWN3lNSnRqemJlU1p3N0VnVlpybmhkRWs2cENubklUQnV1SEN1bXkyQmdSNmhjeTVscVlKV3FNbFNpaXVpZU90b1ZEakNRWlBrSkxsOGczQmdaSnFwNjMzTTk3N3VDLWxWQmViODNSbEQ0Y041cF9QWVc4Uzdxa25qUzhUUTBES3RQTHlmMzI3c3ZIbW1JdUsxLW5ucXhWLXRjMkhhQ1dpbDFPaDB3OWJmZA?oc=5",
+     "published": "2026-12-05T10:12:28Z"
+    }
+   ],
+   "published": "2026-12-05T10:12:28Z",
+   "price": {
+    "price": 10.3,
+    "chg_1d": -0.58,
+    "chg_1w": -0.39,
+    "chg_1m": 4.04
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "id": "70fcea5548031567",
    "ticker": "NVDA",
@@ -1698,12 +2090,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 26,
+   "n": 24,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 43,
+   "n": 40,
    "how": "RSS"
   },
   "Business Today": {
@@ -1713,12 +2105,13 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 100,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
-   "ok": true,
-   "n": 10,
+   "ok": false,
+   "n": 0,
+   "error": "504 Server Error: Gateway Timeout for url: https://www.bernama.com/en/rssfeed.php",
    "how": "RSS"
   },
   "The Star": {
@@ -1728,17 +2121,17 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 82,
+   "n": 76,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 72,
+   "n": 53,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 27,
+   "n": 26,
    "how": "Google 新闻"
   },
   "南洋商报": {
