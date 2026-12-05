@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 13:51 UTC",
+ "updated": "2026-12-05 01:22 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,385 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "e6b5a6d4899dbc1a",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "维修成本上升、供电中断导致收入下降"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "灾后恢复后设施可能更为稳固"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "洪水将冲击吉兰丹五个地区",
+   "analysis": "大规模洪水可能导致电力设施受损、供电中断，短期内增加维修成本和供电不稳定，对当地电力公司产生负面影响。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "General : Floods Expected To Hit Five Districts In Kelantan Starting Today",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2644004",
+     "published": "2026-12-05T01:21:59Z"
+    }
+   ],
+   "published": "2026-12-05T01:21:59Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "43d59ef6b9d15319",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "中性",
+      "why": "设施建设期对需求影响有限"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "电动车及其电池对高性能芯片需求增长"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "SIRIM电动汽车电池测试设施预计2027年投产",
+   "analysis": "电池测试设施将加速马来西亚电动车产业链布局，提升对高性能芯片的需求，间接利好AI芯片供应商。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Business : SIRIMÃ¢ÂÂs EV Battery Testing Facility In Kulim Expected To Operate By Mid-2027 Ã¢ÂÂ Sim",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2643963",
+     "published": "2026-12-05T01:21:59Z"
+    }
+   ],
+   "published": "2026-12-05T01:21:59Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "8b0055dc65a71925",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia因管理层失误被要求延迟10‑Q并将在国会接受质询",
+   "analysis": "公司透露高级管理层未能设定合适的“高层基调”，导致财报10‑Q延迟提交；与此同时，CEO黄仁勋将于下周接受国会听证，面临国家安全相关的质询。这表明公司治理和合规风险升高。",
+   "short_term": {
+    "view": "利空",
+    "why": "监管与听证的负面情绪可能在几天至几周内压低股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司整改并通过监管审查，长期业务和盈利仍有望保持增长"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+     "source": "Reuters",
+     "link": "https://ca.finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html",
+     "published": "2026-12-05T00:59:23Z"
+    },
+    {
+     "title": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVdBQVNkdG5VczdTVkdTUEF2eEFlZmdNZG1RSTVsZi1CMWZndFpIMmIwbExRNUdDbTZ0TF85bEd2dC02TjJvQU44VFN6ek5iX0VXVWdZWkpFSHJmQXdsYUFfQW1BODBhWWNBdmFnbE9FNnd6OTRpV1M4WWp3NjlObV9pUUFMWW9Ob2F0aWpJaE9fMVR5OGxMc3VB?oc=5",
+     "published": "2026-12-05T00:51:00Z"
+    },
+    {
+     "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+     "published": "2026-12-05T00:26:08Z"
+    }
+   ],
+   "published": "2026-12-05T00:59:23Z",
+   "price": {
+    "price": 150.57,
+    "chg_1d": -0.76,
+    "chg_1w": 0.85,
+    "chg_1m": -27.15
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/a1b129e8d8efc5e11794bb3748bf7a32b3a52ab20b273adb9f83d8d5a63d3c63/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe68657e6cd4ce16a91c38ce6c5aa0233.jpg_up.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/a1b129e8d8efc5e11794bb3748bf7a32b3a52ab20b273adb9f83d8d5a63d3c63/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe68657e6cd4ce16a91c38ce6c5aa0233.jpg_up.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "1a8609b6b936a6ec",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "资金成本上升侵蚀利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "利率提升有助于提升息差"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "印度央行可能进一步上调回购利率",
+   "analysis": "印度利率上调会提升地区银行的资金成本，同时可能压缩净息差，对区域银行的利润构成压力。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Why RBI may raise repo rates further: Growth and inflation are both rising",
+     "source": "The Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN0VRSlUyUTlJQUdhUHVTUDFZdGt6Z3ExUkktRDY1M252ZTdqTWRudElHMXNaN1hoRkZLYWowTVRYTWtWM2kteE5mTlpvenNvc3d5VUI0SXpvQ1JQbUU0YWZxSnBGQ3ZtVFU1Y0drWmdvTHJWbkZxZ0NCZFpCV0ozaWxqRUdpTnE0WklZOFgyNHNiT1JKWXJCakNPSGFkZ091ZXowczMtWl9fM3FsWF9CVzhJcU9BRjJOX0NVaXFWckw1RnRwRVpWQVlmUW1FT2E1OU1KVlpCVlHSAd8BQVVfeXFMTlMwbzIxTUkwbHJvY05kb2plVmIzOTItTnJMSGYyYWt4bUtQcGpWc0VBbkM4UnNodUhVSFZBRUNOVFpXUGVJVEZpMzJObExtcnpBY0c2RWFNb1JmbThwR3p4LTg1NXNKR2ctQ1lNZ0JMZV8xSXBrdHd1WFFPSEVtM0ItY3EwNlMzU1BGZmFzOTQxd1VFb0p5NlRSYml5endZNEJvNGl1MFV2VWc5blNjTXJ2WGRaZWtHNUtKaHJkcGVZcVlobzhqbTRwQ3BtejZWUVh3UTZIREdnREdkZUlzMA?oc=5",
+     "published": "2026-12-05T00:30:42Z"
+    }
+   ],
+   "published": "2026-12-05T00:30:42Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "0a896561e03a7393",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利空",
+      "why": "工业地产租金和投资回报率下降"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "持续的关税不确定性拖累资产增值"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美国关税不确定性影响马来西亚工业地产前景",
+   "analysis": "美国对华关税政策悬念导致投资者对马来西亚工业物业需求持谨慎态度，可能抑制工业园区租金和资产价值。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US tariff uncertainty clouds Malaysia's industrial property outlook",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcmFIeWtlUVlUM1lGeDdsOEJYdVB2ZFNDU09NMGVNcHFFWGk5ekZEOXZjV1A0YThvSWI3N1dHXzlaangyZnoyN1I3Y2VNRjNUVFNpYWJTVkRkdmRNRFB3czE0aDF5TFpKdndfYUd0NVNVV2VZWTJpNHUyZEk4ZmhCLXBvN1dHUGw5MlBuTk9JX0RmdUgwZkYwbDF6SHhDaXhUODJmaE8xbTR0OTFjREJXVEhWSE9udGl3dE1CLUJocGVwMkZIcU1lTU40VzFidVZ0SGfSAcQBQVVfeXFMTmtGdldqU0pjTlJiYy1TUWtJdGIwQ1R5b2cwLWJNUi1wdWZVTEdocHUwbHpZTHRVYk01LVlRQjBScHpDR09URTFJSzY2Q04zQVBod0o0aGlocW00QVZpSHg5ejd1NzJQQlhHUDM5dHdMb0FadlFfdkIyZmFkZnFUcmhaT0dPcHBuM0N0dFIyMW1nLUZPTEc1SVJ6dUlHSFJCT05Sa3lLaGVHcFhGUHFBbDdZbFQzNEVJR24xZHJLV2VuZzN3Ug?oc=5",
+     "published": "2026-12-04T23:45:17Z"
+    }
+   ],
+   "published": "2026-12-04T23:45:17Z",
+   "topic": "宏观",
+   "photo_key": "industrial",
+   "image": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "e3059951f3ec8a88",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "中性",
+      "why": "息差提升与贷款需求下降相抵消"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "长期利率上行有利于银行盈利能力"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "华尔街受美联储利率前景影响波动",
+   "analysis": "美联储利率走向影响全球资金成本，利率上行会提升银行的息差，但也可能抑制企业融资需求。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+     "published": "2026-12-04T23:33:41Z"
+    }
+   ],
+   "published": "2026-12-04T23:33:41Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "843ad9703d9481ba",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Tenaga Nasional 与 Google 探索马来西亚可再生能源及 AI 合作",
+   "analysis": "TNB 与 Google 正在洽谈在马来西亚开展可再生能源项目并利用 AI 优化电网运营，此举显示公司在绿色转型和数字化方面的布局。",
+   "short_term": {
+    "view": "利好",
+    "why": "合作消息有望在数天至数周内提振市场情绪，推动股价小幅上扬"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若合作落地，可提升可再生能源发电比例和运营效率，长期增强盈利能力"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Tenaga Nasional And Google Explore Renewable Energy And AI Partnership In Malaysia",
+     "source": "SolarQuarter",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcy0wMjBabWJQNW9mS3EtTWtwNmlWbGpaRXpRQXJMMlNCbHowb0hoakFQTm1na0tuQ0V1VVl6eTc0OFhra21MSG9NcXVBaFA5aEZGdDZJWGs4LXpBWV81SjhNdmZpRm9GRWVpSU1aUUFyci1HaC1NVUtlUXNqSGlYQUxyeUFiN1p2SXZBRjYxZ2d3eE81ZEYwSFJHTGpnSjVubFU1djYxNzNtWTA5bnlaWU9tVGJzS3Q0NGdN?oc=5",
+     "published": "2026-12-04T08:29:27Z"
+    }
+   ],
+   "published": "2026-12-04T08:29:27Z",
+   "price": {
+    "price": 12.9,
+    "chg_1d": -0.92,
+    "chg_1w": 3.2,
+    "chg_1m": -1.83
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "8394cf53d0016b5e",
+   "ticker": "4065.KL",
+   "name": "PPB",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Wilmar 法律纠纷导致 PPB 评级下调并面临1.672亿元损失",
+   "analysis": "Kenanga 因 Wilmar 在中国和印尼的风险将 PPB 评级下调，同时法院判决 PPB 将承担约 1.672 亿马币的损失。此事直接冲击公司利润和信用评级。",
+   "short_term": {
+    "view": "利空",
+    "why": "法律费用和潜在赔偿在数天至数周内压制股价，已出现小幅上扬的行情可能被回吐"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "持续的法律风险和对 Wilmar 业务的负面影响可能削弱未来收入和利润增长"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Kenanga Downgrades PPB On Wilmar Risks In China And Indonesia",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcDk4ZVZhTTlJVVN0SjU3dkhHazlfRmREQW85ZGVFLUtwcTdaUzZadjZ6RWY1UVFkdnNrRktBTElkeFdjMGcxVG5KZVBkYTBhak01OGFyTm95UzFSY2xwR2ZEQTN0SGNyN2d4OVZpR21kZDRnRlhSVUhjcE9ESWFrdmVWeXpZMjB3YThiZFFYWlE3YXo3ODJpTkFoUU1nSy05elZMVzAyQTBoWnphb0VNMVhwN19NT1drVWdMQkthc1FzM2JiVUktVXRQaFVLMnlVcTJfNGNtc3Bzc0Vtc3Nkbkhsb0ZqWG5HRTZGeHRDd0dnMm5FanUwX3pBMHdZS1VqR19kTW9YUy1yVDFLTkF4cWMtZE12NnBaa1hidThQVHBzMTlrVy1jdXRJUjNpRWJjLXkyTFln?oc=5",
+     "published": "2026-12-04T02:06:24Z"
+    },
+    {
+     "title": "PPB faces RM167.2mil hit from Wilmar legal ruling",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHh0WFh2RzZDdEhQeXR2d0UzNWp1bGhlNEUxb1JOSmYwbURQQ19HN3RDSXdpcUpNQ2pQdTR3WGJudUtjM3poRkJNU3V5d2lvR2tDb2VpZ0RVNEhra2w1TGhEMG9DTkN1MXk4ZnlOMUlZZ285YzZCcWt6YkNPWV9zYUNBb09PQVNkT2xFdEk0Wk00czNjOFQ5Vkc0TTNpcGtB?oc=5",
+     "published": "2026-12-03T23:23:39Z"
+    }
+   ],
+   "published": "2026-12-04T02:06:24Z",
+   "price": {
+    "price": 9.28,
+    "chg_1d": 0.54,
+    "chg_1w": 1.42,
+    "chg_1m": 4.74
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Consumer Defensive",
+   "photo_key": "staples",
+   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "bdd6f930e779bc5f",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "TNB 主席强调 ESG 治理与气候变化应对",
+   "analysis": "TNB 董事长在公开场合阐述公司推动 ESG 治理和气候变化措施，表明其在能源转型中的战略方向。",
+   "short_term": {
+    "view": "中性",
+    "why": " ESG 表态属于常规披露，短期内对股价影响有限"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的 ESG 投入有助于提升公司形象并符合监管要求，长期利好业务可持续发展"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Memacu Tadbir Urus ESG, Usaha Tangani Perubahan Iklim Teras Peralihan Tenaga Inklusif - Pengerusi TNB",
+     "source": "Malaysia-China Insight",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdjRNZS1EOE1nakc1alBDeVBMclg0WnVVQXE5a0ItYkhnX2hTRXZjQjhyMURJUmtFMnJaUnIyVGZGdlV6NV9MUG05YUtobUx2TURheXZIanVVMmhtMjF5V290ajZ0LUVES1FKLThmbmlwQlc4ekUwZGlnNjhBcEgtenZwT0kyVVk4SUhWRWh3ZW9DRGt6dDFuNGRYNUlXcmUyWVBxQl8xV25wZk56OWRteXlxN1dFSWN4eURWUER5bFBJclJIdWlKZmRJWDZSODdRMnc?oc=5",
+     "published": "2026-12-03T23:58:04Z"
+    }
+   ],
+   "published": "2026-12-03T23:58:04Z",
+   "price": {
+    "price": 12.9,
+    "chg_1d": -0.92,
+    "chg_1w": 3.2,
+    "chg_1m": -1.83
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "7ff8fcc1c6496b9f",
@@ -303,6 +682,45 @@
    "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
   },
   {
+   "id": "e04a6212952be079",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "马来亚银行向FV医院提供3000万美元授信",
+   "analysis": "马来亚银行向马来西亚FV医院新楼宇H提供3000万美元信用额度，用于扩建专科治疗中心。这显示其在中小企业及医疗行业的信贷业务活跃。",
+   "short_term": {
+    "view": "中性",
+    "why": "贷款规模相对公司整体资产有限，短期内对股价影响有限，可能在几天至几周内被市场消化。"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续拓展企业金融业务有助于提升贷款收入和市场份额，对一年以上的业绩有正面贡献。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Malayan Banking Berhad (Maybank) provides USD 30 million credit facility to FV Hospital for new Building H, expanding specialised treatment centres",
+     "source": "Bệnh viện FV",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRURVa1BrY1BYRmt3TTQ4NkFma3dSeEM4YjhiOTB2bFk5a1lLdkpNM0J6VVhENUhGTllVSDRjcGxaVS1RWnlrNXJHcWFHa1lpd1piMmRhMmFJVURaQ2lxUXdEbmw5QVFjWS1LUkpVQ0xRdHVEWVJBcXUxN3RQekVaaVU3YVV6bk9YTkxIR180eHR2LVB5c1V6YXl1dHp4UFhlVVd3UEtsSk5ITFB1RXZEODdNaHVfY2w0R3NnOURnU2pKR0RvM2hsRm5JMmtlR1BPQVdhOEJDWk9xeGlHMDg5c3pBNV9XVGw3cDVDbnpqRkNLb2ptOWNZMFBpd20wU09QdWxlaFVDbDNPdlJ5?oc=5",
+     "published": "2026-12-03T07:30:43Z"
+    }
+   ],
+   "published": "2026-12-03T07:30:43Z",
+   "price": {
+    "price": 10.3,
+    "chg_1d": -0.58,
+    "chg_1w": -0.39,
+    "chg_1m": 4.04
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
    "id": "9840bc56ac983a65",
    "ticker": "1155.KL",
    "name": "Maybank",
@@ -399,45 +817,6 @@
     "chg_1m": 3.82
    },
    "topic": "业绩",
-   "img": null,
-   "sector": "Consumer Defensive",
-   "photo_key": "staples",
-   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "9f78b3f23bac22f0",
-   "ticker": "4065.KL",
-   "name": "PPB",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 2,
-   "headline_zh": "PPB参与多项合作与投资活动",
-   "analysis": "新闻列出PPB与多家公司（如Bintulu Port、Capital A等）共同出现在一份合作或投资名单中，未透露具体细节。",
-   "short_term": {
-    "view": "中性",
-    "why": "缺乏具体信息，短期对股价影响有限"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "若后续有实质合作，可能对业务有正面贡献，但目前难以判断"
-   },
-   "confidence": "中",
-   "articles": [
-    {
-     "title": "Bintulu Port, Capital A, WTS Capital, Astro, Gamuda, PPB, Pertama Digital, Solarvest, EcoWorld, IWCity, Tegra, Adnex & Spritzer",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrTWt6RGpWNzNYTUdJSnkzUmtNUUxMaHhKNmljN1U2V2JTNTI1aXIxSTBIT25QSEZUODM4dkE5YkpzNk55ekwtTmRNQnAxY2RQ?oc=5",
-     "published": "2026-12-02T14:56:39Z"
-    }
-   ],
-   "published": "2026-12-02T14:56:39Z",
-   "price": {
-    "price": 9.23,
-    "chg_1d": -2.84,
-    "chg_1w": 3.82,
-    "chg_1m": 3.82
-   },
-   "topic": "业务扩张",
    "img": null,
    "sector": "Consumer Defensive",
    "photo_key": "staples",
@@ -703,45 +1082,6 @@
    "topic": "宏观",
    "photo_key": "semis",
    "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "ed7134fb4338e8c1",
-   "ticker": "5347.KL",
-   "name": "Tenaga",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "BIMB将Tenaga Nasional评级下调至持有，因数据中心和关税风险",
-   "analysis": "马来西亚银行BIMB因担忧数据中心业务和电价关税风险，将Tenaga Nasional的评级下调为持有。此举显示分析师对公司未来盈利的不确定性。",
-   "short_term": {
-    "view": "利空",
-    "why": "降级消息可能在数天至数周内压制股价"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "若公司能有效管理数据中心和关税风险，长期影响有限"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "BIMB downgrades Tenaga to hold amid data centre, tariff risks",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TWFBVTkF5YnVqa09RWkdnVXEtRTFFUHY3VUVCaW5YaTgyU2dpaHM2Wk1vcGpWa2dJai1zSTZTU3R5TVZ6WXYwVlZVcFNlYUdv?oc=5",
-     "published": "2026-12-02T02:17:25Z"
-    }
-   ],
-   "published": "2026-12-02T02:17:25Z",
-   "price": {
-    "price": 13.02,
-    "chg_1d": -0.15,
-    "chg_1w": 4.16,
-    "chg_1m": -1.06
-   },
-   "topic": "监管法律",
-   "img": null,
-   "sector": "Utilities",
-   "photo_key": "datacenter",
-   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
   },
   {
    "id": "aa86e7a393b2e134",
@@ -1220,12 +1560,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 27,
+   "n": 26,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 46,
+   "n": 50,
    "how": "RSS"
   },
   "Business Today": {
@@ -1235,7 +1575,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 98,
+   "n": 99,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -1250,22 +1590,22 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 86,
+   "n": 84,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 95,
+   "n": 100,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 26,
+   "n": 33,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 5,
+   "n": 6,
    "how": "Google 新闻"
   },
   "东方日报": {
@@ -1275,7 +1615,7 @@
   },
   "中国报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   }
  },

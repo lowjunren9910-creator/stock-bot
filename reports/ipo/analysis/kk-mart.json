@@ -1,0 +1,91 @@
+{
+ "name": "KK Mart",
+ "market": "Main",
+ "ipo_price": 0.53,
+ "enlarged_shares_m": 1860,
+ "market_cap_rm_m": 1860,
+ "public_issue_m": 840,
+ "offer_for_sale_m": null,
+ "proceeds_rm_m": 462,
+ "pe": null,
+ "pe_basis": null,
+ "fy": [
+  {
+   "year": "FYE2025",
+   "revenue_rm_m": null,
+   "pat_rm_m": null,
+   "gp_margin_pct": null
+  }
+ ],
+ "proceeds": [
+  {
+   "use": "扩张",
+   "rm_m": 462,
+   "pct": 100,
+   "growth": true
+  }
+ ],
+ "dividend_policy": null,
+ "major_shareholders": null,
+ "moratorium": null,
+ "application_open": null,
+ "application_close": null,
+ "listing_date": "2026-12-15",
+ "business_zh": "KK Mart 是马来西亚的便利零售商，经营数百家便利店，为本地居民提供日常生活用品和食品。",
+ "model_zh": "通过自有店面和加盟模式，以高客流量获取利润。",
+ "strengths_zh": [
+  "品牌知名度高",
+  "门店网络广泛",
+  "现金流稳健",
+  "供应链本地化"
+ ],
+ "risks_zh": [
+  "快速扩张带来资本支出压力",
+  "同业竞争激烈",
+  "供应链中断风险",
+  "利润率可能受成本上升影响",
+  "宏观经济波动"
+ ],
+ "red_flags_zh": [],
+ "summary_zh": "根据新闻（未读招股书），KK Mart 以 0.53 马币每股的价格在主板上市，募集约 4.62 亿马币，估值约 18.6 亿马币，市盈率等关键财务指标未披露。卖点在于其强大的门店网络和扩张计划，但估值合理性仍待财务数据验证，最大疑问是扩张能否带来预期的盈利增长。",
+ "basis": "news",
+ "basis_zh": "新闻（没有找到招股书）",
+ "source": "Google 新闻",
+ "score": {
+  "items": [
+   {
+    "name": "估值（本益比）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "盈利成长（年复合）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "净利率（最新一年）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "募资用在扩张的比例",
+    "score": 5,
+    "value": "100%"
+   },
+   {
+    "name": "旧股东套现比例（越低越好）",
+    "score": null,
+    "value": "—"
+   }
+  ],
+  "avg": 5.0,
+  "level": "强",
+  "pe": null,
+  "pat_cagr": null,
+  "margin": null,
+  "growth_pct": 100.0,
+  "ofs_pct": null
+ },
+ "analyzed": "2026-12-05"
+}
