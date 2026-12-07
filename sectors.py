@@ -186,23 +186,44 @@ def build(market: str, now: datetime | None = None) -> dict:
                 "板块照片来自 Unsplash。",
     }
     update_prices(market, report)
-    save_history(market, closes)
+    save_history(market, closes, px)
     return report
 
 
-def save_history(market: str, closes) -> None:
-    """每只股票最近一年的收市价 → reports/history/<市场>.json（手机 app 股票页面的走势图用）。"""
+def save_history(market: str, closes, px: dict | None = None) -> None:
+    """手机 app 股票页面的走势图用：
+    reports/history/<市场>.json          每只股票最近一年的收市价（旧版 app 用）
+    reports/history/<市场>/<代码>.json   每只股票最近一年的 K 线（开、高、低、收、量）—— 打开那只股票才下载"""
+    r4 = lambda v: None if v is None or v != v else float(f"{v:.5g}")
     try:
         c = closes.tail(260)
         out = {"market": market, "dates": [d.strftime("%Y-%m-%d") for d in c.index], "c": {}}
         for t in c.columns:
-            col = c[t]
-            out["c"][t] = [None if v != v else float(f"{v:.4g}") for v in col.tolist()]
+            out["c"][t] = [r4(v) for v in c[t].tolist()]
         f = REPORT_DIR / "history" / f"{market}.json"
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     except Exception as e:     # 走势图只是附加功能：出错不影响板块报告
         print("save_history 失败：", e)
+    if not px:
+        return
+    d = REPORT_DIR / "history" / market
+    d.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for t, df in px.items():
+        try:
+            k = df[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"]).tail(260)
+            if k.empty:
+                continue
+            o = {"t": t, "d": [x.strftime("%Y-%m-%d") for x in k.index],
+                 "o": [r4(v) for v in k["Open"]], "h": [r4(v) for v in k["High"]],
+                 "l": [r4(v) for v in k["Low"]], "c": [r4(v) for v in k["Close"]],
+                 "v": [int(v) if v == v else 0 for v in k["Volume"]]}
+            (d / f"{t}.json").write_text(json.dumps(o, separators=(",", ":")), encoding="utf-8")
+            n += 1
+        except Exception as e:
+            print(f"K 线 {t} 失败：", e)
+    print(f"  K 线资料：{n} 只")
 
 
 def update_prices(market: str, report: dict):

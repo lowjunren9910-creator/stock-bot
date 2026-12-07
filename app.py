@@ -182,6 +182,37 @@ def line_chart(df: pd.DataFrame, cur: str, height: int = 380):
     return fig
 
 
+def candle_chart(df: pd.DataFrame, cur: str, height: int = 440):
+    """K 线图（蜡烛图）+ 20 / 50 日均线 + 成交量。超过 1 年的改成一根 = 一周。"""
+    d = df[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"]).copy()
+    d["MA20"] = d["Close"].rolling(20).mean()
+    d["MA50"] = d["Close"].rolling(50).mean()
+    weekly = len(d) > 300
+    if weekly:
+        d = d.resample("W-FRI").agg({"Open": "first", "High": "max", "Low": "min", "Close": "last", "Volume": "sum",
+                                     "MA20": "last", "MA50": "last"}).dropna(subset=["Close"])
+    up, down = "#22c55e", "#ef4444"
+    fig = make_subplots(rows=2, cols=1, shared_xaxes=True, row_heights=[0.78, 0.22], vertical_spacing=0.03)
+    fig.add_trace(go.Candlestick(x=d.index, open=d["Open"], high=d["High"], low=d["Low"], close=d["Close"], name="股价",
+                                 increasing=dict(line=dict(color=up), fillcolor=up),
+                                 decreasing=dict(line=dict(color=down), fillcolor=down)), 1, 1)
+    if not weekly:
+        for col, name, color in [("MA20", "20日均线", "#F59E0B"), ("MA50", "50日均线", "#3B82F6")]:
+            fig.add_trace(go.Scatter(x=d.index, y=d[col], name=name, line=dict(width=1.3, color=color),
+                                     hovertemplate=f"{name} %{{y:,.3f}}<extra></extra>"), 1, 1)
+    colors = [up if c >= o else down for o, c in zip(d["Open"], d["Close"])]
+    fig.add_trace(go.Bar(x=d.index, y=d["Volume"], marker_color=colors, opacity=.45, name="成交量",
+                         hovertemplate="量 %{y:,.0f}<extra></extra>"), 2, 1)
+    fig.update_layout(height=height, margin=dict(l=6, r=6, t=8, b=6), hovermode="x unified", bargap=0.15,
+                      xaxis_rangeslider_visible=False, legend=dict(orientation="h", y=1.04, x=0),
+                      showlegend=not weekly)
+    fig.update_yaxes(side="right", row=1, col=1)
+    fig.update_yaxes(showticklabels=False, showgrid=False, row=2, col=1)
+    if not weekly:                                    # 周末没交易：不留空位
+        fig.update_xaxes(rangebreaks=[dict(bounds=["sat", "mon"])])
+    return fig
+
+
 def fact_grid(items: list[tuple[str, str]]) -> str:
     cells = "".join(f"<div style='background:rgba(148,163,184,.08);border:1px solid rgba(148,163,184,.18);"
                     f"border-radius:10px;padding:9px 12px'><div style='font-size:.74rem;opacity:.65'>{html.escape(k)}</div>"
@@ -303,7 +334,9 @@ def stock_overview(r, ticker, tech, fund, news, recent, cur):
         ch = (c.iloc[-1] / c.iloc[0] - 1) * 100
         st.caption(f"{per}涨跌：**{ch:+.1f}%**　（{c.index[0]:%Y-%m-%d} → {c.index[-1]:%Y-%m-%d}，"
                    f"最高 {c.max():,.3f} · 最低 {c.min():,.3f}）")
-        st.plotly_chart(line_chart(df, cur), width="stretch", key=f"line_{ticker}_{per}")
+        st.plotly_chart(candle_chart(df, cur), width="stretch", key=f"kline_{ticker}_{per}")
+        st.caption("🟩 绿色 = 当天收市比开市高　🟥 红色 = 收市比开市低　影线 = 当天最高 / 最低"
+                   + ("　·　3 年以上一根 = 一周" if not isinstance(n, int) else ""))
 
     pm = fund.get("profit_margin")
     rec = A.REC_ZH.get(fund["analyst_rec"], fund["analyst_rec"]) if fund.get("analyst_rec") else None

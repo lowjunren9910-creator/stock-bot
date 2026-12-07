@@ -973,12 +973,91 @@ function priceChart(dates, closes, per, cur) {
     <div class="pc-foot"><span>最低 <b>${num(lo, cur)}</b></span><span>最高 <b>${num(hi, cur)}</b></span></div></div>`;
 }
 
+// K 线图（蜡烛图）：绿 = 收市比开市高，红 = 收市比开市低；下面是成交量；黄线 = 20 日均线
+// 1 年太多根挤在一起，所以改成一根 = 一周
+function weekly(k) {
+  const out = { d: [], o: [], h: [], l: [], c: [], v: [] };
+  let key = null;
+  k.d.forEach((d, i) => {
+    const dt = new Date(d + "T00:00:00Z");
+    const wk = new Date(dt - ((dt.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10);
+    if (wk !== key) {
+      key = wk;
+      out.d.push(d); out.o.push(k.o[i]); out.h.push(k.h[i]); out.l.push(k.l[i]); out.c.push(k.c[i]); out.v.push(k.v[i] || 0);
+    } else {
+      const j = out.d.length - 1;
+      out.h[j] = Math.max(out.h[j] ?? -Infinity, k.h[i] ?? -Infinity);
+      out.l[j] = Math.min(out.l[j] ?? Infinity, k.l[i] ?? Infinity);
+      out.c[j] = k.c[i] ?? out.c[j]; out.v[j] += k.v[i] || 0; out.d[j] = d;
+    }
+  });
+  return out;
+}
+
+const KCHART = {};   // 点蜡烛时显示那天的开高低收
+function candleChart(k, per, cur) {
+  const n = SPER[per][1];
+  const ma = k.c.map((_, i) => i < 19 ? null : k.c.slice(i - 19, i + 1).reduce((a, b) => a + (b || 0), 0) / 20);
+  let s = { d: k.d.slice(-n), o: k.o.slice(-n), h: k.h.slice(-n), l: k.l.slice(-n), c: k.c.slice(-n), v: k.v.slice(-n) };
+  const wk = n > 130;
+  let mas = ma.slice(-n);
+  if (wk) { s = weekly(s); mas = null; }
+  const N = s.d.length;
+  if (N < 2) return `<p class="muted">走势资料不足。</p>`;
+  const W = 340, PH = 150, VH = 38, gap = 6, pad = 4;
+  const hi = Math.max(...s.h.filter(x => x != null)), lo = Math.min(...s.l.filter(x => x != null));
+  const vmax = Math.max(...s.v, 1);
+  const step = (W - 2 * pad) / N, bw = Math.max(1, Math.min(9, step * 0.7));
+  const X = i => pad + step * (i + 0.5), Y = v => pad + (hi - v) / (hi - lo || 1) * (PH - 2 * pad);
+  let bars = "", vols = "", hits = "";
+  for (let i = 0; i < N; i++) {
+    const o = s.o[i] ?? s.c[i], c = s.c[i], h = s.h[i] ?? Math.max(o, c), l = s.l[i] ?? Math.min(o, c);
+    if (c == null) continue;
+    const cls = c >= o ? "up" : "down";
+    const top = Y(Math.max(o, c)), bh = Math.max(1, Math.abs(Y(o) - Y(c)));
+    bars += `<line x1="${X(i).toFixed(1)}" x2="${X(i).toFixed(1)}" y1="${Y(h).toFixed(1)}" y2="${Y(l).toFixed(1)}" class="kw ${cls}"/>`
+         + `<rect x="${(X(i) - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" class="kb ${cls}"/>`;
+    const vh = s.v[i] / vmax * VH;
+    vols += `<rect x="${(X(i) - bw / 2).toFixed(1)}" y="${(PH + gap + VH - vh).toFixed(1)}" width="${bw.toFixed(1)}" height="${vh.toFixed(1)}" class="kv ${cls}"/>`;
+    hits += `<rect x="${(X(i) - step / 2).toFixed(1)}" y="0" width="${step.toFixed(1)}" height="${PH + gap + VH}" class="khit" data-k="${i}"/>`;
+  }
+  const maLine = mas ? mas.map((v, i) => v == null ? null : `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).filter(Boolean).join(" ") : "";
+  const first = s.o[0] ?? s.c[0], last = s.c[N - 1], ch = (last / first - 1) * 100;
+  KCHART.s = s; KCHART.cur = cur; KCHART.wk = wk;
+  return `<div class="pchart">
+    <div class="pc-head"><span class="pill ${ch >= 0 ? "up" : "down"}">${pct(ch)}</span><small>${esc(SPER[per][0])}${wk ? "（一根 = 一周）" : "（一根 = 一天）"}　${day(s.d[0])} → ${day(s.d[N - 1])}</small></div>
+    <div class="kinfo" id="kinfo">${kInfo(N - 1)}</div>
+    <svg viewBox="0 0 ${W} ${PH + gap + VH}" preserveAspectRatio="none" class="kchart" role="img" aria-label="K 线图 ${esc(SPER[per][0])}">
+      <line x1="0" x2="${W}" y1="${PH + gap / 2}" y2="${PH + gap / 2}" class="ksep"/>
+      ${vols}${bars}${maLine ? `<polyline points="${maLine}" class="kma"/>` : ""}${hits}</svg>
+    <div class="pc-foot"><span>最低 <b>${num(lo, cur)}</b></span>${mas ? `<span class="kma-lg">— 20 日均线</span>` : ""}<span>最高 <b>${num(hi, cur)}</b></span></div></div>`;
+}
+
+function kInfo(i) {
+  const s = KCHART.s, cur = KCHART.cur;
+  if (!s || s.c[i] == null) return "";
+  const prev = i > 0 ? s.c[i - 1] : s.o[i];
+  const ch = prev ? (s.c[i] / prev - 1) * 100 : null;
+  const v = s.v[i] >= 1e6 ? (s.v[i] / 1e6).toFixed(1) + "M" : s.v[i] >= 1e3 ? (s.v[i] / 1e3).toFixed(0) + "K" : s.v[i];
+  return `<b>${day(s.d[i])}${KCHART.wk ? " 那周" : ""}</b>　开 ${num(s.o[i], cur)}　高 ${num(s.h[i], cur)}　低 ${num(s.l[i], cur)}　收 <b>${num(s.c[i], cur)}</b> <span class="${sign(ch)}">${pct(ch)}</span>　量 ${v}`;
+}
+
+document.addEventListener("click", e => {
+  const h = e.target.closest && e.target.closest(".khit");
+  if (!h) return;
+  document.querySelectorAll(".khit.on").forEach(x => x.classList.remove("on"));
+  h.classList.add("on");
+  const box = document.getElementById("kinfo");
+  if (box) box.innerHTML = kInfo(+h.dataset.k);
+});
+
 async function renderStock() {
   const t = state.stock;
   const ctx = CTX[t] || {};
   const m = mktOf(t);
   const [info] = await findStocks([t]);
-  const [hist, feed, cal] = await Promise.all([
+  const [kline, hist, feed, cal] = await Promise.all([
+    getJSON(`history/${m}/${t}.json`).catch(() => null),
     getJSON(`history/${m}.json`).catch(() => null),
     getJSON("news/feed.json").catch(() => null),
     getJSON("calendar/events.json").catch(() => null)]);
@@ -992,9 +1071,10 @@ async function renderStock() {
   // 走势图
   const per = state.stockPer || "3m";
   const closes = hist && hist.c && hist.c[t];
-  const chart = closes
-    ? `<div class="switch">${Object.entries(SPER).map(([k, v]) => `<button data-sper="${k}" aria-selected="${k === per}">${v[0]}</button>`).join("")}</div>
-       ${priceChart(hist.dates, closes, per, cur)}`
+  const tabs = `<div class="switch">${Object.entries(SPER).map(([k, v]) => `<button data-sper="${k}" aria-selected="${k === per}">${v[0]}</button>`).join("")}</div>`;
+  const chart = kline && kline.c && kline.c.length > 1
+    ? tabs + candleChart(kline, per, cur)
+    : closes ? tabs + priceChart(hist.dates, closes, per, cur)
     : `<p class="muted">${hist ? "这只股票没有走势资料（不在每日追踪的大中型股里）。" : "走势图明天收市后会有（系统开始存每天的股价）。"}</p>`;
 
   // 基本资料
@@ -1195,7 +1275,7 @@ document.addEventListener("visibilitychange", () => {
 });
 
 // App 版本：每次更新功能都会改这个号码（「更多 → 设定」看得到）
-const APP_VERSION = "v13 · 2026-12-01";
+const APP_VERSION = "v14 · 2026-12-07";
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(reg => {
     // 每次回到 app 都检查有没有新版本
