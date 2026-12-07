@@ -78,15 +78,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.19,
-    "first_close": 1.25,
-    "first_day_pct": 15.7,
-    "first_open_pct": 10.2,
-    "last": 1.25,
-    "since_ipo_pct": 15.7,
-    "high": 1.25,
+    "first_open": 0.0,
+    "first_close": 1.3,
+    "first_day_pct": 20.4,
+    "first_open_pct": -100.0,
+    "last": 1.3,
+    "since_ipo_pct": 20.4,
+    "high": 0.0,
     "days": 1,
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-07"
    }
   },
   "mydcd": {
@@ -152,7 +152,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "market": "ACE",
    "listing_date": "2026-12-01",
    "oversub_times": 2.67,
@@ -162,17 +162,70 @@
    "name": "Empg Group Berhad",
    "slug": "empg",
    "first_seen": "2026-11-23",
-   "stage": "招股中",
-   "articles": [],
+   "stage": "认购结果",
+   "articles": [
+    {
+     "title": "EMPG Group IPO receives 1.54 times subscription from Malaysian public",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeF9oV2pXSkNSRVJrbVpsa0NNTGtweWVjUUxnejA3VGhVN3kzT1RpMFhiOFlRQ0lYMXFtMUsySUlFR0NMNWRBZUdlSTdzZDFEbDBBZ2NhNHRnM2tiSF9NZU5QR2JuOGkzZ3pZUDNIQnRtVmVfczdaN21udUt5NGZIUjdKem5Oc0FfZk1Gb19JRzBIVUFJNlhNM3h1dGVSVXBlYmMyeG9LZ0ZwWUN4UzhTd0dXazhVZw?oc=5",
+     "published": "2026-12-07T16:20:25Z"
+    },
+    {
+     "title": "ACE Market-bound EMPG's IPO Oversubscribed By 1.54 Times",
+     "source": "BernamaBiz",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pY01RWS1MVkpNNEFEX0FIQVFCNndvdFRxQjlianJ1a1NBOUFlTUQxNWpiZTl0QVVFaUpuNHFCcVcxYThRYV9FS3hydWc0RWZfam9VTmMtSTE2UQ?oc=5",
+     "published": "2026-12-07T14:56:05Z"
+    },
+    {
+     "title": "EMPG's IPO oversubscribed 1.54 times",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2JJVFVVeTZRcmFUdkJUbk8zdlpnanRXZVNrTXFuZUt6djFtZW5oUHBUZUdxbEpFMWVKVmtIWlYzVHNQS19VME1qT2w3WW56OUktRjhHaDY1aDVLZnl1aWV4ZEtoOHg3Yi1zaDBuNW80dHRtS1J1SDVZTW8xY3BhcDBQX3kyNmdxYmpfQ0luaWJEQnpfejFn0gGcAUFVX3lxTE1TY3JTcWZpdkFzZFNfMi1adUNnY0tWeklRTUgxU29OcG1VZ21WeXRIMnRqMTlvZ3dYSnhURldiY2RBeHo1SngzdlJEcFVNbWx5TWppbVd5QTJvamxiQXdwSmcwLXRRS1RNTkRTdzdlai1oQ0w0YWpFUEZrWDZDb0JZSHliMC1EcXViOV9WeExZLXMxSWlqQkd2ejROdw?oc=5",
+     "published": "2026-12-07T06:27:43Z"
+    },
+    {
+     "title": "EMPG Group's ACE Market IPO Public Tranche Oversubscribed 1.54 Times",
+     "source": "www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdy0ySXI2bVZNZTh3NlBWSnd6QzFnRTh1ejV1WXZQcFYxRnBweG50WURfRlJqNHRqODQ2ZUYwZzJkeW5nM3FhTVFLeFcwMlU3UTdOS3hDWGpOWDlaamxEX1RFbFZZd0xDbFdrX25vdGRRbVpUZXpCTTBUQ3VuWUFYS3FKaFRaYnREYkRBYzNUVjNkTmVWdXc4WjJEbXpZN3l6Smx3VHJ5OXVmcTM5ZnI4b2lpRW9jSWhWRnFCNlVR?oc=5",
+     "published": "2026-12-07T06:24:16Z"
+    },
+    {
+     "title": "Public portion of EPMG's IPO oversubscribed 1.54 times",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3k3VEhqSDBRQ0tZYm1XSlV5eG5jXzVNVGxkcjFKZVN3eUxlZTlvOVl0MDhsRDVFNTd4dWs1dTJtZFJXTGppUXpuTEpaTGt5SkNyR3psdG9kTW1HM0h4cnJLT25LakE5QmlYYjkzUFJkMU8wejZjSEs0THM1WlktRWE1aklaRUdxR0ZTdHhXVXlfYkJESmdwXzZQQndvQUh2UUZNMXlXVQ?oc=5",
+     "published": "2026-12-07T06:20:56Z"
+    },
+    {
+     "title": "EMPG Group IPO Receives Modest 1.54 Times Subscription",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMzhlSjUwSzZHNDdTZUZveUJBU3V6V3AwSV9WZGlwTFlkTTZNT1lwanF1Tm9xUDl1N25mLW9CSjlUcF9MVl9VUUpzTTl3UjFuR1lacEhpMllvaXZnZUEzMy1CbkIzdGN1TE51NXRYekdUeEF3Q1AxU3NWUUF3VW01MnlMejdqbWlJcldEX0hTNS1zVGhjVEtKT1Z1LVpsY3M3eUQ5VjliZU5DY1N6R242cWFBaTd4dXJMNVlVX3NTejl3YWE2Z3owMTNDOFB0bEJZS1hFTS1yTEVaOHhRYmtrRTlKSGE4VFRnaXlJdWJMbDFmZ1VKa1cxdEhTNi1WQzhqVjRoMHdBTGt6VVl4R1ZuMEZlUEJhLVVMMnRPWmp5X1lBTjg?oc=5",
+     "published": "2026-12-07T06:18:33Z"
+    },
+    {
+     "title": "EMPG Group IPO records subscription rate of 1.54 times ahead of ACE Market listing",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlBCZjBONTF2bzN3VUhkZy16LTkxRzJLSlRZNkpaMmRoR2NwbTJwTk5raGtLbnB6TV9XYzlHSHFzeGpkdWQ3ZGpkQk94aVBuVGNwMnQyMEI1R0tLRlV2bkFQTGQ1eExkQzhCdU90MDI5VTlESnE2bXJuamdSdmkxV1pCaEpXNlN1LUhSTG5CalF5SkdFdHlXcVJ3?oc=5",
+     "published": "2026-12-07T06:12:00Z"
+    },
+    {
+     "title": "Apparel retailer EMPG’s public tranche oversubscribed by 1.54 times",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkU4Vy1RRWxsTEItcXhyWms1UXF1NTQ0OXVwcmRFRF9VQ1Y5c1JpYW5KNVd2WVpvOXFXYllQMGRHUU5iaEpKNU81aVNZUUtVRVVsOE9wVWwxdDhCM3poVjZicHhKUi1EZmgwcnRPVFNjaV9xVTBFNE12cml2ZDZ3Rk0tdzl6Y0R2bmU3endiTXJxazEtX1hNOThsb21MX3RESXFtWHB0cGtueUJsT2h0b2o4OEZsOS1E?oc=5",
+     "published": "2026-12-07T06:02:10Z"
+    }
+   ],
    "history": [
     {
      "date": "2026-11-23",
      "stage": "招股中"
+    },
+    {
+     "date": "2026-12-08",
+     "stage": "认购结果"
     }
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -182,7 +235,9 @@
     "basis": "news"
    },
    "proceeds_rm_m": 34.05,
-   "business": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。"
+   "business": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。",
+   "market": "ACE",
+   "oversub_times": 1.54
   },
   "unioleo": {
    "name": "Unioleo Holdings Berhad",
@@ -235,7 +290,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -279,8 +334,32 @@
    "name": "KK Mart",
    "slug": "kk-mart",
    "first_seen": "2026-12-05",
-   "stage": "认购结果",
+   "stage": "已上市",
    "articles": [
+    {
+     "title": "KK Mart Launches IPO At RM0.55 Sen, Targets Dec 15 Main Market Listing",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONE1Bc3dIU0Zwdk81OF9OaFpyd0dhY0ZYMzlOUDZHM1dma004S1R1OXM1ZE5vM2lyNFVpNDN5TE5KNXFNbW41TEh3THZKSmZ5OWs2ZXdpQTVKd3Z0Z05WQ2xBTjJpc1phWDdUbG9ldGNNNVhIOENqRUNTWmx4eF9PZmpDdnZwbkh6OXFyYngteGI1LXJx?oc=5",
+     "published": "2026-12-07T00:44:37Z"
+    },
+    {
+     "title": "KK Mart’s IPO oversubscribed 11.33 times, retail price reduced by 2 sen",
+     "source": "The Sun Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcW9oN0Q4YWp4cTFEZkROMkc3Qm44YnRSaUxxdGhsTzhmZmU3YlpFTEhWak5VaTB5aWYzSzlQM3V1N0M5Uy14ZVV3cnZ5M1pHdW01YTNaTi1qTGtRTGVBeG5QUXMtMUEtUE11dXBpc3E3UzlpOGdnaDhVVTVuaG0zRDA1OURkb0M0TTh1ZUFpRWE3eDJQanJ2WGxyNERWUQ?oc=5",
+     "published": "2026-12-06T09:50:13Z"
+    },
+    {
+     "title": "Is KK Mart IPO Worth Subscribing? Here's 8 Things You Need To Know About The Chain Store",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUFfeklseThpN3V2c3pkQlpHbHM3NnBlY0FOQ0hxN2ZRNE9VV2JxMnVRcmh1blVBVmVFc3VGZFRkS3lTbGVzQXlkem5ZU2hTbEZTT0dvd0toYnRxblhTWHFFWWpncmlQaFlYY19SRTFsNmx5ejhLSFU3VE1ycUFMVEZiUlpsZk1jQ0JWZ3Y5clF0dFJGU2xIMzU5akIzWWprZmxwLWlWaGxLTmFoTExaSXJOWURjLXd2N2hjM2FNX05VVjJTZWhMMnY4cw?oc=5",
+     "published": "2026-12-06T04:04:01Z"
+    },
+    {
+     "title": "KK Mart Scraps Over-Allotment Option, No Share Price Stabilisation Following IPO",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2RJUmhGNXoxYWZVcGNQdllabUZGVERWaWVmS1p0Z0ZnTVp6UHJlUXF3dlV4R25hME1lcy1xczFsWmpWdjQ2YzZERzFKNllPVWhxVnlQdFZQZkQ3ODBCbzB3cWgyMC0xLWprbG1aZUg4S3pMZG5FWmJYZi1VQXhUOHFra09oc1dFWXZ5cUtkWjUwVVM2WXliY3VEMnFXWUhjdlhnbzJybmtNcmJRM3VvMUtrNUhDcFA4b3hvTGZXOTE?oc=5",
+     "published": "2026-12-07T09:42:31Z"
+    },
     {
      "title": "KK Mart Prices IPO At RM0.53 Sen, Values Company At RM1.86 Billion",
      "source": "BusinessToday Malaysia",
@@ -328,11 +407,15 @@
     {
      "date": "2026-12-05",
      "stage": "招股中"
+    },
+    {
+     "date": "2026-12-08",
+     "stage": "已上市"
     }
    ],
-   "ipo_price": 0.0053,
+   "ipo_price": 0.55,
    "oversub_times": 11.33,
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -343,7 +426,11 @@
    },
    "market_cap_rm_m": 1860.0,
    "proceeds_rm_m": 462.0,
-   "business": "KK Mart 是马来西亚的便利零售商，经营数百家便利店，为本地居民提供日常生活用品和食品。"
+   "business": "连锁零售超市",
+   "market": "Main",
+   "listing_date": "2026-12-15",
+   "sector": "零售",
+   "ticker": null
   },
   "mmis": {
    "name": "MMIS",
@@ -367,7 +454,70 @@
    "history": [],
    "market": "ACE",
    "updated": "2026-12-05"
+  },
+  "advance-technologies-asia": {
+   "name": "Advance Technologies Asia",
+   "slug": "advance-technologies-asia",
+   "first_seen": "2026-12-08",
+   "stage": "已上市",
+   "articles": [
+    {
+     "title": "Malaysia's Advance Technologies prices $5.69M ACE Market IPO",
+     "source": "Dealroom",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0dRVTFIcGhBaEVyZGlsUWhaUnZDVnFwOFo1MnNTZzJUSHVtUmZfalVJVDNVSjBUT3MwN1Y5d1pSZV9SSEtvRnRoVjlqYnE5ZVpVU0luM2dxbjBNdFZCQzZFOFZIYnBjMVlqanVlb3lFYlMtWFpYMzUwODRWQmlYcXJRendFRnk1X2w0TjdtaHNyX2xUd3pIbQ?oc=5",
+     "published": "2026-12-07T04:47:12Z"
+    },
+    {
+     "title": "Advance Technologies Asia Targets RM23 Million From IPO, Set For ACE Market Listing On 11 January",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1QzU0xIVzMzZW1QckpMMk1lZ21JbEJwUHhERHRVZGplajBjODRoTUROSWJVLVdMZThFZFNOMmVxUEJuYlQ3U3BoSEd2Z082YTVmcjhkTXZwVGIyTl9ZYlNXZG4ycEY5N2ZwMHJuTy10X0g0S2pJb1ZJUFBFRm8tU2FMYVViRGw4bkNCMnpLQXpTZHlaRktCaVBSMmFlVlBNQ19LcXBuQkxFN3J6cTVyZVFueXYxRjhCcEo5cGk0dF9WeGxwQ3gxR28zVXVDV3A2Q3JzU2xtbGQ?oc=5",
+     "published": "2026-12-07T04:40:38Z"
+    },
+    {
+     "title": "Advance Technologies Asia sets ACE Market IPO price at 23 sen per share",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2NHUTE2NmtSXzNLS1VPZXF1SkxubnlHMWRzMTY1dGZiQnBwa1VEcWlsN19ESVBneGpPTVhwN05jaXlzMUNKRTBjaG5JajVJLXliaHlMal9sUkFzUXJMYnhJNVNiMkR2Y0RzSkQ4aEZxZEl4Qk4ySW5sVnlEaHE3aGttVXpWTkszOE1XWTd6Tkk?oc=5",
+     "published": "2026-12-07T04:24:28Z"
+    },
+    {
+     "title": "Advance Technologies Asia launches ACE Market IPO at 23 sen per share",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mckZkdWdxcEFKQkVFalVkUllsTHZ5VkF1Vmx0OFdkRXRQTlhZOGdtSUdkbm51U1hBU05vbXJPeE9uY3FqMDVRUTNKaldNbDFM?oc=5",
+     "published": "2026-12-07T04:12:05Z"
+    },
+    {
+     "title": "Advance Technologies Asia prices ACE Market IPO at 23 sen per share",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcjJWNTQ3dUY4N2xtNldqdVA5ZmZsb2otWVNlX2M3bGc0VVNKX2N0VGY2LW9CRzM5cHRrOXh6VDVIdFBfVzFUWndjUmtkbXQ5Sy1BQzlnYlU4VmRmYllwZW0xVTNqMUtGTUJBUktCRW9PcFY2S0t5R3ozTXM0ekc1QklsWDRaMkFZMVE4Vzlpcm5HV01QdzJQM1RvWlRYTTY5YkJ0NHVlU3hoNmJVV0JCV2ZSYmlVdXdP?oc=5",
+     "published": "2026-12-07T04:12:05Z"
+    },
+    {
+     "title": "Advance Technologies Asia prices ACE Market IPO at 23 sen to raise RM24m",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeWx4eVMtOWo1dkQ5YjcyN0R6UTdRU092S0luaUpYTFpsdjRmVGl4V1lwWHFfTTVtWGRralZJREltd0VEUUg2MUlzMTIzeldIaU1LREVVR2pBcmIwN3dhSGdtN3dZSVVCQjF6OUJFQk9xSExMNDFiWERrdkxnMms4dUtDTTMzZ3ZmQkZkbkJmV01XZ2UzWTZkd3ZSc2FvWUhubVFwUkluUTdOZmRiVnkwa1REMUFMYXc?oc=5",
+     "published": "2026-12-07T12:44:31Z"
+    },
+    {
+     "title": "ACE Market-bound Advance Technologies Asia aims to raise RM23.84mil from IPO",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPejRJdlhueWVpMnMzVS1DcjZQNlREdGRLS3RlVDdoSE84M0xUd0tWTnRONHdGU08tckRDWHdHbjM2c3hJS0FpNWlCdGxSeTlWMXJXZU5uM1lwM1Zsd25VRUsxY3FMR0tMQmM3LU9OUGs2Qk12Vklza0Y1dVFmY3oxSlo3ZDRTQjRpMmZEa1QxbWM0NDhZQ2VYX2JpMVZOR1ZIT3NKbHEzY29yWDZoVlFIVDVVRDE1UTNjU2loTy1MVjFzb21ZM09oUzZYMTdRV2RzYkE?oc=5",
+     "published": "2026-12-07T11:04:00Z"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-08",
+     "stage": "招股中"
+    }
+   ],
+   "market": "ACE",
+   "ipo_price": 0.23,
+   "shares_offered_m": 104.35,
+   "proceeds_rm_m": 23.0,
+   "updated": "2026-12-08",
+   "listing_date": "2026-01-11",
+   "ticker": null
   }
  },
- "updated": "2026-12-05 18:58 UTC"
+ "updated": "2026-12-07 23:18 UTC"
 }

@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05 18:58 UTC",
+ "updated": "2026-12-07 23:17 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 24,
+   "n": 9,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 40,
+   "n": 38,
    "how": "RSS"
   },
   "Business Today": {
@@ -18,43 +18,43 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 98,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
    "ok": false,
    "n": 0,
-   "error": "504 Server Error: Gateway Timeout for url: https://www.bernama.com/en/rssfeed.php",
+   "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by Connect",
    "how": "RSS"
   },
   "The Star": {
    "ok": true,
-   "n": 99,
+   "n": 79,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 76,
+   "n": 84,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 53,
+   "n": 94,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 26,
+   "n": 17,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 3,
+   "n": 2,
    "how": "Google 新闻"
   },
   "东方日报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   },
   "中国报": {

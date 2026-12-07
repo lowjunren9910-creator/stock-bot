@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 18:58 UTC",
+ "updated": "2026-12-07 23:17 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,497 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "ca29bc460d0d131d",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "特朗普可能入股Nvidia的传闻",
+   "analysis": "市场传闻前美国总统特朗普有意持有NVDA股份，提升了短期关注度，但缺乏实质性交易信息。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内可能带来少量买盘，但已在新闻中披露，影响有限"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若未实际成交，对公司业务和盈利无直接影响"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "‘It’s Probably Not Too Late’: Trump Eyes a Stake in Nvidia as Polymarket Puts the Odds at 50%. What It Means for NVDA Stock.",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbld3dkN0cVVDb0J0MnlGemxiMHM2MWhaSWo2Smx4Z1pBaEJQNmlrWXQyNjNaYjFDU19BbDZZNndGZi12d3owYlRSaWZUQ01EOTNuR0JoaVg3bG9feXJZd1VoQVMyLTk3UWVIdjhjWmZQSm11Y0N5OGc4eXI3ZFBBTkU0Z3JTN1B3MmQ2S1A2OG5mT09URDF4OEpXZ3hGOTZoUTNRd1lEQTI1Nk9XMFNTU1dQX1lSS2JLdDBxRHNXeEFJR3JkajRDWWYzRWlPd3JZazJzNzlwb2F1TEhSQS0xWTdQZ1hXWFEtX0VUYU9ucDRTaFE?oc=5",
+     "published": "2026-12-07T23:04:13Z"
+    }
+   ],
+   "published": "2026-12-07T23:04:13Z",
+   "price": {
+    "price": 130.87,
+    "chg_1d": -5.72,
+    "chg_1w": -14.21,
+    "chg_1m": -27.94
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "7b56bf278e4b1016",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "Nvidia因10-Q递交延迟披露内部控制缺陷股价大跌",
+   "analysis": "公司10-Q报告延迟提交并披露了重大内部控制弱点，引发投资者担忧公司治理和合规风险，导致股价在一日内大幅下跌。",
+   "short_term": {
+    "view": "利空",
+    "why": "预计未来几天至几周内股价继续受负面情绪压制"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司及时整改内部控制，长期业务基本面不受根本影响"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5",
+     "published": "2026-12-07T22:53:00Z"
+    },
+    {
+     "title": "Stocks Pressured as Nvidia Woes Weigh on Tech Stocks",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2Utd2cyeHpnemQxd09XR09Ka21yeXl0RDlFem96XzYwSHNjeHEwVUlicFp5S2VrVFAtSFlwVnZvYXV0OS1lcEoxenZ5OHpoWnM2Z1NIM0dJZWc2Sng0TUFZU2hJZUdpLXZrcVZZbDNuUjlYQmVrTGtRN3RCZVZQV0pBQ0E?oc=5",
+     "published": "2026-12-07T22:52:00Z"
+    },
+    {
+     "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+     "published": "2026-12-07T22:39:54Z"
+    },
+    {
+     "title": "Wall Street stocks fall as Nvidia, Tesla plunge",
+     "source": "The Business Journal",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkVXSjZ4UWQ3b3lrR2JybkVkcHNGN00tVGk3R0dEaVJxZnFseDFfdmt3dVdLMzIxcW10VTg4cXBxWjFIYnVudzdFelh4Nk5jNVZnRmZWbk8wWHptSUNsSDJCN1RSQXJmWllXMzdoZ2oxdnk3bnpqcGFFbVdZM3hTag?oc=5",
+     "published": "2026-12-07T22:07:30Z"
+    }
+   ],
+   "published": "2026-12-07T22:53:00Z",
+   "price": {
+    "price": 130.87,
+    "chg_1d": -5.72,
+    "chg_1w": -14.21,
+    "chg_1m": -27.94
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "6aec33f7361adc4f",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "燃料成本下降提升电力利润率"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期能源结构转型可能抵消短期成本优势"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "原油价格下跌近2%，市场风险厌恶情绪升温",
+   "analysis": "油价回落降低了发电企业的燃料成本，对以火电为主的电力公司利润有直接正面作用。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Oil prices fall nearly 2% as surplus outlook limits gains",
+     "source": "Finance & Commerce",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnZzREFLVUU2QkFWRlhzUkdCVExwOFZYUDhGRFluc19JbHpVQThmX0ozUWtSNnR3a3ZJM3M5S2x2STMyV2l2bW9rdGllaVVwUXJTRlFlQ1lmZlg5YWdHMXJnb0p5WkRHbHZLd1lWNzlnVXc1dk5Tekdta1RNZ2ZUQjQ4Z001TGlQeFlpZkdaNHpzODBncVNmQUQ1OA?oc=5",
+     "published": "2026-12-07T22:33:57Z"
+    },
+    {
+     "title": "Risk-Off Sentiment in Asset Markets Pressures Crude Oil Prices",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYS1Ydy14Z1FaNENaWjdhdUhIbFhlVDEtcTFLdDh6OVVnM1JTcDk0M2t1bGw5bXlGNW5Mc3RIdi0xb0RDdEJMaWJ4X092aGpzejU4NWJjSnRTMEF5WUhHdnZXazZrWkF3d1VMWkF5Q0hVMnFrcFFLOE5pRnRubXRlVFVra3pFVkhEQXhmT2RkZ2I?oc=5",
+     "published": "2026-12-07T21:55:00Z"
+    }
+   ],
+   "published": "2026-12-07T22:33:57Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "d5eaab5d3bb9ae45",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制会削弱美国对外AI芯片的销售"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "持续的监管压力可能抑制公司全球布局"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国议员推动芯片出口管制法案",
+   "analysis": "美国参议员要求加速通过芯片出口控制法律，可能限制高端AI芯片对外出口，直接影响NVDA的海外销售和供应链。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Republican Senator says US must pass chip export-control law now",
+     "source": "Social News XYZ",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDRxdE9jSVgxcWc0NllmeE1LanYtR2p0Z1QtQWtvNWJaakQzeU5IcTJlVGx3a1V1VnUzRnNGczlDWWNtZTJKTzFpNW9qbUZPOGN5cGZlbjVyOGxvVnlwSk1TWEt3TlRIazlJbU9EQ01ETnl1MjVvejdBMzFiWmpDa3BRVXBkMmFRVE9vb3A5TmF3TFRlZFpPNGllZklZblNIckZHbGhR0gGmAUFVX3lxTE9QNHF0T2NJWDFxZzQ2WWZ4TUtqdi1HanRnVC1Ba281YlpqRDN5TkhxMmVUbHdrVXVWdTNGc0ZzOUNZY21lMkpPMWk1b2ptRk84Y3lwZmVuNXI4bG9WeXBKTVNYS3dOVEhrOUltT0RDTUROeXUyNW96N0EzMWJaakNrcFFVcGQyYVFUT29vcDlOYXdMVGVkWk80aWVmSVluU0hyRkdsaFE?oc=5",
+     "published": "2026-12-07T22:28:32Z"
+    },
+    {
+     "title": "Vance Urges Congress to Tighten Chip Export Rules",
+     "source": "CASRAI",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemJIOS1KZTJTZy1YWjZmSy1SaFoyX2kxZVZDdUV1UUhMa1hEWDc3Q0UzNG15MGU1SVRkdWFqZkNTX1pJYjI5ejNPVGJpY3h3NUUyVVJGV3FXdzNRZzV0ZWxvSFNRXy1LaFBrVG1fWTF5X05QaWFCa3FhOWhTTS1JcC1KQ0FQd0Zfd1QzemF4MWl6U3ZVeDYwdW1tc0dmbWZBbEE?oc=5",
+     "published": "2026-12-07T22:02:47Z"
+    }
+   ],
+   "published": "2026-12-07T22:28:32Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "ee192ecbf884fa70",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "利率上调将增加银行融资成本并抑制信贷需求"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期利率水平对银行盈利的影响趋于平衡"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美联储利率决定临近，市场关注",
+   "analysis": "美联储将公布基准利率走向，利率上调会提升银行的资金成本并压缩贷款需求，利率下降则相反。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "U.S. Fed interest rate decision looms, global markets brace",
+     "source": "Ticker News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5",
+     "published": "2026-12-07T22:09:36Z"
+    },
+    {
+     "title": "Gold Wavers Near $3,790 as Markets Await Federal Reserve Decision",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnSVFDdXp1RVozb0NpUDY3N2RZblVzem5yQUd3OE52bF9zMkdWM0tpY3lmVTRsMkFrWllTRWxkR3B0T2Fndm90bkhHNV9ZaFBOejMxaTZQaUJ4LUhRcVotNTFSWGtteWxiM3JOak51NV9KQWFSR3c?oc=5",
+     "published": "2026-12-07T22:25:00Z"
+    }
+   ],
+   "published": "2026-12-07T22:25:00Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "e84ddfe1b4c9a955",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利空",
+      "why": "原料和产品价格下降削弱收益"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过规模和多元化缓冲短期价格波动"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "谷物价格下跌，豆油跌幅显著，牛肉需求回升",
+   "analysis": "全球谷物及大豆油价格下滑压缩了粮油企业的收入空间，影响从事谷物贸易和加工的公司利润。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Grain Prices Fall as Soybean Oil Slumps and Cattle Rebound",
+     "source": "AgroLatam",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RzdUQwazN4RURYZlhRb3J5YmtURUNKMmxRaWxXcEhYam5JYjRtTjMyOE5OS2VjRy1rY1oxc0RRVmZjMjJFdUpEMEhHTXpCbHdYQUMyNkxpOU5pemczTFNSMjdFT19NRXlUeHgyS243ODZJNEtzQkg2U0hqbkRhc0NDQ3NKakdFQnBHeW83M0l6VVh2bi1Eb2JnLVlYSF9LcHU1SzBub0Rzck45bmo0NDdtS2pBZw?oc=5",
+     "published": "2026-12-07T22:14:10Z"
+    }
+   ],
+   "published": "2026-12-07T22:14:10Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "e6433931e59e157c",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "美国政界呼吁对AI芯片加强出口管制",
+   "analysis": "美国副总统Vance推动立法加强对AI半导体（包括Nvidia芯片）的出口限制，可能影响公司在海外市场的销售。",
+   "short_term": {
+    "view": "利空",
+    "why": "短期内市场担忧出口限制会削弱海外收入，股价可能进一步下跌"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若立法通过，长期出口受限将压缩公司国际业务增长空间"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+     "source": "Al Jazeera",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVRuVWlUNUt6VmNISVZOSjh6MGd5WE5UbXpqS1BNaGM3U1lNSkxXS2NTelBaMlpMSjhTdXhkVVFVUnIzeEJ4a0FEMmx6TE9ua2tjSzNoTENNOVpzUjZmRFRGQkRrVmF3cWJXNHdIYmZfVGFhS1h5YTNrdnZtNEs5Sjg4TmM0SDIxMlUwWmcyY3d5Y2NDUDZ6ZXFtTTBjZW9ycWxpeG9hSjdjQdIBrwFBVV95cUxNUU1QRzRjUXRJUThOY0RsMVhlTHZrN2RpeTFBcDVGY3ZicGpyOEVlV1ZFSkJ6c043MnhabUNEY09wclZhRVB0cENOZmdDRWFzSS1GNzNRWjk0djVTWWJTcTV5REVmbEkxZ1hEY1AwbGxXd0pIZTBBTWhSU053UGoxcDFlQ3pRVUFBVW1xQWdfVmVfUnFYNGppamZMYlhlMktTeUtsUjI4VVJrUFFLZXpj?oc=5",
+     "published": "2026-12-07T21:56:43Z"
+    },
+    {
+     "title": "What Vance's call for stronger export controls could mean for open source AI",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
+     "published": "2026-12-07T21:40:54Z"
+    }
+   ],
+   "published": "2026-12-07T21:56:43Z",
+   "price": {
+    "price": 130.87,
+    "chg_1d": -5.72,
+    "chg_1w": -14.21,
+    "chg_1m": -27.94
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/b59a3a1ba630989aa55c3dc4f14b76ce9483b01dadde7e17db8ba4502d8781a0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fe6a8e9f6-2746-479c-bc71-1592401086ac_3e1b52a3c3bcaa821700ae7b5bf59bc3a4aa2e01013ca2d48e3c20886823679e.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/b59a3a1ba630989aa55c3dc4f14b76ce9483b01dadde7e17db8ba4502d8781a0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fe6a8e9f6-2746-479c-bc71-1592401086ac_3e1b52a3c3bcaa821700ae7b5bf59bc3a4aa2e01013ca2d48e3c20886823679e.jpg"
+  },
+  {
+   "id": "9843d6eb212aea4d",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "能源普及与供电能力受关注，关联TNB在马来西亚的电力转型与数据中心需求",
+   "analysis": "两篇报道分别强调能源知识普及对马来西亚能源转型的重要性，以及数据中心快速增长对电力供给的压力，均与TNB的业务密切相关。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内对股价影响有限，属于行业舆情层面，可能在几天至几周内被市场消化"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "长期来看若能源转型与数据中心需求提升能带动电力需求增长，对TNB业务有正面但不确定的影响"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Literasi tenaga penting untuk sokong peralihan tenaga Malaysia - TNB",
+     "source": "Astro Awani",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYm5TT3Jqb2x6RUp2Uk5PYm1ZSmFJaTM0YjNQWlhCenhiNXdLS0M1MTAwWDVKQjZneTZpTkwzendXekVGTlZsZGZ3ajZORmN1UGNsOHZSWnhvalY4eTdXU3FjdHRHR3ZzcHJNdTFLRGJjcWRWQWtodWpIY3RtSm00QVF4TUVja25qaGFzQUVXSmk4c21VWmVtLS00eE1vTzBRSmhRTlRiMmRCSjNRZnc?oc=5",
+     "published": "2026-12-07T20:45:00Z"
+    },
+    {
+     "title": "Cukupkah bekalan air, tenaga elektrik di Malaysia tampung ledakan pusat data?",
+     "source": "Berita Harian",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmtwNXk5TUVEbndvRVYyRzZ0SlgtUDA1Yjg0RGNnWU9fX05kVXo3ZmF0U0ZwZFZ6enJ0WWY4MEdEQkFQV3ZPZjduOE9wcU9fUXN4WEg2WkNuR2hjRDFnUjBnRmcwSDNyMVVZTXprQXZiX1IxQ0o5VldaUmU1dVBLdWMxZUh3QnRhR0FQbHk0Z2wxZ1BQRFdZR1hpdzVHbXI1cmNvVER0ZjBHZWkxN2RoTUR3UmJRQ2otOW9SZzEyd0VfbzZiXy130gHHAUFVX3lxTE5Sa3A1eTlNRURud29FVjJHNnRKWC1QMDViODREY2dZT19fTmRVejdmYXRTRnBkVnp6cnRZZjgwR0RCQVBXdk9mN244T3BxT19Rc3hYSDZaQ25HaGNEMWdSMGdGZzBIM3IxVVlNemtBdmJfUjFDSjlWV1pSZTV1UEt1YzFlSHdCdGFHQVBseTRnbDFnUFBEV1lHWGl3NUdtcjVyY29URHRmMEdlaTE3ZGhNRHdSYlFDai05b1JnMTJ3RV9vNmJfLXc?oc=5",
+     "published": "2026-12-06T03:30:22Z"
+    }
+   ],
+   "published": "2026-12-07T20:45:00Z",
+   "price": {
+    "price": 12.82,
+    "chg_1d": -0.62,
+    "chg_1w": -0.62,
+    "chg_1m": -2.14
+   },
+   "topic": "行业动态",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "1e892a8afd8d7df9",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "马来亚银行股份被EPF抛售 9百万股",
+   "analysis": "马来亚银行（Maybank）股价跌至10.14元，导致马来西亚公积金局（EPF）出售约9百万股。此举可能反映机构对股价短期表现的担忧。",
+   "short_term": {
+    "view": "利空",
+    "why": "机构抛售可能在未来几天至几周继续压低股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "长期来看EPF的持股比例仍较高，除非出现持续业绩下滑，否则影响有限"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "EPF Disposes 9 Million Maybank Shares As Price Drops To 10.14",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd014bmczbkNCT0I3QW9ISG94NndKRkZNajUwakFaZ2gzUGM3VkQ0VXdsLUszcnNkNXNjS19kZ0JrWmRWczl4aDhRc1JLaGwxU0hXdl9PMmJWcUdSbEFiSHRaWEthb201aVVYbjljZVFhZUstSHlJTjNNeGJkVUFuOGdJVnJ2UFVldFlCWTNreklQRHE3M1hSWEpBNnZscWd1cUY3REZGWDBfUQ?oc=5",
+     "published": "2026-12-07T13:41:57Z"
+    }
+   ],
+   "published": "2026-12-07T13:41:57Z",
+   "price": {
+    "price": 10.14,
+    "chg_1d": -1.55,
+    "chg_1w": -2.12,
+    "chg_1m": -0.2
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "30c3394ce3d3b21c",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "Maybank 将全体员工最低工资提升至3400林吉特",
+   "analysis": "Maybank自2027年1月起将全体永久及合约员工的最低工资标准提升至每月3400林吉特，高于此前的3100林吉特，以配合政府政策。",
+   "short_term": {
+    "view": "利空",
+    "why": "成本上升可能在短期内压缩利润，股价可能小幅回落"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "提升员工福利有助于留才和品牌形象，长期影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Maybank raises living wage benchmark to RM3,400 a month from Jan 1",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ0lJMU93Wk5BeFk3Z1k3LVU2a3FzWVFuTE03N3FyVldVV0ZyUnZOTEtGSzcwaWNucWZSZlVZT3IxNFcweFNkZkpnTHVfR3NRYWhHM3dPY2hkeFVCcTdacVE4UTRtOGdoaWk3YmdMbWstX3pHajhEWjlDVk5jeUJqc2FTS0NMaDhBVEh0VDVlMlYzWFN2U2o3LVF6dk1WaHJ4eHJhb2RSblg0NWFLU1E?oc=5",
+     "published": "2026-12-07T12:44:31Z"
+    },
+    {
+     "title": "Maybank Raises Minimum Pay For All Permanent And Contract Staff To RM3,400 From Jan 2027",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/07/maybank-raises-minimum-pay-for-all-permanent-and-contract-staff-to-rm3400-from-jan-2027/?utm_source=rss&utm_medium=rss&utm_campaign=maybank-raises-minimum-pay-for-all-permanent-and-contract-staff-to-rm3400-from-jan-2027",
+     "published": "2026-12-07T11:21:19Z"
+    }
+   ],
+   "published": "2026-12-07T12:44:31Z",
+   "price": {
+    "price": 10.14,
+    "chg_1d": -1.55,
+    "chg_1w": -2.12,
+    "chg_1m": -0.2
+   },
+   "topic": "管理层",
+   "img": "https://www.businesstoday.com.my/wp-content/uploads/2026/06/sanush-radalage-4mpm20piECc-unsplash-640x853.jpg",
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://www.businesstoday.com.my/wp-content/uploads/2026/06/sanush-radalage-4mpm20piECc-unsplash-640x853.jpg"
+  },
+  {
+   "id": "9f9901eac380683e",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "Maybank 客户可通过MAE App 访问Experian信用报告",
+   "analysis": "Maybank与信用评估公司Experian合作，用户可在MAE移动应用中直接查看个人信用报告，提升数字化服务能力。",
+   "short_term": {
+    "view": "利好",
+    "why": "新功能有望在数周内吸引客户使用，推动短期交易活跃度"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "提升数字化和客户粘性，有助于长期业务增长和利润提升"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
+     "source": "星洲日报",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3RzdWLUo4b1phLWhselcyNWQ0YS01OExvUnlvXzllYlYyLXpybUpiTTFUX1ZnUDBhSVVUX2haUnFER2txYTZZaHVLOWhpU3dJZ1ZEQndiV2VjZTF0SDMzUTVuNk5PV0JURmc?oc=5",
+     "published": "2026-12-07T07:45:00Z"
+    }
+   ],
+   "published": "2026-12-07T07:45:00Z",
+   "price": {
+    "price": 10.14,
+    "chg_1d": -1.55,
+    "chg_1w": -2.12,
+    "chg_1m": -0.2
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "1aac751173778820",
@@ -2090,12 +2581,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 24,
+   "n": 9,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 40,
+   "n": 38,
    "how": "RSS"
   },
   "Business Today": {
@@ -2105,43 +2596,43 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 98,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
    "ok": false,
    "n": 0,
-   "error": "504 Server Error: Gateway Timeout for url: https://www.bernama.com/en/rssfeed.php",
+   "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by Connect",
    "how": "RSS"
   },
   "The Star": {
    "ok": true,
-   "n": 99,
+   "n": 79,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 76,
+   "n": 84,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 53,
+   "n": 94,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 26,
+   "n": 17,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 3,
+   "n": 2,
    "how": "Google 新闻"
   },
   "东方日报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   },
   "中国报": {
