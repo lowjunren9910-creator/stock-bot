@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 02:15 UTC",
+ "updated": "2026-12-08 02:31 UTC",
  "stocks": [
   {
    "ticker": "1155.KL",
@@ -31,11 +31,11 @@
     "change_pct": 4
    },
    "triggered": [],
-   "price": 12.78,
-   "change_pct": -0.31,
-   "rsi": 46.6,
+   "price": 12.72,
+   "change_pct": -0.78,
+   "rsi": 44.4,
    "date": "2026-12-08",
-   "chg_1m": -1.99,
+   "chg_1m": -2.45,
    "high_6m": 14.8,
    "low_6m": 12.08
   },
@@ -47,11 +47,11 @@
    "market": "bursa",
    "alerts": {},
    "triggered": [],
-   "price": 9.14,
-   "change_pct": -1.51,
-   "rsi": 55.8,
+   "price": 9.15,
+   "change_pct": -1.4,
+   "rsi": 56.1,
    "date": "2026-12-08",
-   "chg_1m": 4.58,
+   "chg_1m": 4.69,
    "high_6m": 10.28,
    "low_6m": 8.23
   },
@@ -64,14 +64,12 @@
    "alerts": {
     "change_pct": 6
    },
-   "triggered": [
-    "change_pct"
-   ],
-   "price": 138.81,
-   "change_pct": -7.81,
-   "rsi": 34.6,
-   "date": "2026-12-04",
-   "chg_1m": -30.64,
+   "triggered": [],
+   "price": 130.87,
+   "change_pct": -5.72,
+   "rsi": 31.8,
+   "date": "2026-12-07",
+   "chg_1m": -27.94,
    "high_6m": 243.37,
    "low_6m": 124.5
   }
