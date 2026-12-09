@@ -12,7 +12,7 @@
  "fy": [],
  "proceeds": [
   {
-   "use": "零售扩张",
+   "use": "用于零售门店扩张和品牌推广",
    "rm_m": 34.05,
    "pct": 100,
    "growth": true
@@ -23,13 +23,13 @@
  "moratorium": null,
  "application_open": null,
  "application_close": null,
- "listing_date": "2026-12-21",
- "business_zh": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。",
- "model_zh": "通过自有品牌和授权品牌的零售销售获取利润。",
+ "listing_date": null,
+ "business_zh": "EMPG是一家服装零售企业，经营Pierre Cardin、Hummer等品牌，面向马来西亚本地消费者，通过线下门店和线上渠道销售服装。",
+ "model_zh": "通过品牌授权和自有店铺销售服装获取利润。",
  "strengths_zh": [],
  "risks_zh": [],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），EMPG 以 0.28 令吉发行价募得约 3405 万令吉用于零售扩张，估值被部分机构认为偏高，缺乏财务数据导致估值合理性存疑，最大疑问在于其未来盈利增长能否支撑当前股价。",
+ "summary_zh": "根据新闻（未读招股书），EMPG在ACE市场以每股0.28令吉定价，募集约3405万令吉用于门店扩张。募集规模与公司规模匹配，但缺乏公开的财务数据和估值依据，导致对估值是否合理存疑。最大疑问在于未披露业绩和股本结构，投资者需谨慎。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -69,5 +69,5 @@
   "growth_pct": 100.0,
   "ofs_pct": null
  },
- "analyzed": "2026-12-03"
+ "analyzed": "2026-12-10"
 }

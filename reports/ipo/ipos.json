@@ -84,13 +84,13 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.3,
+    "first_open": 0.0,
     "first_close": 1.28,
     "first_day_pct": 18.5,
-    "first_open_pct": 20.4,
+    "first_open_pct": -100.0,
     "last": 1.28,
     "since_ipo_pct": 18.5,
-    "high": 1.3,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-09"
    }
@@ -113,8 +113,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），MyDCD 以每股 0.56 马币在 ACE 市场发行 335 万股，目标募集约 1.876 亿马币。公司主营数据中心工程，行业前景看好，但新闻未透露估值指标、股权结构及具体募资用途，估值合理性仍有不确定性。",
-    "date": "2026-12-03",
+    "summary": "根据新闻（未读招股书），MyDCD在ACE市场发行价为0.56林吉特，共发行335百万新股，目标募集约RM187.6百万，受到投资者热捧，超额认购约36倍。但上市首日股价跌至发行价下方约8至14%，显示二级市场需求不及预期，估值合理性存疑，需关注其后续表现和潜在风险。",
+    "date": "2026-12-10",
     "file": "analysis/mydcd.json",
     "basis": "news"
    },
@@ -127,6 +127,30 @@
    "first_seen": "2026-11-19",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "SCA Solutions closes ACE Market debut at 25.5 sen, 8.9% below IPO price",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUpHUWhHM2h1NE94QUdTcGNpdjJNelZUYVVYUm1LWkxsanV0MUVJekdLX2RUSi1uVjh4NXZQS0MzOTMzTjRUUTFiZm5EdjhrYkU4TTBCSU5vNWt2elAzRXlDbXJmbnJHa2FvQVY4Zk80MVF4QTZZZmpHdXFNVG1DQlhXSWdHQmdGUHBIY3NPU3VJZFFYR1JfT1BsUmJ0eV9JaHpSZFBjSDJ1VHpJUFFOUFpCVQ?oc=5",
+     "published": "2026-12-09T11:41:23Z"
+    },
+    {
+     "title": "SCA Solutions Closes 8.93% Lower After Weak ACE Market Debut",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWVFTWFNWMzdaSTVlU2d0Nm1mbWc1OGlVX1J6bHo4ZVlOMm9Ydmo4TU5fSURUNjFEYnhlVnAzdC1hR2NkSHlsQmc1MnZuM3dfZkVTTDRyYTZ2ZGNwVUNiRS1ObEdHWE1kcXhRa1R1clpuZm4wWTBCTVBzcDUzdUk0M0tGb3Fwa1FpY3c2SURoMGlJOFlBM3JiSXRfMF9peXh2N21zRFZfMA?oc=5",
+     "published": "2026-12-09T09:31:08Z"
+    },
+    {
+     "title": "SCA Solutions plans RM26.4 mln expansion post-listing",
+     "source": "Borneo Post",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEJ4Sy15VXRZbXRhOEhtNjVMSEFNcHZfamhqY3pkUXVvcjlvYjVhamcwazZZckZ4WU5wbnJad2hLeDBXSGE3VjZRaUJXdkUtcnJNektCRlpPUzZEM0oxV05GUlh3bDRjXzJCUVRENzNVMGZfZzZUY1R4VVpIbHJieEIzNnJ2QUhoM0xiZEVDS2VZOUowM2hDSTFGRQ?oc=5",
+     "published": "2026-12-09T07:22:51Z"
+    },
+    {
+     "title": "SCA Solutions closes below IPO price on ACE Market debut",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hTUVPOWZFX0xfM0ZGYmdESHNXVUREU0p1d0hrUlFjaHBpR2VjYzBKZlo1NEc0anlIUk9DelNIWE1qcnhOQjAwcWJfQU4xV2tY?oc=5",
+     "published": "2026-12-09T01:37:54Z"
+    },
     {
      "title": "SCA Solutions sinks 17.86pct in ACE Market debut",
      "source": "NST Online",
@@ -188,19 +212,19 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "market": "ACE",
-   "listing_date": "2026-12-01",
+   "listing_date": "2026-12-09",
    "oversub_times": 2.67,
    "ticker": "0487.KL",
    "perf": {
     "first_open": 0.0,
-    "first_close": 0.26,
-    "first_day_pct": -7.1,
+    "first_close": 0.255,
+    "first_day_pct": -8.9,
     "first_open_pct": -100.0,
-    "last": 0.26,
-    "since_ipo_pct": -7.1,
-    "high": 0.27,
+    "last": 0.255,
+    "since_ipo_pct": -8.9,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-09"
    }
@@ -284,12 +308,12 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "analysis": {
     "level": "强",
     "avg": 5.0,
-    "summary": "根据新闻（未读招股书），EMPG 以 0.28 令吉发行价募得约 3405 万令吉用于零售扩张，估值被部分机构认为偏高，缺乏财务数据导致估值合理性存疑，最大疑问在于其未来盈利增长能否支撑当前股价。",
-    "date": "2026-12-03",
+    "summary": "根据新闻（未读招股书），EMPG在ACE市场以每股0.28令吉定价，募集约3405万令吉用于门店扩张。募集规模与公司规模匹配，但缺乏公开的财务数据和估值依据，导致对估值是否合理存疑。最大疑问在于未披露业绩和股本结构，投资者需谨慎。",
+    "date": "2026-12-10",
     "file": "analysis/empg.json",
     "basis": "news"
    },
@@ -349,7 +373,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -578,5 +602,5 @@
    "ticker": null
   }
  },
- "updated": "2026-12-09 06:10 UTC"
+ "updated": "2026-12-09 21:44 UTC"
 }
