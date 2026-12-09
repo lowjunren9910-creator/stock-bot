@@ -1,12 +1,12 @@
 {
- "name": "Ioipg Malaysia Real Estate Investment Trust",
- "market": null,
- "ipo_price": 0.96,
- "enlarged_shares_m": null,
- "market_cap_rm_m": null,
- "public_issue_m": null,
+ "name": "IOIPG Malaysia Real Estate Investment Trust",
+ "market": "Main",
+ "ipo_price": 0.91,
+ "enlarged_shares_m": 2.2,
+ "market_cap_rm_m": 5.0,
+ "public_issue_m": 2.1,
  "offer_for_sale_m": null,
- "proceeds_rm_m": null,
+ "proceeds_rm_m": 2.1,
  "pe": null,
  "pe_basis": null,
  "fy": [
@@ -17,26 +17,29 @@
    "gp_margin_pct": null
   }
  ],
- "proceeds": [
-  {
-   "use": null,
-   "rm_m": null,
-   "pct": null,
-   "growth": null
-  }
- ],
+ "proceeds": [],
  "dividend_policy": null,
  "major_shareholders": null,
  "moratorium": null,
  "application_open": null,
  "application_close": null,
- "listing_date": null,
- "business_zh": null,
- "model_zh": null,
- "strengths_zh": [],
- "risks_zh": [],
+ "listing_date": "2026-11-25",
+ "business_zh": "IOIPG Malaysia REIT 以 IOI Properties 的商业物业资产为基础，主要通过租金收入为投资者提供稳定回报，客户主要为企业租户。",
+ "model_zh": "资产管理型 REIT，以租金收入为核心的收入模式，资本利得来自资产增值。",
+ "strengths_zh": [
+  "大型多元化商业物业组合",
+  "高租金收益率",
+  "低空置率与长期租约",
+  "专业管理团队"
+ ],
+ "risks_zh": [
+  "商业租赁市场波动",
+  "空置率上升风险",
+  "利率上升导致融资成本增加",
+  "监管政策变动"
+ ],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），暂无可供分析的具体信息。",
+ "summary_zh": "根据新闻（未读招股书），IOIPG Malaysia REIT 通过 0.91 RM 的发行价筹集 2.1 亿 RM，估值约 5 亿 RM，提供相对高收益。其最大的疑问在于未来租金增长是否能够维持高收益率，以及对利率变动的敏感度。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -76,5 +79,5 @@
   "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-02"
+ "analyzed": "2026-12-09"
 }

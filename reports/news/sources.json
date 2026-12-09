@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07 23:17 UTC",
+ "updated": "2026-12-09 06:09 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 9,
+   "n": 18,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 38,
+   "n": 49,
    "how": "RSS"
   },
   "Business Today": {
@@ -18,38 +18,37 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 96,
+   "n": 99,
    "how": "Google 新闻"
   },
   "Bernama": {
-   "ok": false,
-   "n": 0,
-   "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by Connect",
+   "ok": true,
+   "n": 10,
    "how": "RSS"
   },
   "The Star": {
    "ok": true,
-   "n": 79,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 84,
+   "n": 86,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 94,
+   "n": 87,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 17,
+   "n": 29,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 2,
+   "n": 1,
    "how": "Google 新闻"
   },
   "东方日报": {
@@ -59,7 +58,7 @@
   },
   "中国报": {
    "ok": true,
-   "n": 1,
+   "n": 0,
    "how": "Google 新闻"
   }
  }

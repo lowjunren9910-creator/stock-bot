@@ -16,13 +16,16 @@
    "issuing_house": "Malaysian Issuing House",
    "updated": "2026-11-26",
    "analysis": {
-    "level": null,
-    "avg": null,
-    "summary": "根据新闻（未读招股书），暂无可用信息。",
-    "date": "2026-12-02",
+    "level": "强",
+    "avg": 5.0,
+    "summary": "根据新闻（未读招股书），Yes Group 以每股0.18马币、总发行1.378亿股在ACE 市场上市，筹得约RM16.54百万，市值约RM24.8百万。公司定位为旅行社，资金主要用于欧洲尤其是英国市场的扩张，估值相对保守，但最大疑问在于跨境扩张的执行风险及旅游业的宏观波动。",
+    "date": "2026-12-09",
     "file": "analysis/yes-management.json",
     "basis": "news"
-   }
+   },
+   "market_cap_rm_m": 24.8,
+   "proceeds_rm_m": 16.54,
+   "business": "Yes Group 是一家旅行社，提供出境及本地旅游产品和服务，主要面向个人消费者，通过收取佣金和服务费获利。"
   },
   "ioipg-malaysia-real-estate-investment-trust": {
    "name": "Ioipg Malaysia Real Estate Investment Trust",
@@ -42,11 +45,14 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），暂无可供分析的具体信息。",
-    "date": "2026-12-02",
+    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 通过 0.91 RM 的发行价筹集 2.1 亿 RM，估值约 5 亿 RM，提供相对高收益。其最大的疑问在于未来租金增长是否能够维持高收益率，以及对利率变动的敏感度。",
+    "date": "2026-12-09",
     "file": "analysis/ioipg-malaysia-real-estate-investment-trust.json",
     "basis": "news"
-   }
+   },
+   "market_cap_rm_m": 5.0,
+   "proceeds_rm_m": 2.1,
+   "business": "IOIPG Malaysia REIT 以 IOI Properties 的商业物业资产为基础，主要通过租金收入为投资者提供稳定回报，客户主要为企业租户。"
   },
   "big-caring": {
    "name": "Big Caring Group Bhd",
@@ -78,15 +84,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 1.3,
-    "first_day_pct": 20.4,
-    "first_open_pct": -100.0,
-    "last": 1.3,
-    "since_ipo_pct": 20.4,
-    "high": 0.0,
+    "first_open": 1.3,
+    "first_close": 1.28,
+    "first_day_pct": 18.5,
+    "first_open_pct": 20.4,
+    "last": 1.28,
+    "since_ipo_pct": 18.5,
+    "high": 1.3,
     "days": 1,
-    "as_of": "2026-12-07"
+    "as_of": "2026-12-09"
    }
   },
   "mydcd": {
@@ -122,6 +128,36 @@
    "stage": "已上市",
    "articles": [
     {
+     "title": "SCA Solutions sinks 17.86pct in ACE Market debut",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmROVTRZNWFqVFRMUTEzSWl5aENBa2hqUjVBaHlQWGpRYjFlVU5uVUs1Q3V5MjMzYS12UUtIemVrd1B1a1JZeXVPaEg3ODA2elZIcmVtbTFDWVVlX05sUUJYS3hRQTBaVllqSWloUjliem01bEdpVWdlanRINDFEOVFqbGh6R0tfaTJrZ1I3WjVCdVdoWUFPSUI3UU5YdTBxMEJMTExGbzJuYk5hNy1uT2s1R2VXZzDSAaoBQVVfeXFMUFZ0M1hvU0pRQk5zMlpvNHlSbFZVOXEtaDN6Q25Fc2VSUDF1UkJQd2J6SG43TnZ0aER1TzZ5NUZzQXpjUVdpSmlvWEF5N3R3WXJWY1kybEV2eTk1ZHJLVmpFVG4zQUhiLWJ1TFJ5OFNHZG12ZjloWFJ0b1BfM2JpOGgwUUpCRTRpZmlTN3I5aURzelF5X1h5d2I5dmZIQUE4dDIyLTNnaS1PV3c?oc=5",
+     "published": "2026-12-09T05:33:52Z"
+    },
+    {
+     "title": "SCA Solutions eyes larger engineering contracts after ACE Market debut",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU1BuWG9JUkQzYThIMHAzLU5WRFBCeWRtbWtJSjBaT0RxeG1wTHF4cWJRLXA0T3hxTEFLLXI4aWxmcTN0b2xZZGtoRHlYTnVXQ3g0T19rT3BXMFRrLXV5dEpTMjB0WXJlNDhvVGtIbDdGQzFBZlMxTEF6U1NpYUJ4bTJLNEdVbW5LUEdmVU1yQlBKUmVJdFVLaEx2MXZ3bEhNX3Jua2p6YjctRDlZajB3NFpGUFppXy1VVVlTZw?oc=5",
+     "published": "2026-12-09T04:18:05Z"
+    },
+    {
+     "title": "SCA Solutions opens five sen below IPO price in ACE Market debut",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1FtMG5aSE5GT3l4elJtSVpBZE1WVWlhMXAzQkFaYWh4VTNZSVpXcmg5dldOdjZhbEMzTkI5dzZOUS1nOTRRS2gwRVpRMllncmxXNGRYd21uYnNBOWdBT2x2STV2aXl4OWRLVXJlSzFQOE5DMEdNcEo1V1I5OHJ5elBZTGxaVzZ6ZjQ0dEtQVGNWN0tkcWd2M0FReU5lZnpMTXgxam5OYmc5NlZ6ak1IWHA2X2Q?oc=5",
+     "published": "2026-12-09T01:37:54Z"
+    },
+    {
+     "title": "SCA Solutions Opens 18% Below IPO Price On ACE Market Debut",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHhsR0Y1VUk2MldWNnV1dkI0VUh2cEZLWEFOYjBhdkFqTDY1U1JzTkF3b0tLSkVHSkZKUkpxTTBKeXJkLXhQcGs4SjFPYWJJRTZIQkNWUXRaSE5fQUVTTktEWjdMX1ZsNzJGQjVWeGc3YWk3dU9KT1hUYkwyQjVOSExrWDNSekRhbldWTHRKMWVNcW5MT2VfSEN6Vlp4djhvWUlNTzB3?oc=5",
+     "published": "2026-12-09T01:19:01Z"
+    },
+    {
+     "title": "SCA Solutions set for 28 sen debut",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVFtZGF4Vm5rTnNlVERyelYwdjN1M0o1STZLSVhBVm9BdktHaDUxVWk1c0oycU15ckVUbkxrX3ZsX1AwbzFSTlpYUDJaN2phVUZKVGVKRzZ4VVVyX1BXZDVHWFlHVUFROUZzSnA5U3YwTHdxYVRQNVlleWU0eVNlRWxfUjQ?oc=5",
+     "published": "2026-12-09T00:22:38Z"
+    },
+    {
      "title": "SCA Solutions eyes higher-value projects ahead of ACE Market listing",
      "source": "KLSE Screener",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWxCdWZHVkdXb3l2bDlrX0tMdHVEVUptemxYMURSUGVJWkJMU29yVnZyVjFsYmFzRXJENEtveTVJdXFTdGRHUEUzdUUtWGowNUhCdmlCMXpZSGF3Zjg4V096Y0pUT3BRMDRrQ1VQdTdpZk9HekQ0QVlBUy1Mbk1IY1R2RHJMRWphdEtPWWktNEFQeVNzaUYyU19Ic0J2VUppQmNBTTNsREVGWHdrcWg4Y0ZVTlVkV3ExSkE?oc=5",
@@ -152,11 +188,22 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "market": "ACE",
    "listing_date": "2026-12-01",
    "oversub_times": 2.67,
-   "ticker": null
+   "ticker": "0487.KL",
+   "perf": {
+    "first_open": 0.0,
+    "first_close": 0.26,
+    "first_day_pct": -7.1,
+    "first_open_pct": -100.0,
+    "last": 0.26,
+    "since_ipo_pct": -7.1,
+    "high": 0.27,
+    "days": 1,
+    "as_of": "2026-12-09"
+   }
   },
   "empg": {
    "name": "Empg Group Berhad",
@@ -164,6 +211,18 @@
    "first_seen": "2026-11-23",
    "stage": "认购结果",
    "articles": [
+    {
+     "title": "EPMG IPO oversubscribed 1.54 times",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREo5aWdUV1lyZll2OUp4LUN2QVhkVHRzY2ZPR2lwQjVlV3JNamFzc3FjcFI4QWFZeVJ3MTI2cXhOaWd2T1M5SDdOM2gza194V1JDZFppX2Y4djFQemw4ZU82cFp0YmpReXNqb0otczNpaGhTN3ExY0RhMURoR3Q3eUIzVDk2Z0NwWUpsRThndDM1ZEQ0QUVaMXJ3?oc=5",
+     "published": "2026-12-08T00:26:51Z"
+    },
+    {
+     "title": "EMPG IPO oversubscribed by 0.54 times, Bumiputera portion undersubscribed",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0NucW1yRGtNM0dFaTBCMmRtV1lDcEd2VVlpUFVubW8ybFExZVgzMnJoQk4tT0FxYmFKTmdLb3hSSnp2S3R0eUx6N0s0N3RDcXdLdWRTTDk0Nk8ySUJhNlRXSUFzN3RSdDhDR2xBcXlndkVfakFkMGEzVzQ5djd5a25aaVIzeTBUX29fc1VjY0E0NzVvdUFXYjRERnN5eGU3V05zN2dPVVM3NUFhRDgtRUt6N0VZY1U?oc=5",
+     "published": "2026-12-07T06:31:24Z"
+    },
     {
      "title": "EMPG Group IPO receives 1.54 times subscription from Malaysian public",
      "source": "scanx.trade",
@@ -225,7 +284,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -236,7 +295,7 @@
    },
    "proceeds_rm_m": 34.05,
    "business": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。",
-   "market": "ACE",
+   "market": "Main",
    "oversub_times": 1.54
   },
   "unioleo": {
@@ -290,7 +349,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -519,5 +578,5 @@
    "ticker": null
   }
  },
- "updated": "2026-12-07 23:18 UTC"
+ "updated": "2026-12-09 06:10 UTC"
 }

@@ -1,28 +1,21 @@
 {
  "name": "Yes Group Management Berhad",
- "market": null,
+ "market": "ACE",
  "ipo_price": 0.18,
- "enlarged_shares_m": null,
- "market_cap_rm_m": null,
+ "enlarged_shares_m": 137.8,
+ "market_cap_rm_m": 24.8,
  "public_issue_m": null,
  "offer_for_sale_m": null,
- "proceeds_rm_m": null,
+ "proceeds_rm_m": 16.54,
  "pe": null,
  "pe_basis": null,
- "fy": [
-  {
-   "year": "FYE2025",
-   "revenue_rm_m": null,
-   "pat_rm_m": null,
-   "gp_margin_pct": null
-  }
- ],
+ "fy": [],
  "proceeds": [
   {
-   "use": null,
-   "rm_m": null,
-   "pct": null,
-   "growth": null
+   "use": "欧洲扩张及英国市场布局",
+   "rm_m": 16.54,
+   "pct": 100,
+   "growth": true
   }
  ],
  "dividend_policy": null,
@@ -30,13 +23,24 @@
  "moratorium": null,
  "application_open": null,
  "application_close": null,
- "listing_date": null,
- "business_zh": null,
- "model_zh": null,
- "strengths_zh": [],
- "risks_zh": [],
+ "listing_date": "2026-11-26",
+ "business_zh": "Yes Group 是一家旅行社，提供出境及本地旅游产品和服务，主要面向个人消费者，通过收取佣金和服务费获利。",
+ "model_zh": "以佣金及增值服务费为主要收入模式。",
+ "strengths_zh": [
+  "品牌已有旅行社运营经验",
+  "获得英国市场布局的战略机会",
+  "承销商和发行机构支持力度大",
+  "IPO 公募部分超额认购显示市场需求强劲"
+ ],
+ "risks_zh": [
+  "旅游行业受季节性和宏观经济影响大",
+  "汇率波动可能侵蚀利润",
+  "竞争对手众多，价格压力大",
+  "扩张欧洲市场面临运营及合规风险",
+  "上市后股价波动可能影响融资成本"
+ ],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），暂无可用信息。",
+ "summary_zh": "根据新闻（未读招股书），Yes Group 以每股0.18马币、总发行1.378亿股在ACE 市场上市，筹得约RM16.54百万，市值约RM24.8百万。公司定位为旅行社，资金主要用于欧洲尤其是英国市场的扩张，估值相对保守，但最大疑问在于跨境扩张的执行风险及旅游业的宏观波动。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -59,8 +63,8 @@
    },
    {
     "name": "募资用在扩张的比例",
-    "score": null,
-    "value": "—"
+    "score": 5,
+    "value": "100%"
    },
    {
     "name": "旧股东套现比例（越低越好）",
@@ -68,13 +72,13 @@
     "value": "—"
    }
   ],
-  "avg": null,
-  "level": null,
+  "avg": 5.0,
+  "level": "强",
   "pe": null,
   "pat_cagr": null,
   "margin": null,
-  "growth_pct": null,
+  "growth_pct": 100.0,
   "ofs_pct": null
  },
- "analyzed": "2026-12-02"
+ "analyzed": "2026-12-09"
 }
