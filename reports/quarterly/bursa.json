@@ -2,9 +2,9 @@
  "market": "bursa",
  "market_name": "🇲🇾 大马股市 Bursa",
  "currency": "MYR",
- "date": "2026-12-09",
- "generated_at": "2026-12-09 17:16 +08",
- "tracked": 263,
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10 17:16 +08",
+ "tracked": 261,
  "universe_size": 268,
  "new_today": [],
  "recent": [
@@ -573,56 +573,6 @@
    ],
    "ticker": "0318.KL",
    "name": "Elridge",
-   "currency": "MYR",
-   "watch": false,
-   "found": null
-  },
-  "0325.KL": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "yoy_period": "2025-06-30",
-   "revenue": 42851000.0,
-   "net": 9852000.0,
-   "eps": null,
-   "rev_yoy": 35.3,
-   "net_yoy": 38.8,
-   "rev_qoq": 11.0,
-   "net_qoq": -20.1,
-   "net_margin": 23.0,
-   "net_margin_yoy": 22.4,
-   "gross_margin": 33.8,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30"
-    ],
-    "revenue": [
-     31677000.0,
-     36313000.0,
-     36649000.0,
-     38610000.0,
-     42851000.0
-    ],
-    "net": [
-     7100000.0,
-     7095000.0,
-     7186000.0,
-     12338000.0,
-     9852000.0
-    ]
-   },
-   "score": 4,
-   "verdict": "亮眼",
-   "icon": "🌟",
-   "reasons": [
-    "营收按年 +35.3%",
-    "净利按年 +38.8%"
-   ],
-   "ticker": "0325.KL",
-   "name": "Ne",
    "currency": "MYR",
    "watch": false,
    "found": null
@@ -13016,57 +12966,6 @@
    "watch": false,
    "found": null
   },
-  "0146.KL": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "yoy_period": "2025-06-30",
-   "revenue": 27403000.0,
-   "net": 4836000.0,
-   "eps": null,
-   "rev_yoy": 113.0,
-   "net_yoy": 436.7,
-   "rev_qoq": 18.2,
-   "net_qoq": 51.5,
-   "net_margin": 17.6,
-   "net_margin_yoy": 7.0,
-   "gross_margin": 50.7,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30"
-    ],
-    "revenue": [
-     12867000.0,
-     15355000.0,
-     20710000.0,
-     23192000.0,
-     27403000.0
-    ],
-    "net": [
-     901000.0,
-     1683000.0,
-     2319000.0,
-     3192000.0,
-     4836000.0
-    ]
-   },
-   "score": 5,
-   "verdict": "亮眼",
-   "icon": "🌟",
-   "reasons": [
-    "营收按年 +113.0%",
-    "净利按年 +436.7%",
-    "净利率升到 17.6%（去年 7.0%）"
-   ],
-   "ticker": "0146.KL",
-   "name": "Jftech",
-   "currency": "MYR",
-   "watch": false,
-   "found": null
-  },
   "0482.KL": {
    "period": "2026-09-30",
    "prev_period": null,
@@ -13238,56 +13137,6 @@
    "watch": false,
    "found": null
   },
-  "9687.KL": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "yoy_period": "2025-06-30",
-   "revenue": 285112000.0,
-   "net": 29361000.0,
-   "eps": null,
-   "rev_yoy": 21.3,
-   "net_yoy": 18.1,
-   "rev_qoq": 187.4,
-   "net_qoq": 182.4,
-   "net_margin": 10.3,
-   "net_margin_yoy": 10.6,
-   "gross_margin": 23.5,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30"
-    ],
-    "revenue": [
-     235120000.0,
-     291055000.0,
-     514278000.0,
-     99190000.0,
-     285112000.0
-    ],
-    "net": [
-     24852000.0,
-     56958000.0,
-     61884000.0,
-     10396000.0,
-     29361000.0
-    ]
-   },
-   "score": 3,
-   "verdict": "稳健",
-   "icon": "👍",
-   "reasons": [
-    "营收按年 +21.3%",
-    "净利按年 +18.1%"
-   ],
-   "ticker": "9687.KL",
-   "name": "Ideal",
-   "currency": "MYR",
-   "watch": false,
-   "found": null
-  },
   "6139.KL": {
    "period": "2026-06-30",
    "prev_period": "2026-03-31",
@@ -13334,6 +13183,57 @@
    ],
    "ticker": "6139.KL",
    "name": "Takaful",
+   "currency": "MYR",
+   "watch": false,
+   "found": null
+  },
+  "1724.KL": {
+   "period": "2026-06-30",
+   "prev_period": "2026-03-31",
+   "yoy_period": "2025-06-30",
+   "revenue": 276974000.0,
+   "net": 29018000.0,
+   "eps": null,
+   "rev_yoy": 20.5,
+   "net_yoy": 33.3,
+   "rev_qoq": 82.0,
+   "net_qoq": 101.6,
+   "net_margin": 10.5,
+   "net_margin_yoy": 9.5,
+   "gross_margin": null,
+   "trend": {
+    "periods": [
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30"
+    ],
+    "revenue": [
+     229932000.0,
+     242731000.0,
+     257956000.0,
+     152200000.0,
+     276974000.0
+    ],
+    "net": [
+     21772000.0,
+     25019000.0,
+     57595000.0,
+     14397000.0,
+     29018000.0
+    ]
+   },
+   "score": 5,
+   "verdict": "亮眼",
+   "icon": "🌟",
+   "reasons": [
+    "营收按年 +20.5%",
+    "净利按年 +33.3%",
+    "净利率升到 10.5%（去年 9.5%）"
+   ],
+   "ticker": "1724.KL",
+   "name": "Paramon",
    "currency": "MYR",
    "watch": false,
    "found": null
