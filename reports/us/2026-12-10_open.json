@@ -1,0 +1,590 @@
+{
+ "market": "us",
+ "market_name": "🇺🇸 美股",
+ "currency": "USD",
+ "session": "open",
+ "session_name": "开市报告",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10 10:01 EST",
+ "partial_day": 0.1,
+ "breadth": {
+  "scanned": 158,
+  "up": 32,
+  "down": 126,
+  "flat": 0,
+  "avg_change": -0.7,
+  "filtered_out": [
+   "JPM-PC",
+   "JPM-PD",
+   "TM",
+   "BML-PG",
+   "BML-PH",
+   "MUFG",
+   "BML-PL",
+   "BAC-PB",
+   "BAC-PK",
+   "BAC-PE",
+   "BML-PJ",
+   "TTE",
+   "SAN",
+   "WFC-PY",
+   "SMFG",
+   "UBS",
+   "BBVA",
+   "MFG"
+  ]
+ },
+ "watchlist": [
+  {
+   "price": 204.43,
+   "change_pct": -1.77,
+   "gap_pct": -4.99,
+   "range_pct": 3.63,
+   "volume": 4483297.0,
+   "vol_ratio": 10.31,
+   "turnover": 916498002.91,
+   "avg_turnover": 976672715.91,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 31.18,
+   "ticker": "ADBE",
+   "name": "Adobe",
+   "tags": [
+    "成交量 10.3 倍",
+    "跳空低开"
+   ],
+   "score": 16.82
+  },
+  {
+   "price": 340.32,
+   "change_pct": 7.57,
+   "gap_pct": 2.4,
+   "range_pct": 7.02,
+   "volume": 13757722.0,
+   "vol_ratio": 4.54,
+   "turnover": 4682029311.36,
+   "avg_turnover": 9928196008.89,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 54.11,
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "tags": [
+    "放量大涨",
+    "跳空高开",
+    "突破 50 日均线"
+   ],
+   "score": 15.98
+  },
+  {
+   "price": 769.72,
+   "change_pct": 4.15,
+   "gap_pct": -1.67,
+   "range_pct": 6.92,
+   "volume": 10919801.0,
+   "vol_ratio": 2.98,
+   "turnover": 8405188905.8,
+   "avg_turnover": 25645830639.14,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 52.58,
+   "ticker": "MU",
+   "name": "Micron",
+   "tags": [
+    "放量大涨",
+    "跳空低开"
+   ],
+   "score": 9.19
+  },
+  {
+   "price": 11.23,
+   "change_pct": 3.84,
+   "gap_pct": 1.3,
+   "range_pct": 5.46,
+   "volume": 8876171.0,
+   "vol_ratio": 3.0,
+   "turnover": 99635022.86,
+   "avg_turnover": 347990679.84,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 40.64,
+   "ticker": "RIVN",
+   "name": "Rivian",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 8.48
+  },
+  {
+   "price": 544.88,
+   "change_pct": -5.22,
+   "gap_pct": -4.07,
+   "range_pct": 2.16,
+   "volume": 811890.0,
+   "vol_ratio": 2.44,
+   "turnover": 442382627.16,
+   "avg_turnover": 1882782399.29,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 38.38,
+   "ticker": "CAT",
+   "name": "Caterpillar,",
+   "tags": [
+    "放量大跌",
+    "跳空低开"
+   ],
+   "score": 8.03
+  }
+ ],
+ "gainers": [
+  {
+   "price": 340.32,
+   "change_pct": 7.57,
+   "gap_pct": 2.4,
+   "range_pct": 7.02,
+   "volume": 13757722.0,
+   "vol_ratio": 4.54,
+   "turnover": 4682029311.36,
+   "avg_turnover": 9928196008.89,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 54.11,
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "tags": [
+    "放量大涨",
+    "跳空高开",
+    "突破 50 日均线"
+   ],
+   "score": 15.98
+  },
+  {
+   "price": 769.72,
+   "change_pct": 4.15,
+   "gap_pct": -1.67,
+   "range_pct": 6.92,
+   "volume": 10919801.0,
+   "vol_ratio": 2.98,
+   "turnover": 8405188905.8,
+   "avg_turnover": 25645830639.14,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 52.58,
+   "ticker": "MU",
+   "name": "Micron",
+   "tags": [
+    "放量大涨",
+    "跳空低开"
+   ],
+   "score": 9.19
+  },
+  {
+   "price": 11.23,
+   "change_pct": 3.84,
+   "gap_pct": 1.3,
+   "range_pct": 5.46,
+   "volume": 8876171.0,
+   "vol_ratio": 3.0,
+   "turnover": 99635022.86,
+   "avg_turnover": 347990679.84,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 40.64,
+   "ticker": "RIVN",
+   "name": "Rivian",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 8.48
+  },
+  {
+   "price": 453.52,
+   "change_pct": 3.78,
+   "gap_pct": -0.27,
+   "range_pct": 5.33,
+   "volume": 826035.0,
+   "vol_ratio": 1.75,
+   "turnover": 374623384.12,
+   "avg_turnover": 1891147266.63,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 67.6,
+   "ticker": "APP",
+   "name": "Applovin",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 6.51
+  },
+  {
+   "price": 142.72,
+   "change_pct": 3.44,
+   "gap_pct": 0.45,
+   "range_pct": 3.65,
+   "volume": 25594142.0,
+   "vol_ratio": 2.73,
+   "turnover": 3652795977.48,
+   "avg_turnover": 12681165372.1,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 54.52,
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 7.13
+  }
+ ],
+ "losers": [
+  {
+   "price": 544.88,
+   "change_pct": -5.22,
+   "gap_pct": -4.07,
+   "range_pct": 2.16,
+   "volume": 811890.0,
+   "vol_ratio": 2.44,
+   "turnover": 442382627.16,
+   "avg_turnover": 1882782399.29,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 38.38,
+   "ticker": "CAT",
+   "name": "Caterpillar,",
+   "tags": [
+    "放量大跌",
+    "跳空低开"
+   ],
+   "score": 8.03
+  },
+  {
+   "price": 78.78,
+   "change_pct": -3.74,
+   "gap_pct": -2.26,
+   "range_pct": 3.42,
+   "volume": 291671.0,
+   "vol_ratio": 1.41,
+   "turnover": 22977841.02,
+   "avg_turnover": 174493314.45,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 34.37,
+   "ticker": "ALB",
+   "name": "Albemarle",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 5.38
+  },
+  {
+   "price": 110.9,
+   "change_pct": -3.21,
+   "gap_pct": -1.68,
+   "range_pct": 2.61,
+   "volume": 779794.0,
+   "vol_ratio": 1.06,
+   "turnover": 86483052.62,
+   "avg_turnover": 786091610.93,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": true,
+   "rsi": 50.88,
+   "ticker": "NEM",
+   "name": "Newmont",
+   "tags": [
+    "跳空低开",
+    "跌破 50 日均线"
+   ],
+   "score": 5.08
+  },
+  {
+   "price": 147.37,
+   "change_pct": -3.02,
+   "gap_pct": -1.71,
+   "range_pct": 1.73,
+   "volume": 65368.0,
+   "vol_ratio": 0.4,
+   "turnover": 9633281.84,
+   "avg_turnover": 239732783.25,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 41.05,
+   "ticker": "SCCO",
+   "name": "Southern Copper",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 3.54
+  },
+  {
+   "price": 367.97,
+   "change_pct": -2.8,
+   "gap_pct": -1.94,
+   "range_pct": 2.19,
+   "volume": 59000.0,
+   "vol_ratio": 0.62,
+   "turnover": 21710230.07,
+   "avg_turnover": 347205846.08,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 51.31,
+   "ticker": "TLN",
+   "name": "Talen Energy",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 3.45
+  }
+ ],
+ "volume_surge": [
+  {
+   "price": 204.43,
+   "change_pct": -1.77,
+   "gap_pct": -4.99,
+   "range_pct": 3.63,
+   "volume": 4483297.0,
+   "vol_ratio": 10.31,
+   "turnover": 916498002.91,
+   "avg_turnover": 976672715.91,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 31.18,
+   "ticker": "ADBE",
+   "name": "Adobe",
+   "tags": [
+    "成交量 10.3 倍",
+    "跳空低开"
+   ],
+   "score": 16.82
+  },
+  {
+   "price": 340.32,
+   "change_pct": 7.57,
+   "gap_pct": 2.4,
+   "range_pct": 7.02,
+   "volume": 13757722.0,
+   "vol_ratio": 4.54,
+   "turnover": 4682029311.36,
+   "avg_turnover": 9928196008.89,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 54.11,
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "tags": [
+    "放量大涨",
+    "跳空高开",
+    "突破 50 日均线"
+   ],
+   "score": 15.98
+  },
+  {
+   "price": 11.23,
+   "change_pct": 3.84,
+   "gap_pct": 1.3,
+   "range_pct": 5.46,
+   "volume": 8876171.0,
+   "vol_ratio": 3.0,
+   "turnover": 99635022.86,
+   "avg_turnover": 347990679.84,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 40.64,
+   "ticker": "RIVN",
+   "name": "Rivian",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 8.48
+  },
+  {
+   "price": 769.72,
+   "change_pct": 4.15,
+   "gap_pct": -1.67,
+   "range_pct": 6.92,
+   "volume": 10919801.0,
+   "vol_ratio": 2.98,
+   "turnover": 8405188905.8,
+   "avg_turnover": 25645830639.14,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 52.58,
+   "ticker": "MU",
+   "name": "Micron",
+   "tags": [
+    "放量大涨",
+    "跳空低开"
+   ],
+   "score": 9.19
+  },
+  {
+   "price": 142.72,
+   "change_pct": 3.44,
+   "gap_pct": 0.45,
+   "range_pct": 3.65,
+   "volume": 25594142.0,
+   "vol_ratio": 2.73,
+   "turnover": 3652795977.48,
+   "avg_turnover": 12681165372.1,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 54.52,
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 7.13
+  }
+ ],
+ "turnover_top": [
+  {
+   "price": 769.72,
+   "change_pct": 4.15,
+   "gap_pct": -1.67,
+   "range_pct": 6.92,
+   "volume": 10919801.0,
+   "vol_ratio": 2.98,
+   "turnover": 8405188905.8,
+   "avg_turnover": 25645830639.14,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 52.58,
+   "ticker": "MU",
+   "name": "Micron",
+   "tags": [
+    "放量大涨",
+    "跳空低开"
+   ],
+   "score": 9.19
+  },
+  {
+   "price": 131.17,
+   "change_pct": -1.25,
+   "gap_pct": -1.54,
+   "range_pct": 1.93,
+   "volume": 48502306.0,
+   "vol_ratio": 1.31,
+   "turnover": 6361853486.56,
+   "avg_turnover": 55882489271.99,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 33.07,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "tags": [
+    "跳空低开"
+   ],
+   "score": 2.3
+  },
+  {
+   "price": 340.32,
+   "change_pct": 7.57,
+   "gap_pct": 2.4,
+   "range_pct": 7.02,
+   "volume": 13757722.0,
+   "vol_ratio": 4.54,
+   "turnover": 4682029311.36,
+   "avg_turnover": 9928196008.89,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": true,
+   "cross_dn_50": false,
+   "rsi": 54.11,
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "tags": [
+    "放量大涨",
+    "跳空高开",
+    "突破 50 日均线"
+   ],
+   "score": 15.98
+  },
+  {
+   "price": 142.72,
+   "change_pct": 3.44,
+   "gap_pct": 0.45,
+   "range_pct": 3.65,
+   "volume": 25594142.0,
+   "vol_ratio": 2.73,
+   "turnover": 3652795977.48,
+   "avg_turnover": 12681165372.1,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 54.52,
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 7.13
+  },
+  {
+   "price": 359.31,
+   "change_pct": 2.95,
+   "gap_pct": 0.09,
+   "range_pct": 3.89,
+   "volume": 7866368.0,
+   "vol_ratio": 2.26,
+   "turnover": 2826464666.88,
+   "avg_turnover": 13441960193.56,
+   "new_high": false,
+   "new_low": false,
+   "cross_up_50": false,
+   "cross_dn_50": false,
+   "rsi": 42.08,
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "tags": [
+    "放量大涨"
+   ],
+   "score": 6.0
+  }
+ ],
+ "ai_comment": "今日美股开盘气氛偏弱，整体跌势明显。需重点关注Adobe（ADBE）——跳空低开且成交量放大10倍，技术面已失守关键支撑；Broadcom（AVGO）表现抢眼，跳空高开后放量上涨7.57%，突破50日均线，短线动能强劲；Micron（MU）亦在放量低开后涨超4%，显示存储芯片需求回暖。提醒投资者保持警惕，市场整体下跌压力仍在，仓位与止损要做好控制。"
+}
