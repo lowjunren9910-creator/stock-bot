@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 21:43 UTC",
+ "updated": "2026-12-10 10:49 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,248 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "ae4d517e3dd491e9",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL",
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "经济增长提升贷款需求"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续增长支撑资产质量和利润"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "工业和商业用电需求上升"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "长期需求增长推动收入提升"
+     }
+    },
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "农业原料需求随经济扩张提升"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "消费增长带动粮食业务扩张"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "亚洲开发银行上调马来西亚2026年GDP增长预期至5.2%，2027年维持4.7%",
+   "analysis": "亚洲开发银行上调马来西亚经济增长预期，表明国内需求将增强，利好银行的贷款业务和公用事业的电力需求，同时提升消费品公司的收入预期。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Business : ADB Raises MalaysiaÃ¢ÂÂs 2026 GDP Growth Forecast To 5.2 Pct, Maintains 4.7 Pct For 2027",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2646493",
+     "published": "2026-12-10T10:49:10Z"
+    }
+   ],
+   "published": "2026-12-10T10:49:10Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "ce2304a7aee9f4ab",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL",
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "利率上升提升净息差"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "高利率可能抑制贷款需求"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本上升增加运营支出"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "需求弹性有限"
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "企业IT资本支出受高利率抑制"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "AI需求长期仍具增长潜力"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国联邦储备局连续加息，基准利率上调0.25个百分点",
+   "analysis": "美联储加息推高美元、抬升马来西亚林吉特汇率并提升全球融资成本，短期对马来西亚银行的净息差有正面影响，但对公用事业和资本密集型企业成本形成压力；对NVDA而言，加息可能抑制企业IT支出，带来需求压力。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Federal Reserve raises key interest rate by a quarter point, signals more hikes to come in 2027",
+     "source": "WKYC",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQl93ME15eWUxdkJVZ1F4Yl90djl4Z3JRZlNxWnI0NE5HME5LOWZuRDQ3S0lfWjFRYW5FU2gzTTYxQk9JRjNqMUZPSFY2bVY4azV2QTJvOVpVTzV6Z2s1YUpmXy1FdUYtLTFqbzk4M1owcDVvYlRmYTZqd1c0M3pSWHpFeUVKQ1dDODdLVDZaVV9ocVRwcHc2Y3pqUm1ESjFZZEdTT0RXVER6WlM2X2NJZ1c2X2NQVUtERzd3b2h5N1o0YUo2WjhQdmZuRk9TUGRvVW95Z28zRFc0UUlnVFZwRFA4OC1pU0VuQklWRkxLc0RwNVNJaDRZZ1ZGLS15aVBnbjlFSzktcUhWeVBKOWNyTXNlNGtLaGFiQWszcEtB?oc=5",
+     "published": "2026-12-10T10:35:00Z"
+    },
+    {
+     "title": "Federal Reserve lifts benchmark rate by a quarter point",
+     "source": "ROI-NJ",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXZNNllQTGdEaHZJV0FrWk1FQkhBbFd3QlZkTnpwMW1EdFh3QkY2amdST2NvNWEwa0tZVmR5bzFMWXlaMW1YdktoaHBVNmFfZ0xPTHZWWUUyNjYzWE94RnJHNWxaVVJkaXNmclNoeVdmSUM3UF8yR2JQWGctdzl4Wml0aWN4a2VZV1hfd0lVTDZjamgtWEUzQThSazAyT2M?oc=5",
+     "published": "2026-12-10T10:26:34Z"
+    },
+    {
+     "title": "The Federal Reserve finds itself in a tricky position over rate decisions",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IX3J3V0tYX1g5VU9OaWxyeU9teG9EcW5QaThsVHRRTDlTTkZaSHg4bUg4N3NVZFZvNnh0UmRLU1h4R2VoLVBrTGJYOE5JeVh5UW1mQm1XTWVYU0dNbXVkd1ZzNjlqdWc?oc=5",
+     "published": "2026-12-10T10:28:01Z"
+    }
+   ],
+   "published": "2026-12-10T10:35:00Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "09df1aea34f0e5e4",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Stifel、Raymond James、Rosenblatt 重申对 Nvidia 的买入评级",
+   "analysis": "三大机构分别因监管和治理风险仍维持对 Nvidia 的买入评级，表明分析师对公司基本面仍保持乐观。",
+   "short_term": {
+    "view": "中性",
+    "why": "评级维持短期内对股价影响有限，已在近期涨幅中部分体现。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能妥善处理监管风险，长期前景仍取决于 AI 及数据中心业务增长。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "NVIDIA stock rating reiterated by Stifel amid regulatory risks, $205 target",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRXdiZzdNVUNGdlhzYjVhYVpzUUlqd2NFOXE5bGdONDRJbk50WGlLQURYREs5ZzY0WXB1cVppbDB6a3o5ZU9naFRsRDVwVkhPU003VUdleGx4OWdMak16ZjRFVHpNSXJXRVpRMnpKdmVJNDNBcWdHaFV0QjVReDJDcWFYV0x4ZDRTTGtJX0w3NW5DV21SNnRwZ0tCaWQ4dWhCajc2UWlQdXZBOWN0cEFNR2lXRVRMeDNRM283bVNiWEo5bEhkU2E4YUV2Z05sQQ?oc=5",
+     "published": "2026-12-10T10:14:55Z"
+    },
+    {
+     "title": "NVIDIA stock rating reiterated by Raymond James amid filing risks",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUEVBYlU1YUdZc2U4ZDczTG1LUExKNWhEZnlBMHBWWU5jaVlLUU9kOGk3UmlqZG0waUJKaks2QnY3ZjJRc09ZS3ZBZThwZURIVjRaU3BPblRYcEdOdlg3YTBia25fQkNzLW1RLVVnaWt0YWwwOXdzcHlNaXF6V2pEMW5haktWWkhVN3VrdUdCMkdLNGhRbkRSY3E4MV9KUS1nZmxya2F3QWNfUEFPSFdSdWQ3bF9qMzFqX3JoelFWTGw1V1k?oc=5",
+     "published": "2026-12-10T10:14:54Z"
+    },
+    {
+     "title": "NVIDIA stock Buy rating reiterated by Rosenblatt amid governance shifts",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUUtTWURzbDdReHpEOWxwbjBhbnVGU2pwa19TVHpkSmY1WFdGUkdOa3RWYUxOSXAxa19pMzZMTDdmNzNBNkVsOUJ1bXdFUW5nM3doZHFadnpTcG5DOWRPVHo1SjNQNGpfNXo2LUZaMTNPZE5aMGg5NkdYMmxqTjA2Sm5fUmJPX2ZoRnlLT0JtX25SODNiMGxCSDNtSHBKMGcyckE3QkhOY1QycGV5NUpzUTBHTm5CU2lwT3lJUHZ5ZGFuc2xhV1Y5X3RKTQ?oc=5",
+     "published": "2026-12-10T10:12:30Z"
+    }
+   ],
+   "published": "2026-12-10T10:14:55Z",
+   "price": {
+    "price": 132.82,
+    "chg_1d": 2.28,
+    "chg_1w": -12.46,
+    "chg_1m": -25.66
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "365ce493aabbc884",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "Nvidia 因迟报 10‑Q 并警示“重大”罚款 股价受挫",
+   "analysis": "公司10‑Q季报延迟提交，并披露可能面临重大罚款，显示监管合规风险加剧。该信息对投资者情绪和公司财务产生直接负面影响。",
+   "short_term": {
+    "view": "利空",
+    "why": "消息发布后数天至数周内股价可能进一步下跌，已在期货中反映出负面情绪。"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若罚款落实或监管处罚持续，将削减利润并影响业务扩张。"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia shares muted after delayed 10-Q filing warns of \"material\" fines",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBYei1qUzgxNV8yck9PTWxEUHdfZnpGWWQ4TF9ZLXJfV3RHeEp6X3hYWGlxSk5jQ3M1cmZ3Vk9DU2xZbUF0R1BnR0xZT09GbWlRbm92YjBMMnRSY3F2UmFNT0tPU2xyREZmY1pfOEtJb0x1UmhXaGhpMUN3eXlMMHZwVlQ3S3BqU3VFQXZkVXRCQURVblEtUTVsRHp5bjVRc29udnNNTm44Qlp4WVRTczJ2NWpHUk92RWFqVU9JbjJVUQ?oc=5",
+     "published": "2026-12-10T09:56:15Z"
+    },
+    {
+     "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVfTkYzMnlKTXJDYTFzZDV4dVFpcnVpNUJBelcwVDhtWlpYb0M5dFVXOXpwVFdkLWR0R013b1NPVHBjcTczaXp4b01KUmFLZ29zeXBFbk1kczNJYnNNM0dOVjM0S0JsT1BnVnUySmcxNEFCVDV2YU1STDFoZHZaNmdqX3BvYUc4ZEk5WHlQQjA1TnkwR1hBSg?oc=5",
+     "published": "2026-12-10T09:57:31Z"
+    }
+   ],
+   "published": "2026-12-10T09:57:31Z",
+   "price": {
+    "price": 132.82,
+    "chg_1d": 2.28,
+    "chg_1w": -12.46,
+    "chg_1m": -25.66
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "295f6411e16b2980",
@@ -487,43 +729,43 @@
    "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
   },
   {
-   "id": "37d0d0c4eda05712",
+   "id": "2f45af86a0c3efcc",
    "ticker": "1155.KL",
    "name": "Maybank",
    "market": "bursa",
    "relevant": true,
-   "importance": 3,
-   "headline_zh": "Maybank 通报技术问题可能影响部分企业客户",
-   "analysis": "Maybank 表示确认出现技术故障，可能影响少量企业客户的业务操作，并已采取额外防护措施。此类系统故障可能导致客户体验下降。",
+   "importance": 2,
+   "headline_zh": "Maybank因Grab提现故障向央行报告技术问题",
+   "analysis": "Maybank向马来西亚国家银行（BNM）通报了与Grab提现中断相关的技术故障。此类系统问题可能导致客户取现受阻，影响银行声誉。",
    "short_term": {
     "view": "利空",
-    "why": "技术问题可能在短期内引发市场对运营稳健性的担忧，股价或在数天至数周受压"
+    "why": "技术故障可能在数天至数周内导致客户流失或赔偿，压制股价短期表现"
    },
    "long_term": {
     "view": "中性",
-    "why": "若公司能快速修复并防范类似风险，对业务长期影响有限"
+    "why": "若问题快速修复并未导致监管处罚，长期业务影响有限"
    },
-   "confidence": "高",
+   "confidence": "中",
    "articles": [
     {
-     "title": "Maybank Informs Bank Negara On Technical Issue That May Have Affected Corporate Customers",
-     "source": "Business Today",
-     "link": "https://www.businesstoday.com.my/2026/12/09/maybank-informs-bank-negara-on-technical-issue-that-may-have-affected-corporate-customers/?utm_source=rss&utm_medium=rss&utm_campaign=maybank-informs-bank-negara-on-technical-issue-that-may-have-affected-corporate-customers",
-     "published": "2026-12-09T14:12:01Z"
+     "title": "Maybank notifies BNM of technical issue following reports of Grab cash-out disruptions",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMnF6WS1qeTZXaFNQa2IxNno0TTBxR1lEYzVpNXoycmlYM08xOEpBc1FhYkZFQWtEOHFPN1NQUzljdnBLV0JITXV2T0doWFJUOWdpcmlrSk5Fb2NjOWlmQldxV1NxdjExMEktdkxhaEV3aS1xdkVLRThqMnQzMTdaZEMwd1o1NUFwdUJTbGtpamRFdEdVUWc1dzBidjNIS05WTmpyN2dhQ1VIQmpVLVg3QTdwOGdldTBvSjlvd3lITTViRlgyVU12amtYcmRsMmQ5dHc?oc=5",
+     "published": "2026-12-09T13:19:22Z"
     }
    ],
-   "published": "2026-12-09T14:12:01Z",
+   "published": "2026-12-09T13:19:22Z",
    "price": {
-    "price": 9.95,
-    "chg_1d": -1.68,
-    "chg_1w": -3.59,
-    "chg_1m": -1.09
+    "price": 10.0,
+    "chg_1d": 0.5,
+    "chg_1w": -3.47,
+    "chg_1m": 0.5
    },
-   "topic": "管理层",
-   "img": "https://www.businesstoday.com.my/wp-content/uploads/2026/06/sanush-radalage-4mpm20piECc-unsplash-640x853.jpg",
+   "topic": "监管法律",
+   "img": null,
    "sector": "Financial Services",
    "photo_key": "bank",
-   "image": "https://www.businesstoday.com.my/wp-content/uploads/2026/06/sanush-radalage-4mpm20piECc-unsplash-640x853.jpg"
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
   },
   {
    "id": "b3edbf36e98ba168",
@@ -3680,7 +3922,7 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 18,
+   "n": 19,
    "how": "RSS"
   },
   "FMT": {
@@ -3695,7 +3937,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 99,
+   "n": 100,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -3710,7 +3952,7 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 80,
+   "n": 83,
    "how": "Google 新闻"
   },
   "NST": {
@@ -3720,17 +3962,17 @@
   },
   "星洲日报": {
    "ok": true,
-   "n": 33,
+   "n": 26,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 5,
+   "n": 4,
    "how": "Google 新闻"
   },
   "东方日报": {
    "ok": true,
-   "n": 1,
+   "n": 0,
    "how": "Google 新闻"
   },
   "中国报": {
