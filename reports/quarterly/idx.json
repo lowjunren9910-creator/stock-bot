@@ -2,10 +2,10 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-09",
- "generated_at": "2026-12-09 16:31 WIB",
- "tracked": 108,
- "universe_size": 109,
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10 16:31 WIB",
+ "tracked": 107,
+ "universe_size": 110,
  "new_today": [],
  "recent": [
   "MDKA.JK",
@@ -31,7 +31,6 @@
   "LIFE.JK",
   "MDIY.JK",
   "MLPT.JK",
-  "MORA.JK",
   "MTEL.JK",
   "MYOR.JK",
   "NISP.JK",
@@ -67,7 +66,8 @@
   "PGEO.JK",
   "PGUN.JK",
   "POWR.JK",
-  "SIDO.JK"
+  "SIDO.JK",
+  "SRTG.JK"
  ],
  "items": {
   "ADMR.JK": {
@@ -1271,56 +1271,6 @@
    ],
    "ticker": "MLPT.JK",
    "name": "Multipolar Technology",
-   "currency": "IDR",
-   "watch": false,
-   "found": null
-  },
-  "MORA.JK": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": null,
-   "revenue": 2220074760680.0,
-   "net": 194385997410.0,
-   "eps": null,
-   "rev_yoy": null,
-   "net_yoy": null,
-   "rev_qoq": 21.7,
-   "net_qoq": 5.9,
-   "net_margin": 8.8,
-   "net_margin_yoy": null,
-   "gross_margin": 61.2,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     933363687454.0,
-     1192189332808.0,
-     962605000000.0,
-     1824769452274.0,
-     2220074760680.0
-    ],
-    "net": [
-     66282963883.0,
-     212447207529.0,
-     128823000000.0,
-     183546496690.0,
-     194385997410.0
-    ]
-   },
-   "score": 1,
-   "verdict": "一般",
-   "icon": "😐",
-   "reasons": [
-    "营收按季 +21.7%",
-    "净利按季 +5.9%"
-   ],
-   "ticker": "MORA.JK",
-   "name": "Ekamas Mora Republik",
    "currency": "IDR",
    "watch": false,
    "found": null
@@ -5283,56 +5233,6 @@
    "watch": false,
    "found": null
   },
-  "BSIM.JK": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": null,
-   "revenue": 752427000000.0,
-   "net": 105415000000.0,
-   "eps": null,
-   "rev_yoy": null,
-   "net_yoy": null,
-   "rev_qoq": 14.6,
-   "net_qoq": 37.8,
-   "net_margin": 14.0,
-   "net_margin_yoy": null,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-06-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     754351000000.0,
-     838393000000.0,
-     605983000000.0,
-     656347000000.0,
-     752427000000.0
-    ],
-    "net": [
-     93654000000.0,
-     35547000000.0,
-     48141000000.0,
-     76471000000.0,
-     105415000000.0
-    ]
-   },
-   "score": 2,
-   "verdict": "稳健",
-   "icon": "👍",
-   "reasons": [
-    "营收按季 +14.6%",
-    "净利按季 +37.8%"
-   ],
-   "ticker": "BSIM.JK",
-   "name": "Bank Sinarmas",
-   "currency": "IDR",
-   "watch": false,
-   "found": null
-  },
   "MPRO.JK": {
    "period": "2026-09-30",
    "prev_period": "2026-06-30",
@@ -5480,6 +5380,57 @@
    ],
    "ticker": "PWON.JK",
    "name": "Pakuwon Jati",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "SUPA.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 546829000000.0,
+   "net": 117281000000.0,
+   "eps": null,
+   "rev_yoy": 29.9,
+   "net_yoy": 196.0,
+   "rev_qoq": 6.1,
+   "net_qoq": 12.3,
+   "net_margin": 21.4,
+   "net_margin_yoy": 9.4,
+   "gross_margin": null,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     420836000000.0,
+     497848000000.0,
+     518385000000.0,
+     515284000000.0,
+     546829000000.0
+    ],
+    "net": [
+     39618000000.0,
+     39558000000.0,
+     78190000000.0,
+     104418000000.0,
+     117281000000.0
+    ]
+   },
+   "score": 5,
+   "verdict": "亮眼",
+   "icon": "🌟",
+   "reasons": [
+    "营收按年 +29.9%",
+    "净利按年 +196.0%",
+    "净利率升到 21.4%（去年 9.4%）"
+   ],
+   "ticker": "SUPA.JK",
+   "name": "Super Bank Indonesia",
    "currency": "IDR",
    "watch": false,
    "found": null
