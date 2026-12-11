@@ -2,9 +2,9 @@
  "market": "bursa",
  "market_name": "🇲🇾 大马股市 Bursa",
  "currency": "MYR",
- "date": "2026-12-10",
- "generated_at": "2026-12-10 17:16 +08",
- "tracked": 261,
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11 17:16 +08",
+ "tracked": 262,
  "universe_size": 268,
  "new_today": [],
  "recent": [
@@ -13234,6 +13234,57 @@
    ],
    "ticker": "1724.KL",
    "name": "Paramon",
+   "currency": "MYR",
+   "watch": false,
+   "found": null
+  },
+  "0198.KL": {
+   "period": "2026-06-30",
+   "prev_period": "2026-03-31",
+   "yoy_period": "2025-06-30",
+   "revenue": 142482000.0,
+   "net": 13197000.0,
+   "eps": null,
+   "rev_yoy": -21.2,
+   "net_yoy": -39.3,
+   "rev_qoq": -15.7,
+   "net_qoq": -38.7,
+   "net_margin": 9.3,
+   "net_margin_yoy": 12.0,
+   "gross_margin": 16.7,
+   "trend": {
+    "periods": [
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30"
+    ],
+    "revenue": [
+     180856000.0,
+     221973000.0,
+     199249000.0,
+     168951000.0,
+     142482000.0
+    ],
+    "net": [
+     21745000.0,
+     14754000.0,
+     -2034000.0,
+     21539000.0,
+     13197000.0
+    ]
+   },
+   "score": -5,
+   "verdict": "疲弱",
+   "icon": "⚠️",
+   "reasons": [
+    "营收按年 -21.2%",
+    "净利按年 -39.3%",
+    "净利率降到 9.3%（去年 12.0%）"
+   ],
+   "ticker": "0198.KL",
+   "name": "Gdb",
    "currency": "MYR",
    "watch": false,
    "found": null
