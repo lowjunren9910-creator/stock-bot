@@ -2,9 +2,9 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-10",
- "generated_at": "2026-12-10 16:31 WIB",
- "tracked": 107,
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11 16:31 WIB",
+ "tracked": 108,
  "universe_size": 110,
  "new_today": [],
  "recent": [
@@ -5431,6 +5431,57 @@
    ],
    "ticker": "SUPA.JK",
    "name": "Super Bank Indonesia",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "SOHO.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 2913614000000.0,
+   "net": 185829000000.0,
+   "eps": null,
+   "rev_yoy": 5.7,
+   "net_yoy": 24.1,
+   "rev_qoq": 6.9,
+   "net_qoq": 1.5,
+   "net_margin": 6.4,
+   "net_margin_yoy": 5.4,
+   "gross_margin": 19.6,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     2755513000000.0,
+     2854681000000.0,
+     2635637000000.0,
+     2726781000000.0,
+     2913614000000.0
+    ],
+    "net": [
+     149733000000.0,
+     160228000000.0,
+     189858000000.0,
+     183064000000.0,
+     185829000000.0
+    ]
+   },
+   "score": 4,
+   "verdict": "亮眼",
+   "icon": "🌟",
+   "reasons": [
+    "营收按年 +5.7%",
+    "净利按年 +24.1%",
+    "净利率升到 6.4%（去年 5.4%）"
+   ],
+   "ticker": "SOHO.JK",
+   "name": "Soho Global Health",
    "currency": "IDR",
    "watch": false,
    "found": null
