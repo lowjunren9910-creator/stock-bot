@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 04:45 UTC",
+ "updated": "2026-12-11 22:25 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,392 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "a9fd7c3ce0722724",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "可能参与绿色能源项目"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "海外业务拓展提升长期收益"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "塔吉克斯坦邀请马来西亚在矿业和绿色能源领域投资",
+   "analysis": "塔吉克斯坦对外资开放矿业和绿色能源项目，可能为马来西亚企业提供海外投资机会，提升相关企业的收入与资产规模。",
+   "confidence": "低",
+   "articles": [
+    {
+     "title": "World : Tajikistan Invites Malaysian Investment In Mining, Green Energy Sectors",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2647020",
+     "published": "2026-12-11T22:24:48Z"
+    }
+   ],
+   "published": "2026-12-11T22:24:48Z",
+   "topic": "宏观",
+   "photo_key": "market",
+   "image": "https://images.unsplash.com/photo-1689732888407-310424e3a372?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "38943103c32decc7",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL",
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "燃料成本下降提升利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "油价波动性仍高，长期影响有限"
+     }
+    },
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "通胀下降降低潜在加息压力"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "银行基本面仍受宏观经济整体走向影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国众议院投票限制伊朗战争导致油价下跌",
+   "analysis": "油价大幅回落，降低了发电成本，提升电力公司利润率；同时油价下行对通胀压力减轻，间接利好银行业。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+     "published": "2026-12-11T22:01:44Z"
+    }
+   ],
+   "published": "2026-12-11T22:01:44Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "0f55e5f6c61cd548",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia股价自2026年起大幅下跌，跌破100美元并创52周新低",
+   "analysis": "多家媒体报道Nvidia股价自2026年初累计下跌逾30%，跌破历史高点约44%，甚至出现低于100美元的可能。市场情绪转向悲观，主要因为AI需求放缓、估值过高以及管理层动荡传闻。该情形对短期投资者构成明显风险。",
+   "short_term": {
+    "view": "利空",
+    "why": "预计在未来几天至几周内，股价仍将受负面情绪压制，可能继续下探至低点"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能在AI算力需求回暖或新产品发布后恢复增长，长期基本面仍具吸引力"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3V3dXQ4T3BWazRzbWhseFNvWTRuSGJmR1V4NmNLMjJCdjZaaUcyU2dra3ljT1BjcXNqNU9lM3RDdzhmeWJzTUFObkY5blZLa1FVWTFjZkdCUEhpUG9pQ2d3aXdudkhZbFZXSHo0WlU4U1hINjBDR25JWlpITXd5SnlXdDZ2Tko5U2wzNW5fRjBlcXpSTURwa3p2NGJaVGZSV0E1NQ?oc=5",
+     "published": "2026-12-11T22:00:02Z"
+    },
+    {
+     "title": "Nvidia's Absurd Valuation Is The Real Crime (NASDAQ:NVDA)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXNFWmUybThmdXY1T25JUFYzbXJnaU5VakNDdHpfUXNKLXJxWlVyWUtxdGpnR0tHeU1zNGc3MW9iSGFERVNsQVpCTjd2WVNJbzlxVm8yZFRFSjllVEZPZnlfaTBueVlBUktnMzRoNkpZTmxvcU9EVnRadHg0dEFoRC01VEU?oc=5",
+     "published": "2026-12-11T21:56:11Z"
+    },
+    {
+     "title": "McGuire disclosure shows Nvidia stock sale around time Huang fired",
+     "source": "cbs19news.com",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc3BMdGtUR0p6TDJXUV9tWlZUNURYWXphZGpnR2ZKcFR2X2dadVBLd3NRYXBaTEFpRTFUZWxSdV9vNUVWYkh1OGU2emViXzdEeXFVeXRYZ3dKX0UyZThLTVBZN0x5V0xWTjhDUnBsY1ZFdUk1dlpyUF9HeVJKdlpzR3M4MnVXbWhBcXFyWjVYb3ZGWjBZWUN0TGtiS1ZkcjdxR28wRFVrUEotY0tvT29qeElPWGx2RF9GMzNqWU5hRkhGa1JqcWYzbVlGUHM2X2VrdFJWb2EzLUhSb0tBOHdveA?oc=5",
+     "published": "2026-12-11T21:35:00Z"
+    },
+    {
+     "title": "Nvidia is giving newer hires extra stock after its shares plunged",
+     "source": "Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3I5dlpNWnp0bDZwdW9SekxSQlVhY1ZnejJfNk9rSUZFSkxoNmxGYW56cFpJYVYwbVFWcVFSS3NnOVlGR0FJbFpyUEZoZENmVlZuWEh6VV9PUmw3QnF2ZndZbGZCVWdESHBuU0RUQ3FVbG5xY2FicUVpQTZDQmZqMlFkNnFRMUV6bnFaMmtvaHFXMFRVNi0yUk1WUQ?oc=5",
+     "published": "2026-12-11T21:29:00Z"
+    },
+    {
+     "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UeHdYZDFGUHVhblVmR3hfNFFTQkx1STFfb1RzWFc1RzA5OXAySkhqQkJZQUhpUnY2RVZZMEZzT3dqWDRMTzJaUURiLWZVUUFXeEd6dThMaEM4aUg2YklKZWdIdmpqYThvQWc?oc=5",
+     "published": "2026-12-11T21:00:00Z"
+    },
+    {
+     "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmtESkFtdHJvQjd1Q2RWbk1sWFYxdkdlZ1pyR3JOOVdxZXkxUGlDd3I5OEhUZFZIZGhhWlJCWUtWZ0JSZE5mTDJCUldLTWJlQmJFY1Q1NzdlVmh2T0ltbXE1a2tBN1E0SWJfSk1PLTJWcmYwT2tEUTI4MWN1Y3RtZ1hDQzNFTHl2MnpYRnpkRDV3S2loZDZMVw?oc=5",
+     "published": "2026-12-11T20:37:01Z"
+    },
+    {
+     "title": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO.",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMEFwRW9vN2Q4aUItOFJ5RElBUm9zUFVyTDNzSFFhbUNNckhNbk84NDJrOUd0dFZZeF94SEJBdVh2MmY3SFBIakZNdkpfSFRnYVRTMUc2TDRfTk1vdzR3VHBxeUVzNkxUd2Y0aldVN2FRZW5VWGJ3cS1DTTNfYlRwcnVQMHNIcWpFbVZvVDBpbENmTTVISVNVNnRNTHBUT2xEVEhLQnJGSXBIdHVQQTlwZEloREZSMFZ4SGRYcFAxSlVaLTdycDcyaERndFdLZC1VajA5YnZBam9rQ0NjNnExNE1oUQ?oc=5",
+     "published": "2026-12-11T20:33:25Z"
+    },
+    {
+     "title": "What to Know as Nvidia Sends Dell Stock Plunging by Changing Its AI Server Model",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVUhYX2EyQUVDQVRzSlp5UGhXaldmcUhNMG5faUcxeVMyeUNYaHZUSlBqSExybVlyOUs5TFNna3ZsV0doYWRrR3hpelQzZGlVYW5memhXVHBqQ0dJYXFtQ2ZXbkxsbW9PdDRWcFczYk8tZjhsem9XcUFheHRHUTNDOEE1bGVDdWdpN0NiZjVNdEp0a1FvYk9NM1FyRWlnd2IwdDI1OFZiZHhTUUoyNTNIcHBoTXVXSFZ6QjBUdUw2SXlWQQ?oc=5",
+     "published": "2026-12-11T20:29:40Z"
+    },
+    {
+     "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZDJ0eUd4T0FkZTl1OGxBaUR2Z2x2NVMtcGZKNWk4YkdpYl91emNvbzBwWlphaXJyeHZVR0FYSzlDUG9PR1gwMmJXRk5FRjJfTEJ1Rk52UjItUk13UkY3WjNLMkVSWjd3WjJNal90ekxGVjlJaFZob2xEZC15aF9tOU5KNUktM3FyYzk3VXZyRktIX3JOS1JqWE9DX1NEdGdsU2tMRWdLUFlEU2JXY3NmMEFWMnBvVjJnUG5tVmNYZFh2b0NaOGxhbGhxOFdYblVGX1ZhckpDUXVEUzNq?oc=5",
+     "published": "2026-12-11T20:20:22Z"
+    },
+    {
+     "title": "AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3ZPNDZueVM1STk4VWZLUGJ3eHZmbV92SUVvbHYtb1R4VlhfVDlqZzFHSmVBNDR4eTZOZzJTVjBySlZQNzlsTHpKWGlPZFhjNnBiQlUwMkZJQnFNRjM3dkNlTEpRMG82MWdhRFlNejNRUzFPWGFaTi01eG1fdGlNQjRfOEpsMDBkSVlRVnhpVjItdXQzMTNIcFBqSzFXdklyUlc2Xy1BYlBNYWsxdlZZWndfc2JqNHJqZ3p2VGJlZ1NqcjF6R0NsU1lTZExjT1o3WWZldTZIRXNtMWF4NFBocVdJcWI4ZkwtLXVN?oc=5",
+     "published": "2026-12-11T20:09:00Z"
+    },
+    {
+     "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQlJzclVuQ21NRHFXYmdpZUhOOEY0ZWRzcXV6X2FnR1ZwV3A0aEV1bHNnOUNXZnJUQUxfUU5LM3luNXdVZmFKSEI2R01odXgtajVUdXpHRUtjMGtCV3I4cWMxcy1xZ0lrTVp5cXNWVTJfNVhFOWVWWEhrV3RzT0FzTWxPd1JaQmQwTlR1RV9JTXhUdDhLUldBNXplcDVlOTVjaHdHRV9mWVl1QkJYdE5oZ0NYajEtVUhaZEhpVlZZX0cxLVR5YXAtc0pJUkVvWlhCMXpUUkJTZUhfMUdqNDVwWm1pTk1vZTY3amNjc1BTMVpGbWJiZGFkREdPWEE5YWlucmNmUE14SQ?oc=5",
+     "published": "2026-12-11T20:03:10Z"
+    },
+    {
+     "title": "Nvidia stock falls more than 30% in 2026, turning $10,000 into about $6,750",
+     "source": "PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjZmaDBBR09UdC12d2JxR1RCZ2pJb3RKaEhCc2tOTVctUHRUelVnYnN3WHJETngtQWRyUnBMQlZWNWdYRmhkbURGZWdiNTd5WW14WDRXcHd1dUV6OHg0UnF1T3FtZ2RpaVNBT0ZmVEFpQ29FT0tIdlhxTUtGRWJqTkhfVkpadGhWOTN6X3RpMlN5dUxsZTdsMlpSbm8?oc=5",
+     "published": "2026-12-11T20:02:13Z"
+    }
+   ],
+   "published": "2026-12-11T22:00:02Z",
+   "price": {
+    "price": 127.53,
+    "chg_1d": 1.56,
+    "chg_1w": -8.13,
+    "chg_1m": -26.59
+   },
+   "topic": "行业动态",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "014821a8cb8a88d9",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "潜在关税提升成本"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "持续的技术限制抑制市场扩张"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美中AI竞争或引发新一轮贸易摩擦",
+   "analysis": "美中在人工智能芯片领域的竞争升级，可能导致双方加征关税或限制技术出口，对NVIDIA的供应链和出口前景构成不确定性。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027",
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmhXbGhYNzliNkFkSXdQWVZSNEp1UHNVa29IaWhaTXBTeUJmWDRoMjZGdU50c29mczhWM2xQLUxSdWV3bDh6aG9DZXRmSElJTURPTkZLQU1SUHI3TV9oYkZIM2pIY3Q1bjllRTNQTV9uWldMdnZuUXBULXlWZnVSYg?oc=5",
+     "published": "2026-12-11T21:37:00Z"
+    },
+    {
+     "title": "Morgan Stanley says brace for AI to reignite the US-China trade war",
+     "source": "Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
+     "published": "2026-12-11T20:50:00Z"
+    },
+    {
+     "title": "Trump Allies Lutnick, Bessent Feud Explained: Timeline and Nvidia Fallout",
+     "source": "Newsweek",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanBOWEoxVldVUzA4d3JTdGVyQUxScEphQmNVNHU3Z3VMbjdvbWFMQWhFMUE2TmVkeU1YMExSZ0lxbnBpWEFIN3o4b0llSFVZbDlvSUhVeHlZdmUtdUdHUjhFMWRjZ3c2cE1CRm9NRS10R092amdNQ3BQRTcwZU5VbW1LXzE1aC1VQWliYlpXSjRFb183c20wWFVkWVBpNmJPMGNN?oc=5",
+     "published": "2026-12-11T21:13:00Z"
+    }
+   ],
+   "published": "2026-12-11T21:37:00Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a6b6054559192f19",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口受限可能削减海外收入"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过本地化生产和替代渠道缓解影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国对量子冷却系统和芯片设计软件实施全球出口许可证",
+   "analysis": "美国对高端半导体及相关技术实施更严出口管制，可能限制NVIDIA在美国以外市场的AI芯片销售，增加合规成本。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US Orders Worldwide Export Licenses for Quantum Cooling Systems and Chip Design Software",
+     "source": "Startup Fortune",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUEZhbXFlbFpGMmNvV3ZoWGM5YjJWblNob3pEMkljTnBpYS1GVUpoYUVKLWhIdUFGSmFqMWtIYmhnd2NldUhGTTJQS2pOdVJIZ25pUU5wY3NFcWU1cFFCeHozbURNX2VQR0czTXo2a0NfMVlEb3VPWHpNaDFDZXc2bExRVUtkMlVaa3JVVlB5cWN0OHFMelJVeXJwR0ZwbVhnQ1lzSy0waVRINm5nUlMwbGdvTzJqYVk?oc=5",
+     "published": "2026-12-11T21:31:30Z"
+    },
+    {
+     "title": "New UK and EU Semiconductor and Computing Tech Export Controls: Five Steps for Businesses",
+     "source": "JD Supra",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lRTZDTTlQNGxsTVdQNGJiYUt2Z0dvLVI0LU1DZDkxMUpRV3JEeXBZN1Rxb3NmMTdRa0hfdTBUR3RkSVRhMFU2Z2dyTWlJSnZCeW5XcjlJSi0yZF85ZmpGM0NWUDRCS3VjU0x4UUppOFJ3aG54Sm5OYlFfN21fN3c?oc=5",
+     "published": "2026-12-11T20:26:15Z"
+    }
+   ],
+   "published": "2026-12-11T21:31:30Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "e1cfb48193ec4f90",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "贷款利率上升压缩息差"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "持续高利率抑制信贷需求"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美联储加息对消费者和企业成本的影响",
+   "analysis": "美联储上调基准利率，提高贷款成本，压缩银行净息差，同时抑制企业资本支出和消费需求。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet",
+     "source": "RochesterFirst",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFHc0V2T1FnMXN6eEhlOFBXM0JoR244UTdEeWRKVS1XN19UX1NQQ2NpZV9SZkR0TmVFTlUwMGpyaVNNZnZMSjAxQVhIZVdOdW5tcjQ3YVlER2w3ZWc4aFdDc2pMUGNnRjdFV2tEMUJMd2xQUTVOakYxeW1yc1RiWHpUS09GZnZzZTExcHhkYUUxM29LOVlVOUktaWZqMnh4QkNNb2YxSjdPRTBiZHY1WW9XWWE2cV9rZjlBRXVKQ3FvRi1Ic2JhODVXNFNUYTJSVzliMWZ3?oc=5",
+     "published": "2026-12-11T21:09:25Z"
+    }
+   ],
+   "published": "2026-12-11T21:09:25Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "14f12ec7a3cd2b73",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "马来亚银行股东EPF抛售股份，股价短期仍小幅上涨",
+   "analysis": "马来亚银行（Maybank）收到EPF在近期出售3900万股的消息，导致持股比例下降；与此同时，市场对该行的股价仍有需求，短期内股价上涨约1.7%。此举反映机构投资者对该行资本缓冲的担忧。",
+   "short_term": {
+    "view": "中性",
+    "why": "股价在消息发布后出现小幅上涨，但机构减持可能在未来几天至几周内对情绪产生压力"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "机构大额减持暗示对资本质量或盈利前景的担忧，长期可能影响股东信心和估值"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "EPF Continues To Reduce Stake In Maybank After Sizeable 39 Million Shares Disposed",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNXdPS1pNZ0xOSm1OV19xUXNVd0t1N3lrdXBTcnJZcmpaMXV2TkhKQi1WYzhaVkIyWkwxUXdBbmtpWHIwSjJTV3ZlZHJyZmJ1azRYZWZRWUZPT0NQUFdKYTFqdTl3enpjRTBvV0w4dUQxZEpJMjZ5a29jV2IyelMtNVc1RElYOFhVY21OWXUwZ3RXZFN0a0E3X3pjV2Z2dE1rUVM1WVZZWVU1a3Z5bWhDZFV1Z2NwVmZtdF9qZDhydUhLLWd6bnc?oc=5",
+     "published": "2026-12-11T10:36:57Z"
+    },
+    {
+     "title": "Stock Today: Maybank Climbs 1.72% Despite Concerns Over Weaker Capital Buffer",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0ZEWXR5OFB6bHRBWjN2Rjg4d3F2STBmbzZlUnRLVXNsTHBHX2ozZktoOHpseUtsVWJ0SjI4SWdBZTZSTjEyLWsyZWpQZzRKT18yTkN3Y1R4S1FqVzB5Uk5oaGhrNTk2ZWlSeVVaaWJpQ1RURzhYZVUxMnZVUjNMWTlUQzRKZ0RabnVYcGM0R2hWVmtrcDV0ek9xb1dWZXBrUFZSRlltdw?oc=5",
+     "published": "2026-12-09T23:06:11Z"
+    }
+   ],
+   "published": "2026-12-11T10:36:57Z",
+   "price": {
+    "price": 10.0,
+    "chg_1d": 0.0,
+    "chg_1w": -2.91,
+    "chg_1m": 0.91
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "id": "5100a239f6681ae2",
    "ticker": "NVDA",
@@ -423,45 +809,6 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "887b6f2675955590",
-   "ticker": "5347.KL",
-   "name": "Tenaga",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "电力需求上升，电网投资预计大幅增长",
-   "analysis": "马来西亚电力需求增长带动电网基础设施投资预期提升，TNB作为主要电网运营商将受益。",
-   "short_term": {
-    "view": "利好",
-    "why": "需求提升可能在数周内带动股价小幅上扬"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "长期资本支出将提升公司收入和现金流"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Permintaan elektrik meningkat, pelaburan grid tenaga dijangka melonjak",
-     "source": "Utusan Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzV1UUF1aFZzckZjSFNVY2g3SXBzSk9CUTJ3eThQeFZ4UHBFeFdCNHhoWlQzRDJPYnN0MnNwMEhWcU41R0ZlTnZjQndVUnpOVkU2Z0dUeUJod3FzaU1UVEE4dzhVWUI0QXNNclRFM3V0VjBSbE5nSlBoamhwcml3a0gycTV5eDFiTXhqZkxLVEVabTV3a19KdkgzU0pFQ2pERkk1Z1JMU2tibzlXMnEzU2xR?oc=5",
-     "published": "2026-12-10T22:59:00Z"
-    }
-   ],
-   "published": "2026-12-10T22:59:00Z",
-   "price": {
-    "price": 12.5,
-    "chg_1d": -1.11,
-    "chg_1w": -3.1,
-    "chg_1m": -2.34
-   },
-   "topic": "行业动态",
-   "img": null,
-   "sector": "Utilities",
-   "photo_key": "datacenter",
-   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
   },
   {
    "id": "7b238bc87931301b",
@@ -4387,7 +4734,7 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 17,
+   "n": 24,
    "how": "RSS"
   },
   "FMT": {
@@ -4402,7 +4749,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -4417,22 +4764,22 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 86,
+   "n": 84,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 91,
+   "n": 100,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 30,
+   "n": 28,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 3,
+   "n": 1,
    "how": "Google 新闻"
   },
   "东方日报": {
