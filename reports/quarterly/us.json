@@ -2,9 +2,9 @@
  "market": "us",
  "market_name": "🇺🇸 美股",
  "currency": "USD",
- "date": "2026-12-14",
- "generated_at": "2026-12-14 16:31 EST",
- "tracked": 171,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15 16:31 EST",
+ "tracked": 172,
  "universe_size": 177,
  "new_today": [],
  "recent": [
@@ -834,38 +834,38 @@
   },
   "DUK": {
    "period": "2026-09-30",
-   "prev_period": "2026-06-30",
+   "prev_period": "2026-03-31",
    "yoy_period": "2025-09-30",
    "revenue": 9104000000.0,
    "net": 1551000000.0,
    "eps": null,
    "rev_yoy": 6.6,
    "net_yoy": 10.2,
-   "rev_qoq": 19.9,
-   "net_qoq": 44.0,
+   "rev_qoq": -0.8,
+   "net_qoq": 1.0,
    "net_margin": 17.0,
    "net_margin_yoy": 16.5,
    "gross_margin": 53.6,
    "trend": {
     "periods": [
+     "2025-06-30",
      "2025-09-30",
      "2025-12-31",
      "2026-03-31",
-     "2026-06-30",
      "2026-09-30"
     ],
     "revenue": [
+     7508000000.0,
      8542000000.0,
      7938000000.0,
      9178000000.0,
-     7592000000.0,
      9104000000.0
     ],
     "net": [
+     971000000.0,
      1407000000.0,
      1169000000.0,
      1536000000.0,
-     1077000000.0,
      1551000000.0
     ]
    },
@@ -8757,6 +8757,57 @@
    ],
    "ticker": "BKNG",
    "name": "Booking Holdings Inc. Common St",
+   "currency": "USD",
+   "watch": false,
+   "found": null
+  },
+  "NEM": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 6363000000.0,
+   "net": 2475000000.0,
+   "eps": null,
+   "rev_yoy": 15.2,
+   "net_yoy": 35.1,
+   "rev_qoq": 4.0,
+   "net_qoq": 12.4,
+   "net_margin": 38.9,
+   "net_margin_yoy": 33.2,
+   "gross_margin": 56.4,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     5524000000.0,
+     6818000000.0,
+     7307000000.0,
+     6118000000.0,
+     6363000000.0
+    ],
+    "net": [
+     1832000000.0,
+     1301000000.0,
+     3262000000.0,
+     2202000000.0,
+     2475000000.0
+    ]
+   },
+   "score": 5,
+   "verdict": "亮眼",
+   "icon": "🌟",
+   "reasons": [
+    "营收按年 +15.2%",
+    "净利按年 +35.1%",
+    "净利率升到 38.9%（去年 33.2%）"
+   ],
+   "ticker": "NEM",
+   "name": "Newmont",
    "currency": "USD",
    "watch": false,
    "found": null
