@@ -2,9 +2,9 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-14",
- "generated_at": "2026-12-14 16:31 WIB",
- "tracked": 108,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15 16:31 WIB",
+ "tracked": 109,
  "universe_size": 110,
  "new_today": [],
  "recent": [
@@ -5482,6 +5482,56 @@
    ],
    "ticker": "SOHO.JK",
    "name": "Soho Global Health",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "DSNG.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": null,
+   "revenue": 2819568000000.0,
+   "net": 463561000000.0,
+   "eps": null,
+   "rev_yoy": null,
+   "net_yoy": null,
+   "rev_qoq": -17.2,
+   "net_qoq": -18.8,
+   "net_margin": 16.4,
+   "net_margin_yoy": null,
+   "gross_margin": 33.9,
+   "trend": {
+    "periods": [
+     "2025-06-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     3402046000000.0,
+     3369794000000.0,
+     2886350000000.0,
+     3403891000000.0,
+     2819568000000.0
+    ],
+    "net": [
+     547614000000.0,
+     523575000000.0,
+     430436000000.0,
+     571048000000.0,
+     463561000000.0
+    ]
+   },
+   "score": -2,
+   "verdict": "偏弱",
+   "icon": "👎",
+   "reasons": [
+    "营收按季 -17.2%",
+    "净利按季 -18.8%"
+   ],
+   "ticker": "DSNG.JK",
+   "name": "Dharma Satya Nusantara",
    "currency": "IDR",
    "watch": false,
    "found": null
