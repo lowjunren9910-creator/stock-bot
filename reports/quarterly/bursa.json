@@ -2,9 +2,9 @@
  "market": "bursa",
  "market_name": "🇲🇾 大马股市 Bursa",
  "currency": "MYR",
- "date": "2026-12-14",
- "generated_at": "2026-12-14 17:16 +08",
- "tracked": 262,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15 17:16 +08",
+ "tracked": 263,
  "universe_size": 268,
  "new_today": [],
  "recent": [
@@ -2513,13 +2513,13 @@
    "prev_period": "2026-03-31",
    "yoy_period": "2025-06-30",
    "revenue": 1052620000.0,
-   "net": 7679000.0,
+   "net": null,
    "eps": null,
    "rev_yoy": 10.3,
-   "net_yoy": -63.9,
+   "net_yoy": null,
    "rev_qoq": 12.9,
-   "net_qoq": -59.8,
-   "net_margin": 0.7,
+   "net_qoq": null,
+   "net_margin": null,
    "net_margin_yoy": 2.2,
    "gross_margin": 18.6,
    "trend": {
@@ -2542,16 +2542,14 @@
      26019000.0,
      37991000.0,
      19120000.0,
-     7679000.0
+     null
     ]
    },
-   "score": -1,
-   "verdict": "偏弱",
-   "icon": "👎",
+   "score": 2,
+   "verdict": "稳健",
+   "icon": "👍",
    "reasons": [
-    "营收按年 +10.3%",
-    "净利按年 -63.9%",
-    "净利率降到 0.7%（去年 2.2%）"
+    "营收按年 +10.3%"
    ],
    "ticker": "5273.KL",
    "name": "Chin Hin",
@@ -4041,7 +4039,7 @@
     "revenue": [
      null,
      null,
-     826542000.0,
+     null,
      821385000.0,
      672551000.0
     ],
@@ -13285,6 +13283,56 @@
    ],
    "ticker": "0198.KL",
    "name": "Gdb",
+   "currency": "MYR",
+   "watch": false,
+   "found": null
+  },
+  "0239.KL": {
+   "period": "2026-08-31",
+   "prev_period": "2026-05-31",
+   "yoy_period": null,
+   "revenue": 17769000.0,
+   "net": -2561000.0,
+   "eps": null,
+   "rev_yoy": null,
+   "net_yoy": null,
+   "rev_qoq": 13.2,
+   "net_qoq": null,
+   "net_margin": -14.4,
+   "net_margin_yoy": null,
+   "gross_margin": null,
+   "trend": {
+    "periods": [
+     "2025-05-31",
+     "2025-11-30",
+     "2026-02-28",
+     "2026-05-31",
+     "2026-08-31"
+    ],
+    "revenue": [
+     9043000.0,
+     15978000.0,
+     19709000.0,
+     15699000.0,
+     17769000.0
+    ],
+    "net": [
+     7000.0,
+     14000.0,
+     29000.0,
+     -1167000.0,
+     -2561000.0
+    ]
+   },
+   "score": -1,
+   "verdict": "亏损",
+   "icon": "🔻",
+   "reasons": [
+    "营收按季 +13.2%",
+    "这一季亏损"
+   ],
+   "ticker": "0239.KL",
+   "name": "Ecomate",
    "currency": "MYR",
    "watch": false,
    "found": null
