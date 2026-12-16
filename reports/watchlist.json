@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 15:46 UTC",
+ "updated": "2026-12-16 16:01 UTC",
  "stocks": [
   {
    "ticker": "1155.KL",
@@ -13,11 +13,11 @@
     "rsi_below": 30
    },
    "triggered": [],
-   "price": 9.85,
-   "change_pct": -0.71,
-   "rsi": 36.2,
-   "date": "2026-12-16",
-   "chg_1m": -1.2,
+   "price": 9.92,
+   "change_pct": -0.1,
+   "rsi": 39.5,
+   "date": "2026-12-15",
+   "chg_1m": -0.6,
    "high_6m": 11.38,
    "low_6m": 9.78
   },
@@ -31,11 +31,11 @@
     "change_pct": 4
    },
    "triggered": [],
-   "price": 12.18,
-   "change_pct": -0.98,
-   "rsi": 28.0,
-   "date": "2026-12-16",
-   "chg_1m": -3.18,
+   "price": 12.3,
+   "change_pct": -0.97,
+   "rsi": 30.9,
+   "date": "2026-12-15",
+   "chg_1m": -3.45,
    "high_6m": 14.8,
    "low_6m": 12.08
   },
@@ -47,13 +47,13 @@
    "market": "bursa",
    "alerts": {},
    "triggered": [],
-   "price": 8.12,
-   "change_pct": 0.12,
-   "rsi": 30.9,
-   "date": "2026-12-16",
-   "chg_1m": -5.58,
+   "price": 8.11,
+   "change_pct": -3.45,
+   "rsi": 30.5,
+   "date": "2026-12-15",
+   "chg_1m": -6.35,
    "high_6m": 10.28,
-   "low_6m": 7.98
+   "low_6m": 8.11
   },
   {
    "ticker": "NVDA",
@@ -65,11 +65,11 @@
     "change_pct": 6
    },
    "triggered": [],
-   "price": 119.86,
-   "change_pct": 0.54,
-   "rsi": 30.0,
+   "price": 119.495,
+   "change_pct": 0.23,
+   "rsi": 29.7,
    "date": "2026-12-16",
-   "chg_1m": -23.24,
+   "chg_1m": -23.47,
    "high_6m": 243.37,
    "low_6m": 119.11
   }
