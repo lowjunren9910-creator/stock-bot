@@ -92,14 +92,14 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.3,
-    "first_close": 1.29,
-    "first_day_pct": 19.4,
-    "first_open_pct": 20.4,
+    "first_open": 1.15,
+    "first_close": 1.18,
+    "first_day_pct": 9.3,
+    "first_open_pct": 6.5,
     "last": 1.29,
     "since_ipo_pct": 19.4,
-    "high": 1.31,
-    "days": 1,
+    "high": 1.34,
+    "days": 12,
     "as_of": "2026-12-16"
    }
   },
@@ -121,8 +121,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），MyDCD在ACE市场发行价为0.56林吉特，共发行335百万新股，目标募集约RM187.6百万，受到投资者热捧，超额认购约36倍。但上市首日股价跌至发行价下方约8至14%，显示二级市场需求不及预期，估值合理性存疑，需关注其后续表现和潜在风险。",
-    "date": "2026-12-10",
+    "summary": "根据新闻（未读招股书），MyDCD 以每股 0.56 令吉发行 335 万股新股，目标募集资金 1.876 亿令吉，受到市场超额认购 36.46 倍的热烈响应，显示行业前景被看好。估值缺乏公开 PE 数据，需关注上市后股价表现和维护收入能否持续增长。最大疑问在于公司能否把项目收入转化为长期稳定的现金流。",
+    "date": "2026-12-17",
     "file": "analysis/mydcd.json",
     "basis": "news"
    },
@@ -322,12 +322,12 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "analysis": {
-    "level": "强",
-    "avg": 5.0,
-    "summary": "根据新闻（未读招股书），EMPG在ACE市场以每股0.28令吉定价，募集约3405万令吉用于门店扩张。募集规模与公司规模匹配，但缺乏公开的财务数据和估值依据，导致对估值是否合理存疑。最大疑问在于未披露业绩和股本结构，投资者需谨慎。",
-    "date": "2026-12-10",
+    "level": null,
+    "avg": null,
+    "summary": "根据新闻（未读招股书），EMPG 以 0.28 马币定价募集约 34.05 百万马币用于零售扩张，属于 ACE 市场上市。公司拥有多品牌组合和线上线下渠道，估值因缺乏财务数据难以评估是否合理，主要疑问在于扩张执行能力及未来盈利水平。",
+    "date": "2026-12-17",
     "file": "analysis/empg.json",
     "basis": "news"
    },
@@ -423,7 +423,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -572,13 +572,13 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.56,
+    "first_open": 0.0,
     "first_close": 0.58,
     "first_day_pct": 7.4,
-    "first_open_pct": 3.7,
+    "first_open_pct": -100.0,
     "last": 0.58,
     "since_ipo_pct": 7.4,
-    "high": 0.58,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-16"
    }
@@ -754,5 +754,5 @@
    "updated": "2026-12-16"
   }
  },
- "updated": "2026-12-16 14:51 UTC"
+ "updated": "2026-12-16 22:47 UTC"
 }

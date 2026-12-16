@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:51 UTC",
+ "updated": "2026-12-16 22:46 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,301 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "13efdfe7a1b1d009",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "监管调查与出口限制可能短期削弱营收"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过技术迭代与其他市场补偿长期影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国针对AI芯片出口与监管加紧，对NVIDIA形成压力",
+   "analysis": "美国政府对AI芯片向中国的出口设限并启动对NVIDIA的反垄断调查，可能导致公司出口受阻、合规成本上升，并抑制其在中国市场的需求。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5",
+     "published": "2026-12-16T21:30:46Z"
+    },
+    {
+     "title": "Trump’s China Chip Export Plans Clash with Congressional Concerns",
+     "source": "National Review",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzZjBraElHMGgtTWNUZ1pHcG1qV3NlUWRkTkdxZFFTSkI2cDlYTTVJWDYzYTFyb3FUdlJRY0FQY0pnZklIVUZtUUQ3T1hpQVl4NnBiNXdlZFZrd2lySkJOT3BLYjVVUjJMUnZ1bg?oc=5",
+     "published": "2026-12-16T22:06:24Z"
+    },
+    {
+     "title": "Trump and Xi Discuss US AI Chip Exports to China",
+     "source": "KarloBag.eu",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3Fyd3ZzRWpna1liOWttam5EVE1GOFVRMWdqMThUZFc1TlpwZVUtRXY5MzhWbG5aLTBxb3kzOUpjSDd4ZXQxMTNsS2x0T3RBaVcxYmRXaW11LUQ1a3NGeTFJNlRSZ0Z1YzZyRDJSa2Z0bWp1QU1pMmp1bDQtTlJ6WndaRkJHeUhGS1hucWdhTkNYb3RqeGFzQ1EzMjl0dnZiZm5Ga1hlQ3ZaSjRxSy1VdUxPRDRVc3BHTGhrbHBR?oc=5",
+     "published": "2026-12-16T21:22:23Z"
+    }
+   ],
+   "published": "2026-12-16T22:06:24Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "8146b96738c43222",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "新电厂项目将带来订单与收益增长"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "提升发电组合多元化，增强长期盈利能力"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "EcoWorld 与 TNB 合作建设 CCGT 电厂",
+   "analysis": "EcoWorld 与马来西亚国家电力公司（TNB）达成燃气联合循环电站合作协议，提升TNB发电容量，利好其电力业务收入。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "EcoWorld in TNB CCGT power plant partnership",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODhPZzVFMHFaRmluZjg0d2lZWm5sd294ZGc4NFpycnhMTkdxTDF4WjI3cmJ3czh2RG52UkphTXB0NEl4NEt6Ul9pY0tfZFVfLWdEVHZSM19iWjRVT0lHMlA2NnVLVXA0eE16TVhKVDJIdW14dl9uUk1Qcl9rc2FhNkpyeThZVTB4ellYazV2UGRJWFRmOWpRaXAwSzFTTHZ2dWlFWExSbmo?oc=5",
+     "published": "2026-12-16T22:04:56Z"
+    }
+   ],
+   "published": "2026-12-16T22:04:56Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "a46ab5c0aff15149",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "北京扩大对华芯片出口，助推NVIDIA股价上涨",
+   "analysis": "中国官方透露将放宽对美国芯片的出口限制，直接利好NVIDIA的AI算力需求；短期内市场情绪积极，股价出现回升。",
+   "short_term": {
+    "view": "利好",
+    "why": "预计未来几天至几周内因出口利好带动股价小幅上扬"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的出口放宽将提升数据中心业务收入，长期业绩有望改善"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5",
+     "published": "2026-12-16T22:00:36Z"
+    }
+   ],
+   "published": "2026-12-16T22:00:36Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "1e468495b1422f51",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "NVIDIA本季度业绩创历史最差",
+   "analysis": "公司披露本季度收入和利润大幅下滑，创历史最差记录；说明AI需求放缓或成本压力上升，投资者情绪受挫。",
+   "short_term": {
+    "view": "利空",
+    "why": "预计短期内股价继续承压，因业绩不及预期导致抛售"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能快速调整业务结构，长期影响可有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBfUWpXSjAyVlV2b3p0eTFfT0xmZDZmUzdwWXVfS1dkZE1QNm1YbnF5c1VBdUM4dGd0OEdDc1g2TnJISkNWcXlfT0ZJWWRWT1pGNnFtR0t5VVByT2xPaUNlMEF2TTdISlhGeWVIS1lfNE9hTUdQd0QySWFBbWZtU2FsWWd1RTA5Sl96SEVVOEI4S0hobU9GNk5B?oc=5",
+     "published": "2026-12-16T21:39:01Z"
+    }
+   ],
+   "published": "2026-12-16T21:39:01Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "3e801e8097931803",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "CEO相关负面消息与AI泡沫警告",
+   "analysis": "媒体报道NVIDIA CEO近期言论引发争议，同时分析师警告AI行业可能出现大幅回调；短期情绪偏向悲观。",
+   "short_term": {
+    "view": "利空",
+    "why": "负面舆论将在未来几天至几周内压制股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "管理层若能稳住团队并兑现技术路线，长期影响可被消化"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Stock Faces Latest Ugly CEO Revelations",
+     "source": "Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5",
+     "published": "2026-12-16T21:17:00Z"
+    },
+    {
+     "title": "Why Dan Niles Just Issued a Stark Warning on Nvidia Stock and a Potential AI Collapse",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHhRSFh4bXlmYWh4Zm1zUk9GTHB0aFBSTDUwb1BjVjJLWWdGVFRLRk5YQ0RXMUhUWEZUUG5ONGlGSzV2aldBZHdHZnc0TzhOLVdzNFplZmloUklGemxiVEZJR2tvWkU4RExHUlB3SVhJUFFoMWpoZ0MxYWFpMzExbG96czVmeks3aXJrSS0yeDFwVXhyMVFxenY4c1F4VkxMSFZkT1VNUjZyd1lDMkJjSTl1OGVUZEl1R1Qxb1pIVDUwaGx1VzQ3Yw?oc=5",
+     "published": "2026-12-16T21:31:15Z"
+    }
+   ],
+   "published": "2026-12-16T21:31:15Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "29fc1fa194fc131e",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "拟议芯片安全法或影响NVIDIA业务",
+   "analysis": "美国议会讨论《芯片安全法》，可能对出口和供应链合规提出更高要求；对公司短期业务构成不确定性。",
+   "short_term": {
+    "view": "中性",
+    "why": "政策未明确出台，短期波动有限"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若法规通过，合规成本上升可能削弱利润率"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "What Would Happen to Nvidia Stock If the Proposed Chip Security Act Passes",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1VzeE0zd0JEVTVzbFl5TW1UTllNZ0t2Q2E3blluc2g2bXlQenFtWlAzR3NvUkdscEFtNERvZVJ2a0NudGRVNXh3WktEZURsMkpKZW1Sd3NYM21kTTJ4WlBHLVFGQzA1bU1fcEtqdTJCbWNwX0lYQ092b2JPWjE4NEh2VVZZUklaOUh4Y1huMERfOWJWSVowRmNvOWZpMEI2SktfSC1jWUptNXJSTkdxTTJTZGFvOEhyb0E?oc=5",
+     "published": "2026-12-16T21:11:19Z"
+    }
+   ],
+   "published": "2026-12-16T21:11:19Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "72ca35beeaade94f",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "迈克尔·伯里调仓NVDA，从卖空转为长期看涨",
+   "analysis": "著名投资人迈克尔·伯里将之前的NVDA看跌仓位换成长期看涨的期权，表明他仍对公司长期前景持乐观态度；短期股价已因消息上扬。",
+   "short_term": {
+    "view": "利好",
+    "why": "消息公布后股价在当天上涨约4%，短期可继续受益"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若伯里持久看好，可能吸引机构资金长期持有"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbFRweTZHQkY4WkxGY2NGVmVSZEp2amVBZ1d3ZnRaTlpkYXIyNEZxa3FsQWRMcTV3TWVmMURGY3hNb1NSdF83RlZZZC1qUGxnQzBiLVBjN2Z5eUZUUThMcmxMTFRCMlpPLTN5N0F2ejM0Q2lhbFdhbzI0SlVQbFZkWi1QZmdETTYxa0pVc1c2ZDM5SWxTNGVNNGF0S2pDV1VVVVp1MGs3a2dFeWFGbVUtcUF4Mk9BNzdHRVd3NTF4dnBkYXpHN09ZTnNUQkwzdVRvb3VBdFdKZVVTVG8xTC0zdDZiczctOFBLaXVINU5nWm5maXVMcFVPbThadVZGOUtPTWF1aTZJRUdOc1hXRC1DUV8wOUR4YlZ1WnFYYV9nYzlkQkdyeEVyMFdqNUhzN0tWWGgxNU5jZlE1Nkw4TWpmcnVn?oc=5",
+     "published": "2026-12-16T20:57:05Z"
+    }
+   ],
+   "published": "2026-12-16T20:57:05Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "0025ff9639850059",
@@ -5786,7 +6081,7 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 78,
+   "n": 82,
    "how": "Google 新闻"
   },
   "NST": {
@@ -5795,8 +6090,9 @@
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": true,
-   "n": 31,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=en-MY&g",
    "how": "Google 新闻"
   },
   "南洋商报": {

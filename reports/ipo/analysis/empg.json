@@ -1,5 +1,5 @@
 {
- "name": "Empg Group Berhad",
+ "name": "EMPG Group Berhad",
  "market": "ACE",
  "ipo_price": 0.28,
  "enlarged_shares_m": null,
@@ -12,9 +12,9 @@
  "fy": [],
  "proceeds": [
   {
-   "use": "用于零售门店扩张和品牌推广",
+   "use": "零售扩张",
    "rm_m": 34.05,
-   "pct": 100,
+   "pct": null,
    "growth": true
   }
  ],
@@ -24,12 +24,22 @@
  "application_open": null,
  "application_close": null,
  "listing_date": null,
- "business_zh": "EMPG是一家服装零售企业，经营Pierre Cardin、Hummer等品牌，面向马来西亚本地消费者，通过线下门店和线上渠道销售服装。",
- "model_zh": "通过品牌授权和自有店铺销售服装获取利润。",
- "strengths_zh": [],
- "risks_zh": [],
+ "business_zh": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，通过线下门店和线上渠道销售服装。",
+ "model_zh": "通过自有门店及电子商务平台向终端消费者直接销售品牌服装。",
+ "strengths_zh": [
+  "拥有国际及本土知名服装品牌组合",
+  "线上线下渠道并行，覆盖广泛客户群",
+  "在马来西亚本地市场有深厚渠道网络",
+  "募集资金专用于零售网络扩张，具备增长潜力"
+ ],
+ "risks_zh": [
+  "服装行业竞争激烈，品牌替代风险高",
+  "消费支出波动可能影响销售业绩",
+  "扩张计划执行能否如期完成存在不确定性",
+  "对少数品牌的依赖度较高，品牌表现波动影响业绩"
+ ],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），EMPG在ACE市场以每股0.28令吉定价，募集约3405万令吉用于门店扩张。募集规模与公司规模匹配，但缺乏公开的财务数据和估值依据，导致对估值是否合理存疑。最大疑问在于未披露业绩和股本结构，投资者需谨慎。",
+ "summary_zh": "根据新闻（未读招股书），EMPG 以 0.28 马币定价募集约 34.05 百万马币用于零售扩张，属于 ACE 市场上市。公司拥有多品牌组合和线上线下渠道，估值因缺乏财务数据难以评估是否合理，主要疑问在于扩张执行能力及未来盈利水平。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -52,8 +62,8 @@
    },
    {
     "name": "募资用在扩张的比例",
-    "score": 5,
-    "value": "100%"
+    "score": null,
+    "value": "—"
    },
    {
     "name": "旧股东套现比例（越低越好）",
@@ -61,13 +71,13 @@
     "value": "—"
    }
   ],
-  "avg": 5.0,
-  "level": "强",
+  "avg": null,
+  "level": null,
   "pe": null,
   "pat_cagr": null,
   "margin": null,
-  "growth_pct": 100.0,
+  "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-10"
+ "analyzed": "2026-12-17"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:51 UTC",
+ "updated": "2026-12-16 22:46 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 78,
+   "n": 82,
    "how": "Google 新闻"
   },
   "NST": {
@@ -42,8 +42,9 @@
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": true,
-   "n": 31,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=en-MY&g",
    "how": "Google 新闻"
   },
   "南洋商报": {

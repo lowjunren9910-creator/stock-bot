@@ -1,5 +1,5 @@
 {
- "name": "MyDCD Berhad",
+ "name": "Mydcd Berhad",
  "market": "ACE",
  "ipo_price": 0.56,
  "enlarged_shares_m": null,
@@ -9,7 +9,7 @@
  "proceeds_rm_m": 187.6,
  "pe": null,
  "pe_basis": null,
- "fy": null,
+ "fy": [],
  "proceeds": [],
  "dividend_policy": null,
  "major_shareholders": null,
@@ -17,12 +17,22 @@
  "application_open": null,
  "application_close": null,
  "listing_date": null,
- "business_zh": "MyDCD是一家工程服务公司，专注于为数据中心及其配套基础设施提供设计、施工和维护服务，客户包括大型企业和政府机构。",
- "model_zh": null,
- "strengths_zh": [],
- "risks_zh": [],
+ "business_zh": "MyDCD 是一家工程服务公司，主要为数据中心及相关基础设施提供设计、施工与维护服务，客户包括大型企业和政府机构。",
+ "model_zh": "通过承接数据中心项目的设计、建造及后期维护来获取费用收入。",
+ "strengths_zh": [
+  "专注数据中心高速增长的细分市场",
+  "获得 TA Securities 作为保荐承销商",
+  "IPO 超额认购 36.46 倍显示市场需求强劲",
+  "已有 1 季度净利润 2,570 万令吉的业绩表现"
+ ],
+ "risks_zh": [
+  "项目完成后维护收入能否持续增长存在不确定性",
+  "高度依赖少数大客户和政府项目",
+  "工程项目周期长，现金流波动风险",
+  "上市后股价跌破发行价，可能导致投资者信心受挫"
+ ],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），MyDCD在ACE市场发行价为0.56林吉特，共发行335百万新股，目标募集约RM187.6百万，受到投资者热捧，超额认购约36倍。但上市首日股价跌至发行价下方约8至14%，显示二级市场需求不及预期，估值合理性存疑，需关注其后续表现和潜在风险。",
+ "summary_zh": "根据新闻（未读招股书），MyDCD 以每股 0.56 令吉发行 335 万股新股，目标募集资金 1.876 亿令吉，受到市场超额认购 36.46 倍的热烈响应，显示行业前景被看好。估值缺乏公开 PE 数据，需关注上市后股价表现和维护收入能否持续增长。最大疑问在于公司能否把项目收入转化为长期稳定的现金流。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -62,5 +72,5 @@
   "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-10"
+ "analyzed": "2026-12-17"
 }
