@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 03:12 UTC",
+ "updated": "2026-12-16 14:51 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,253 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "0025ff9639850059",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL",
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "电力需求增加提升营收"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "需投入可再生能源建设，成本上升抵消需求增幅"
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利好",
+      "why": "数据中心能效提升降低运营成本，提升AI算力需求"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续的能效要求推动高性能芯片需求增长"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "马来西亚能源部要求数据中心提升能效并实现30%可再生能源",
+   "analysis": "马来西亚政府强制数据中心达到PUE标准并使用30%可再生能源，将提升电力需求和对清洁能源的采购。对电力供应商Tenaga Nasional构成需求增长，亦可能推高其绿色电力成本；对依赖数据中心的AI芯片厂商NVIDIA来说，若能效提升降低运营成本，需求可能受益。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Business : Data Centres Required To Meet PUE, 30 Pct Renewable Energy Targets - MITI",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2648966",
+     "published": "2026-12-16T14:51:26Z"
+    },
+    {
+     "title": "Miti: Data centres must meet power usage effectiveness requirement, 30% renewable energy targets",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wdGszLWtfSm1Fd1NSRWd5Vzg4dncyam9TLU0xMEo5TkRlUHBTRUFNVnA0RmtVV21IZDFWOVp6Q3BQRG5yTUFPczhMQ1BpYTRj?oc=5",
+     "published": "2026-12-16T13:57:09Z"
+    },
+    {
+     "title": "Data centres must meet energy efficiency, renewable energy targets – Miti",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXo1aEw5cllySEVZanB2dy12YjdyMUNWbGNmWXpvdUQyV080ZkRnVU9HMWlEQm9iQXhmZVV3cURtMF9pUXZ5cW9jeDEyaGoxY1R1MzZsYjFfbDdtRUJ2UVVIVFZ5VHVwTGtlUVI4SUtRTHZ2Q0FXMFgxeUU4eWM3NDJoV2lDUVV6OVJ6WFlUX2tfU1dlQVBBU3pNREZKc1J0Z29BaEhsa3ZXS3lWZmhwU3N1UlQ1RkF5aEtvZV85TzdSX0FS0gHKAUFVX3lxTE81aFFwMDhwbWd0Yktzc1FDS21GME1wTTBlbUd0eHlIeXRieHVoOEhjcW81SVZwbFZIQVUxdmx0ZzluNGV4MG01SEhNdUp3TjBvT19RbzZMZ1RoY0w2NkVubFpHc0tvMURFdGZLRk51dXpCaDVKa1JoVGNCUXo4V1ZuRWhVeXFLUkR6UmEwTGlieG1hcHRBNzc2UU1yRzJETFpObDNUTFBtYk8wWnBIcGVyU2RhbHBCcllaVzV3V28zTlVfcGtBbHRkVUE?oc=5",
+     "published": "2026-12-16T13:56:10Z"
+    }
+   ],
+   "published": "2026-12-16T14:51:26Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "ea035cc95053fddf",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "NVIDIA 因高管危机与业绩下滑遭多方负面冲击",
+   "analysis": "多篇媒体报道了NVIDIA 股价大幅回落、估值大幅压缩以及CEO黄仁勋涉及个人危机的负面新闻，导致市场信心受挫。该系列事件直接解释了公司股价本周下跌近8%和月度跌幅逾20%。",
+   "short_term": {
+    "view": "利空",
+    "why": "负面舆情和业绩下跌在未来几天至几周内可能继续压制股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能稳住核心AI业务并恢复管理层形象，长期基本面仍具吸引力"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Barron's drops Nvidia Buy call: 'I'd like to see Jensen go'",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/barrons-drops-nvidia-buy-call-id-like-to-see-jensen-go-143115335.html",
+     "published": "2026-12-16T14:31:15Z"
+    },
+    {
+     "title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html",
+     "published": "2026-12-16T13:52:40Z"
+    },
+    {
+     "title": "Jensen Huang Couldn't Save Nvidia's Stock in 2026. Here's What Could in 2027.",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHV3VlV4aUlDanFVRW5aeDFFS3lKc3hKdFlTNVI5NnNINjFibEtudUd0eTYtaDdpMXBZcGUzUnlSVkM3TWJ1Z190dEZtc05kNElUWjdPNExaVHBxVVNObWI0aVhJU1ZHcjhqaE5KR0x0dWRYYVRueC1YNW5WVXJidFVCbW1aSV80TzFWVzNmVGVsTFdkcGRvaUUzZ090ZDdSWXJJUzB0bWYtMFVuWW90RkV0djM2ZXNBZUE?oc=5",
+     "published": "2026-12-16T14:15:02Z"
+    },
+    {
+     "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHRUVVpEUGJhS0RiX09DVXJYWVJzUUQ0M0ZqS0RHYnhJSktsV1d0bmtvOXBRaElPSUZKT3V6UzZ1NjFEbEl6c3BxNUZGX1U3ZjRlc3JjSjgxakNqSUhkU3Z6dTZVbjFnTmIta0NNYngxNG1ZMzc4LUg2OFFEczVtVVV3bkpNRTVUTENQNXpZTS1HUXlD?oc=5",
+     "published": "2026-12-16T14:14:53Z"
+    },
+    {
+     "title": "Nvidia Stock Now Trades at Just 8.3 Times Forward Earnings",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzN5cG01WmhXZVlINzJvR1ZUck14Uy1pN2ZHcGZDeU80d0J4UV9IbW51WjJZd3ZFZklWTWtSM1RVWktzLXNKVUU4bzA4X1Q5OFVOelBoeXFxc2JUaDNvMEtpalN5eFlDRUM0bkw0dUM3a0tYeTJQczlTbmhoeHV1RHJ6eTZPSnpNNXhMQ2JvTzRJNDRvcnFrQXZqNF9udkdsT1JmMg?oc=5",
+     "published": "2026-12-16T14:07:00Z"
+    },
+    {
+     "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year?",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5",
+     "published": "2026-12-16T14:05:00Z"
+    },
+    {
+     "title": "Nvidia shares fall erases nearly $3T in market cap amid scandal | Daily Sabah",
+     "source": "Daily Sabah",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ljV3dXeUdUajRGOVl2dnBINFFNdnlfZFJBQUttTTc2VjdTd2tkMXNiUjZacjNiMDdhUUhRUHZ0cktEcjc3MnBITkpuUjF3aWFrTERPWTJIRFVSeXdaRl9iVndtM3NSaVZkZk5odFctUl9VZlZPc3FIZDltS2lodUtPaWNCd1ZIcGNILVVtMElUTTI5UWZYcTI4dm5UcjI5TXp6aWV30gGrAUFVX3lxTE5IYU4xTVl2TFBrUGs3Vk9FVE5nN19sdEYxLV9OaUZmSTZEUk5PM0o4bFpUZzQ3d1FZeU9rQ3c4cVE4WWdEVnQtZ0ZMVUtfVm16b2t5SzBFSFllVFJKSFRFVmphYmI3czNlR3BnUFFoVzZ6Y2VkdnJkRnprSnRQemwtMGtaOVJHeWQ4aDNjZlcwSnh0d0RMVnZhZTM5eGNGbWQtRVZqNXhEMDhQYw?oc=5",
+     "published": "2026-12-16T14:04:00Z"
+    },
+    {
+     "title": "Nvidia stock (NVDA) falls more than 50% from October peak, hits lowest close since May 2025. What to watch",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN3pXUEtMSjBYMFRWQ0tnY0ViN1dfekJfYk9mdnRWdUZPeGZ3Q2dNall2M0VnUW14YWlFUW5RbWhCZDJ6UTJ5a1YxNlhXa2xzLXRoMTE1dVBPX2M3RWViUXRUSmtGN1VvYnJxRzF3U0FCTHJBWUN1dTlWbkREV2ZtZ0lHR2o1dVJySnJ2dklpOVprRmFsemRGSEQyZDlRTzFySHg2N2Mxa2JQSkZ5QkRmN2Y3elZQR2dhUzVIWVREN0t6djRJei1yMnUyUWRReUVsZGloZkMwdVgzWHdOX0s3Z1pnc3UxeWs1cVk5cldKdjM1NGQwZGJRMkFrZGRadVZPTldNMjJtaUt5ZGk5ZlFGZWRJUlFCdUlSQVBFVzVFR0J1R3hYNWM4RXBDQWhqNjFhWmfSAbcCQVVfeXFMUDlaM0JiQnJqUlVxWXR5UnNJVVBrTGFQbl8wcGZKOFBRN0lJS1R6MDBlRFJXUjdiaGdoSGthMGpTLXRzblR3SVZONXpYd0NwNmJBUWlhTjJUZWpPS3JOU2tEU0NTZmdJWkEzUncwU052NXJ0aEZYV0xPQS1iQzVCTGFiWkhfZndZbDdaNldHSVlDYXhIMjZwdFdld2MxX1h4ODhnam81b09PUnU2ajFjNTNkSUE2aFJmNjAxMWpucFJHNVRadU1nbGNvOWtzcGF3S3hYYkNwOEJqckk4WXRBNlBNODVFcVVuRjA3aW5yWEdOalcyUkQ4c0R0OFlnOXlLTE4yRHZpd2F4bV9fSWpmZUEwanNNa2JOZFBCX3B5S0dzeElxc0NGbU1wdFYzVUZZYnJ5Sk5xNlU?oc=5",
+     "published": "2026-12-16T13:28:50Z"
+    }
+   ],
+   "published": "2026-12-16T14:31:15Z",
+   "price": {
+    "price": 122.295,
+    "chg_1d": 2.58,
+    "chg_1w": -7.92,
+    "chg_1m": -21.68
+   },
+   "topic": "管理层|业绩",
+   "img": "https://s.yimg.com/lo/mysterio/api/24b1f7052a5d3043b000d79e8a6983e796928eb63f946a8f2609185fb7b24b6c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F830-al-root_4715.jpeg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/24b1f7052a5d3043b000d79e8a6983e796928eb63f946a8f2609185fb7b24b6c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F830-al-root_4715.jpeg"
+  },
+  {
+   "type": "macro",
+   "id": "88b288a68e7b0bcc",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利好",
+      "why": "市场预期提升，股价短期上扬"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "进入中国大市场，营收规模扩大"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国可能放宽对华芯片出口限制，提升NVDA市场预期",
+   "analysis": "美国官员暗示将允许向中国出口更多芯片，直接提升NVDA在中国的销售前景，短期内股价受益，长期则可能带来更高的营收增长。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "AMD adds over $52 billion in market value on reports Trump may allow chip exports to China",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CTE1weEpHcU5NNjdkN1lXQ0xzbU91TXJxb2VRazNDY093LWNUZXg3TXlIVlNwSVY2YTd4aFl1eDFKUUhFdGhtbDR3RGxlMVcyUzVMaHVfRmcxUHY5V1hNMU41djZaeGRqZ1dpS2tkcTJFSGJIT2c?oc=5",
+     "published": "2026-12-16T14:18:47Z"
+    },
+    {
+     "title": "Trump Told Xi That The U.S. is Willing to Export More Chips to China, Beijing News Agency Claims",
+     "source": "International Business Times",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93NDhXOUkxLUZTU2hteHE2RFM1Nk0wbVk4NHBTdUQ2X3oxSWl4UzY3YWk3WGZDVzhyQ1g3ZjRTMUVWRXFDTUk5Q3NhWVo3Z0ZaVEFnREVwSG9YMXAyQmZNR3hNYkRSbWwzM3lMOGswZFhsSUQyWVdkUA?oc=5",
+     "published": "2026-12-16T14:00:55Z"
+    },
+    {
+     "title": "Senate Expands Scrutiny of Lutnick Over Nvidia Chip Exports",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ybjJMbWJZZU5YRjdjWGVUdFZIeWdxcWNmLTVWYkxtVzVsTWwxaHFpN09OSUVzNm1vLVVDdlNxcUpJU0c5ZDA5LTYwUktiT1dmbGswSXFha25xNm12Zy1MNmZuRWR2X0tFbWVPSjFn?oc=5",
+     "published": "2026-12-16T13:46:18Z"
+    }
+   ],
+   "published": "2026-12-16T14:18:47Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "017a5f6e3aa4a678",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "资金流入提振贷款需求"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "利率下降压缩净息差"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美联储可能在2027年降息，市场关注通胀走势",
+   "analysis": "美联储降息预期会压低全球利率水平，提升新兴市场资金流入，对马来西亚银行业产生正面流动性效应，同时降低借贷成本。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
+     "published": "2026-12-16T14:12:49Z"
+    },
+    {
+     "title": "Fed's Bowman says closely watching inflation for clues for next rate move",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
+     "published": "2026-12-16T14:04:47Z"
+    }
+   ],
+   "published": "2026-12-16T14:12:49Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "id": "2adb8cae049a86e1",
    "ticker": "NVDA",
@@ -5509,7 +5756,7 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 19,
+   "n": 31,
    "how": "RSS"
   },
   "FMT": {
@@ -5539,7 +5786,7 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 83,
+   "n": 78,
    "how": "Google 新闻"
   },
   "NST": {
@@ -5549,7 +5796,7 @@
   },
   "星洲日报": {
    "ok": true,
-   "n": 30,
+   "n": 31,
    "how": "Google 新闻"
   },
   "南洋商报": {

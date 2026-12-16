@@ -1,0 +1,66 @@
+{
+ "name": "Rentak Segar",
+ "market": "ACE",
+ "ipo_price": null,
+ "enlarged_shares_m": null,
+ "market_cap_rm_m": null,
+ "public_issue_m": null,
+ "offer_for_sale_m": null,
+ "proceeds_rm_m": 287,
+ "pe": null,
+ "pe_basis": null,
+ "fy": [],
+ "proceeds": [],
+ "dividend_policy": null,
+ "major_shareholders": null,
+ "moratorium": null,
+ "application_open": null,
+ "application_close": null,
+ "listing_date": null,
+ "business_zh": null,
+ "model_zh": null,
+ "strengths_zh": [],
+ "risks_zh": [],
+ "red_flags_zh": [],
+ "summary_zh": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，已公布募集订单簿金额为 RM287 百万。但公开资料未透露发行价、发行股数、募集资金用途及其他关键财务数据，导致对估值合理性和资金使用方向存在较大不确定性。",
+ "basis": "news",
+ "basis_zh": "新闻（没有找到招股书）",
+ "source": "Google 新闻",
+ "score": {
+  "items": [
+   {
+    "name": "估值（本益比）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "盈利成长（年复合）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "净利率（最新一年）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "募资用在扩张的比例",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "旧股东套现比例（越低越好）",
+    "score": null,
+    "value": "—"
+   }
+  ],
+  "avg": null,
+  "level": null,
+  "pe": null,
+  "pat_cagr": null,
+  "margin": null,
+  "growth_pct": null,
+  "ofs_pct": null
+ },
+ "analyzed": "2026-12-16"
+}
