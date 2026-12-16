@@ -18,8 +18,8 @@
    "analysis": {
     "level": "强",
     "avg": 5.0,
-    "summary": "根据新闻（未读招股书），Yes Group 以每股0.18马币、总发行1.378亿股在ACE 市场上市，筹得约RM16.54百万，市值约RM24.8百万。公司定位为旅行社，资金主要用于欧洲尤其是英国市场的扩张，估值相对保守，但最大疑问在于跨境扩张的执行风险及旅游业的宏观波动。",
-    "date": "2026-12-09",
+    "summary": "根据新闻（未读招股书），Yes Group 以 0.18 令吉每股发行 137.8 百万股，募集资金约 16.54 亿元人民币，市值约 24.8 亿元人民币。公司定位为旅游代理，依托佣金模式，强调区域扩张、英国市场及新增培训和第二家园服务，估值看似合理，但对旅游需求的高度依赖和宏观经济风险仍需关注。",
+    "date": "2026-12-16",
     "file": "analysis/yes-management.json",
     "basis": "news"
    },
@@ -52,8 +52,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 通过 0.91 RM 的发行价筹集 2.1 亿 RM，估值约 5 亿 RM，提供相对高收益。其最大的疑问在于未来租金增长是否能够维持高收益率，以及对利率变动的敏感度。",
-    "date": "2026-12-09",
+    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 是马来西亚迄今最大规模的 REIT IPO，目标融资额 RM2.1 亿，定价 0.91 令吉，市值约 RM5 亿。估值以租金收益为支撑，整体估值相对合理，但对租金收入的依赖以及利率波动是主要不确定因素。",
+    "date": "2026-12-16",
     "file": "analysis/ioipg-malaysia-real-estate-investment-trust.json",
     "basis": "news"
    },
@@ -92,15 +92,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.28,
-    "first_close": 1.32,
-    "first_day_pct": 22.2,
-    "first_open_pct": 18.5,
-    "last": 1.32,
-    "since_ipo_pct": 22.2,
-    "high": 1.34,
+    "first_open": 1.3,
+    "first_close": 1.31,
+    "first_day_pct": 21.3,
+    "first_open_pct": 20.4,
+    "last": 1.31,
+    "since_ipo_pct": 21.3,
+    "high": 1.31,
     "days": 1,
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
    }
   },
   "mydcd": {
@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.27,
-    "since_ipo_pct": -3.6,
+    "last": 0.275,
+    "since_ipo_pct": -1.8,
     "high": 0.28,
-    "days": 5,
-    "as_of": "2026-12-15"
+    "days": 6,
+    "as_of": "2026-12-16"
    }
   },
   "empg": {
@@ -322,7 +322,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -423,7 +423,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -471,6 +471,42 @@
    "stage": "已上市",
    "articles": [
     {
+     "title": "Stock Today: KK Mart Holds Above IPO Price, Gains 0.9% In Early Trade",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkkzN0hGZ2Y5UFd3RFFHWWQ2QlBzNVpRTW03bmJWQlN1cm52Q3ZlT3hQQWJuLUx4NkppVVVXSy1KNkduU0xNUlpTT0xKTzRobHVWa1BhMFFoQnRPWW1tVURBWUhWdEk2clgtRmdud2NpaEd3U01rV2htTXZ2bFlVcWZXS0xEOE1hbHVUTy15LVdSN1g2TjFONEJSQ25yX2tBUjJtUWRqcHJaSGhsWEFTcQ?oc=5",
+     "published": "2026-12-16T02:24:02Z"
+    },
+    {
+     "title": "KK Mart makes debut on Bursa Malaysia, focuses on next stage of growth post-listing",
+     "source": "The Sun Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaENwQ05wVXh5ZUd2SjlsTnNDT2tjZEVLMTNfUUVYTm9iWGVkSFRjSVlsZ3pHVy1qaXdBUi1pVVQtNS1oSDZ1VlBER3NlVTdOMUppQUNzVFlHUUYzVGwtUkhMaFJDLWdlNTZMWFhqZ3VyZGI1NnowbmxiVng1UmVXYUxoaHkzeE9zQXFWUjBLWHVFMkRQaXRaOWcySjFGSlM2X0JPVGZYckxjRDFVRUg4?oc=5",
+     "published": "2026-12-15T15:51:52Z"
+    },
+    {
+     "title": "KK Mart makes firm debut as founders, PE investor reap bulk of IPO proceeds",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW4zUkliNE1zQVM5VF9aMUNrRDN4V2F6RktWSzhJekxxdTVQWk9UOFRucF82a1dGY1dVejRTTlI4M2s0VnQ5LVBRYlFwLWVwSUdqLW1DaHNMTGI3NHloc3hYVk9iRnNYZHJKSEJfVnB4b3JUalgwQ0JfbXJIb0dITmFCS1I5eDZHT2tPV3FaeHpHY0ZKZnhONlpveWtGbUdZU1kyclk3MFlWaXhzcnNudUxtc2x5aXRPT0E?oc=5",
+     "published": "2026-12-15T14:15:00Z"
+    },
+    {
+     "title": "KK Mart Founder Sells 542 Million Shares Under IPO Offer For Sale, Retains 73% Stake",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLXhTWnBLMFhLaldMVHBfcWxSVXZHcV92d0NUMDlhak1TZTBCZTRXRFNfRC04eUsySS02NGRFMHFHZC11QXlaRjRsZ0RYV3pXTXVaZHExMW9LLUFqcHBVMHktRXJpLWFBcWtEWlFReHFURTg2YmY1cnktblJJV3ZtWlJrUkZ3TzBmb1ZrZF9FQmc5RWhDaVZ3aEZfaDJNQVNUTTlyTjZ2ZnMxV3N3M2Nfa09zMC0xalZsQ09feUo0NE9KbWlVX0E?oc=5",
+     "published": "2026-12-15T11:26:28Z"
+    },
+    {
+     "title": "KK Mart makes strong Bursa debut",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTBNT0pMU25OQlMtOWZNeFZQRDBPLThQU1E3TlJkOHlVQWRCZjhPZENDekd2TmJua2ZuQ2dXNWROd2hRUjhwNFA5MExvelFXaEt0ZzBLbmpBbk8zZ2VEQjJ6VVVMNi15c3huN3U1ZVRZcEJVenFSTXZrWWNCQnR4Y3Y4UlBVc0ZKal9idDkySTZlbGZk0gGaAUFVX3lxTFBKcER3Rnpla1pjcXFoT0hHbW5PdVBZalFNcVZPeGV2UVM5MlM4QnN0UlNGMndrRVhsOVFxczJRal9UMEFOSkpjV3dPRUtFUkdfYXo3d2xjc0xySE5QUW5ERFphMUp1VFhQTndmZmtOSzlseDUtNEpKSjM2Q2ZDbTBlMEtMemVIeTFLalFFMjZ6ZGdpTGRZS3kyYnc?oc=5",
+     "published": "2026-12-15T10:48:47Z"
+    },
+    {
+     "title": "KK Mart Shares Climb 4.72% On Bursa Debut, Turnover Tops 232 Million",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmxOOTNDT1FMOWtEOXBpUDZ4MjVfZjA2bmI0MXNjdVZMQkNpV1BOaU1HeWVMX3paM0VmZk1JV291ZzMxaXB1SFlzUjdoOFh5M180UnYybzgxbjlTdmxaU2syMnV5RFBUNThrVWg0Q3V0aWotdjZFV3JkekJiMjhXZDR5WmVmUXpPRGxBLXV3QmtUS2h6NHVERnV3RUVGanpDY3VlYTd5bXZTQ0gtdF9oTA?oc=5",
+     "published": "2026-12-15T09:14:25Z"
+    },
+    {
      "title": "KK Mart debuts at 54 sen on Main Market",
      "source": "The Star",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWFNrRmpNM0V5ZTctRHNvT0l2ODNkTE1ubGhwdDJyZ0VSYnRDV1pCVEw2WjZRT1lTeEpFRVkwWnRHRjJFQjJnVnN6ZWNBb21nclVYN3FWYjlEdkNMZGhVMnQ2NlB6WlA4cTdBdXU4T2lTVVg1R2ZDMUFoWUp3NjZFZU9DWmV3MjlXNW50TTdZZjRVLUVNMWt0MHhQY2JxWGxmcFE?oc=5",
@@ -505,42 +541,6 @@
      "source": "Moomoo",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONE1Bc3dIU0Zwdk81OF9OaFpyd0dhY0ZYMzlOUDZHM1dma004S1R1OXM1ZE5vM2lyNFVpNDN5TE5KNXFNbW41TEh3THZKSmZ5OWs2ZXdpQTVKd3Z0Z05WQ2xBTjJpc1phWDdUbG9ldGNNNVhIOENqRUNTWmx4eF9PZmpDdnZwbkh6OXFyYngteGI1LXJx?oc=5",
      "published": "2026-12-07T00:44:37Z"
-    },
-    {
-     "title": "KK Mart’s IPO oversubscribed 11.33 times, retail price reduced by 2 sen",
-     "source": "The Sun Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcW9oN0Q4YWp4cTFEZkROMkc3Qm44YnRSaUxxdGhsTzhmZmU3YlpFTEhWak5VaTB5aWYzSzlQM3V1N0M5Uy14ZVV3cnZ5M1pHdW01YTNaTi1qTGtRTGVBeG5QUXMtMUEtUE11dXBpc3E3UzlpOGdnaDhVVTVuaG0zRDA1OURkb0M0TTh1ZUFpRWE3eDJQanJ2WGxyNERWUQ?oc=5",
-     "published": "2026-12-06T09:50:13Z"
-    },
-    {
-     "title": "Is KK Mart IPO Worth Subscribing? Here's 8 Things You Need To Know About The Chain Store",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUFfeklseThpN3V2c3pkQlpHbHM3NnBlY0FOQ0hxN2ZRNE9VV2JxMnVRcmh1blVBVmVFc3VGZFRkS3lTbGVzQXlkem5ZU2hTbEZTT0dvd0toYnRxblhTWHFFWWpncmlQaFlYY19SRTFsNmx5ejhLSFU3VE1ycUFMVEZiUlpsZk1jQ0JWZ3Y5clF0dFJGU2xIMzU5akIzWWprZmxwLWlWaGxLTmFoTExaSXJOWURjLXd2N2hjM2FNX05VVjJTZWhMMnY4cw?oc=5",
-     "published": "2026-12-06T04:04:01Z"
-    },
-    {
-     "title": "KK Mart Scraps Over-Allotment Option, No Share Price Stabilisation Following IPO",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2RJUmhGNXoxYWZVcGNQdllabUZGVERWaWVmS1p0Z0ZnTVp6UHJlUXF3dlV4R25hME1lcy1xczFsWmpWdjQ2YzZERzFKNllPVWhxVnlQdFZQZkQ3ODBCbzB3cWgyMC0xLWprbG1aZUg4S3pMZG5FWmJYZi1VQXhUOHFra09oc1dFWXZ5cUtkWjUwVVM2WXliY3VEMnFXWUhjdlhnbzJybmtNcmJRM3VvMUtrNUhDcFA4b3hvTGZXOTE?oc=5",
-     "published": "2026-12-07T09:42:31Z"
-    },
-    {
-     "title": "KK Mart Prices IPO At RM0.53 Sen, Values Company At RM1.86 Billion",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHRHUi11MjlYbzQtRnRlMXdKX1NreGpLUG5hc2FiNkQ5ZzJRcnJZbndxd2Y1X1Y1WTRUOVR6UzN2YnRpOXUwNTJlcEdELVlETVZZMTRYWm1CUmhPVnhESTVYQWR2bjc5THFqY2szdldxSm5hVXZ4SlpkRF9FQ0x5c0wybndHLVVnLXBlS0FQRFlselRXRlFEUTF6LUg0d1ZaRkNoYzJ2SUI5b0dMRFNV?oc=5",
-     "published": "2026-12-04T10:20:09Z"
-    },
-    {
-     "title": "KK Mart's $0.53-a-share IPO draws 11.33-fold oversubscription ahead of Bursa Malaysia debut",
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yTFlLSXBQaVlUOEpETlFweFFKam14MzR5TXBoMGZ0VWx2MnpnSWdvMGJnZlhCd3A1RjVtdi1MZk8tdmd0YzBFbTMxY3JEM3lZRkFTUEN6dl9EaWJyVkRZS29QY2RnWkdfNFZDbGFKeTk1aUNtRmc?oc=5",
-     "published": "2026-12-04T14:05:00Z"
-    },
-    {
-     "title": "KK Mart’s public IPO tranche 11.33 times oversubscribed, final price set at 53 sen",
-     "source": "The Malaysian Reserve",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2dpTlFydGVxSUhFMlB6SzVDVVBYNS1QaHpUS19fNUlsX2x3RmZOclpVVkpQdHFQUXdfUjVLb29KRmxsLTZQNlRhQ0hSM1J2cmY4cXlMUmE1S1p3YjV6dlYtZ014YkxIZTBOZDA3TkZIa3V1eHYtWFhfWV9lVU1EZmtTRnl6V1BRZU1Wb1pObnFoYjhseDY4RVBtOGNNMkt4UlhEaTN3QXFYeks2ODF6MlN6SzYyMERLdndTVVNfcGNUQQ?oc=5",
-     "published": "2026-12-04T12:04:25Z"
     }
    ],
    "history": [
@@ -555,7 +555,7 @@
    ],
    "ipo_price": 0.54,
    "oversub_times": 11.33,
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -572,15 +572,15 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 0.565,
-    "first_day_pct": 4.6,
-    "first_open_pct": -100.0,
-    "last": 0.565,
-    "since_ipo_pct": 4.6,
+    "first_open": 0.56,
+    "first_close": 0.56,
+    "first_day_pct": 3.7,
+    "first_open_pct": 3.7,
+    "last": 0.56,
+    "since_ipo_pct": 3.7,
     "high": 0.57,
     "days": 1,
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
    }
   },
   "mmis": {
@@ -676,6 +676,24 @@
    "stage": "计划中",
    "articles": [
     {
+     "title": "Rentak Segar sets sights on ACE Market listing",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazhEM3I4VFVra1RUbHhyM2N2NEVmUUJmdno5dmRBMHp5c1dlN1U0MVh2YzhzbGRzbVVLYkJ3X281ZFJQTG85b1BBZ1RpTTZtMnJOc2xKYzl5cWw1RFdWQnNILWVfQzdnOXFtdVRnN19PdU5MRThmdEdXSS0tOEx3NXlscXNObHJObWxDSHYyeVM3dDhVWHE4TFRnWU1Namt5b0FXZURjeFQ5STQ?oc=5",
+     "published": "2026-12-15T21:02:50Z"
+    },
+    {
+     "title": "Rentak Segar plans ACE Market listing",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFRTTnlnUi0xeF9iZTJjcXNfaWVPZ2ctYkgwenppTmVfanRhM2ZTQXU1czZaSlJYd3pra2FnYUhTYUlBN2N0OVo4YjJQd2ZhOGVyaFdmX2trRDdqMy1admV4ZURoRXVwbHYwcjRaZWwtcXh4MGttY2lHbmlESUpfcHNQSjhvSWd1TUNsWUJkTGg?oc=5",
+     "published": "2026-12-15T10:44:59Z"
+    },
+    {
+     "title": "Utilities Engineering Firm Rentak Segar Eyes ACE Market Listing Next Year",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFFLbXMxV1lBMUhVX3Y5UGpZeFJLenZleldLeWMzYXpFX2JlTWRCbnY3b3BTbjZsZXpmeDJVbnh3UXhBcTM1alJtQ0V6OVk1c3ZYN3RZLUxtaFJCb3dqSzlxZzhiS1VZODlvY1hXeWlFRV9PejVlR0FMNmFYX3BDb3hndUt0NTVNWTlrZ0VHQjNjM012UVZYREl6TnUwenJBOVMyNUhQbi12MWttUjFlQ290MDZHMjh4OUE?oc=5",
+     "published": "2026-12-15T09:04:46Z"
+    },
+    {
      "title": "Rentak Segar targets ACE Market listing to fund expansion",
      "source": "Traders Union",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHZsa1VqRld2bDdpSFFrQ2hnd2FWRjZUNEtXdXVpY2IwUW0tUVJwTHdYMnFhNHh0OVE1VkxMYU90NWZza1NpZXBMcXRLRGJ2UFpqZGZ2cWx3eXlGSzhYRGlCc2dIVGI1YndnbzZzQkNiODRQcl8yU2hJTk5OVjVLR1JKbHlqbjU0Zk5rWmxOV3g5Ui0xdEE?oc=5",
@@ -690,7 +708,7 @@
    ],
    "history": [],
    "market": "ACE",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   "pharm-d-health": {
    "name": "Pharm-D Health",
@@ -707,8 +725,8 @@
    ],
    "history": [],
    "market": "Main",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   }
  },
- "updated": "2026-12-15 07:04 UTC"
+ "updated": "2026-12-16 03:13 UTC"
 }

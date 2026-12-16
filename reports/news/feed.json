@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 07:04 UTC",
+ "updated": "2026-12-16 03:12 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,435 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "2adb8cae049a86e1",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "多条媒体报道NVIDIA高管个人丑闻导致股价跌至19‑20个月低点",
+   "analysis": "近期多家媒体披露NVIDIA CEO Jensen Huang涉及更多婚外情，导致投资者情绪恶化，股价在一天内跌至19‑20个月低点。此类负面新闻在短期内会加剧抛售压力。",
+   "short_term": {
+    "view": "利空",
+    "why": "预计在未来几天至几周内，股价将继续受负面情绪影响，出现进一步下跌"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司业务基本面未受实质冲击，长期仍有AI和数据中心增长支撑"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Dow Jones Futures: Techs Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
+     "published": "2026-12-16T03:03:45Z"
+    },
+    {
+     "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXFWWDI1QVR6ejZCVHlkNlBvaVZZNHJORHpsZ3JTYkx2dHlnaXJnTXFienliUFJFS3lwcElpbTRlcncwQ1dkRUxjLU5qVTNxOGxFYnM3eWx3dVZLaEhCT3ZyZTlCanh1RDNpSTJybTBaSlNpUVdBZFZDajB1M190WkJCMUFfeGRsakd3dDFCTzNJSjJaT3puZlR2aFIwbWx6eklFV2M4M3lqR3R3WGpOWnFQcWIwMVd0MGxGODQ4WQ?oc=5",
+     "published": "2026-12-16T02:42:11Z"
+    },
+    {
+     "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNkhaUG02ZTZpdjlvNkxXR2wtNktCZjNDQnlVLUF3b0poczIzZGw0MzR0aDcxY1BBRjhYRUxaMmRIZlBNN2c1a2xLYmUxSDBXNkxDR1Zwb2xPcm91clN2RFlBa2M2NFNDMTlpVFJnd1d4ZHdRYzZZNi1lZmhSdE03YjI4d3VFZThranhXZUJFNDdFWl9UenZSSzcxb3lpYXpqQUJfSUt2SmpQdzBtbE9ya0g2dS0tOHRwTTdmSjU1RVpWTnJvbDNRbDR1ZGVOODNZLUpUTHNSRWpSMXJXVTJ3aDZRLTZXWENrMXpjaDJFRjN2Tml6YVlJdEFhckY4NVdtS21jejNfVEpQZ2s3TUJ0eF9LMmw5UERmX05wbHk0ckFrVUJlcDV0Z0hvNkdkNHM?oc=5",
+     "published": "2026-12-16T02:20:48Z"
+    },
+    {
+     "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5",
+     "published": "2026-12-16T02:15:00Z"
+    },
+    {
+     "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNci05UHRCamttYmRDTkE0eWh4c1NVbmpBZGdEMllNMXRFMlJsel9zSG9ZNEVjcHd6V3NrTWRZQzdYSG45TmYzQmU3WnRCV2dkNy1OYmtoWk85YkhVUGd0MWtqR2U0bk85bERFc3p2OFpaSlVEVVhETm9tVnJtZnJ2UHpvemhvTTE4bk1Wdm5hZzM?oc=5",
+     "published": "2026-12-16T02:13:00Z"
+    },
+    {
+     "title": "Nvidia boss Jensen Huang admits having more affairs - as shares fall further",
+     "source": "Sky News",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3FhUnhvV1FQdUlORnRFSjRUeS1pZUxYV3A3eFVoLXU0bnpvOHZsenRrb1g0OUQ4T1hkZ3BycWdqcHJyd09wdlUyTU9rU0ZZd21KVGRVSGgxdjBHMkpGS0lMMjJmX3JHTnVldlQ3bHFJRzlWLW4tRjJ3ZTBVYndNMFl4MVJRQ0l6dmxCUUFRSk1JdHpTZGFSV1RDNjBoUW9QLTBVLXJRX29sdXo5aUJN?oc=5",
+     "published": "2026-12-16T02:10:16Z"
+    },
+    {
+     "title": "Trump Says Had To Back Nvidia CEO Jensen Huang To Avoid Financial Crisis",
+     "source": "NDTV",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMm5vNkptV2pfQi1IUkhKOGM4SjYzN2s0MkNzQVBENGstdVBJUWoxYVpHVlpMVkhURFV4UjN2cEJ4YkNZTjdxNWRmMlpFWmlhUmpFSl9qRmsxMGhZSEROdmFRdXFQbV8xY21lVFBpOC0wbEFFSXM0QjJWRmJsa0FKZzcxNUlfcHJiQkNPX0p5dEY3OTdaSDR0ZGxrczkzTDhwN1RkV3FlS2N0N3FtVl84cmNGQdIBuwFBVV95cUxOOTRabGE2dUJiRm1jS1hGMzVaMWJ2SGg5NGZESTJzUG83ZEVUMjdYMlhZX0hOUndyTkNTRUR5aDlrTzlZSXEydkx1SkU4WVB2akZYOXFYNUpDamduNll4VFVsbVdBRzJNbV91MEhIMERnRFJrX0lGV1BSa1dVX0FNVm5JdV9uVktDNWNTWEctT1VtU25ndnRSM0dmSVlzcnZBOUh2LUVSMUlkM1JRLTNnaXhramtKNTdseWQ4?oc=5",
+     "published": "2026-12-16T02:03:37Z"
+    }
+   ],
+   "published": "2026-12-16T03:03:45Z",
+   "price": {
+    "price": 123.62,
+    "chg_1d": -3.07,
+    "chg_1w": -5.54,
+    "chg_1m": -25.62
+   },
+   "topic": "管理层",
+   "img": "https://s.yimg.com/lo/mysterio/api/32cf53b9710547719dc64b1f47f6541c2d72f552fb206081993d734174ec1256/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2Fe021fa6a414b6a59cbdfb82e808e0ca7.jpg_up.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/32cf53b9710547719dc64b1f47f6541c2d72f552fb206081993d734174ec1256/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2Fe021fa6a414b6a59cbdfb82e808e0ca7.jpg_up.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "6ec6f38736ab7337",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "电力设备进口成本上升压缩资本支出预算"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可转向其他供应来源或本土化生产"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "美国对印度电气机械和医药产品征收17%关税",
+   "analysis": "美国提高关税将影响全球电气机械供应链，提升相关设备进口成本，间接影响马来西亚电力公司采购成本。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "17% US tariff to help India gain market share in electrical machinery, pharma: SBI Research",
+     "source": "ANI News",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGh5RlVIS25sMUl6X21qTy04Rmdlc3NtQzdGbndzaDBPU1F4alY5UVhqTDQ4Q0ViVEpEd3I4T3VFa3B1X3c0cXBHU1hxOGtBcFdmS2w3ak43bUlKd1FfN2I3SGlxbnRoSzFoSjBwa0xiZUdwQ1ZqODBvdjBtM3diR3BMS08wQkd0OTU1Uk1NR2RIVmRhMkRTRzhOV0pxcktMLXctem02SjFpeUxLdDlOdDBSNmlpeXFsYVFhMGw3WUF5UkRPUWQ0T216Mi1rV2pUandIcWt1TQ?oc=5",
+     "published": "2026-12-16T02:51:00Z"
+    }
+   ],
+   "published": "2026-12-16T02:51:00Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "b34d65667f885d90",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "利率上升提升银行融资成本，压缩净息差"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "若利率维持高位，银行可通过利差提升收益"
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "高利率抑制科技股估值，导致股价回调"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "AI需求长期仍强劲，利率波动对业绩影响有限"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "AI焦虑与高利率导致亚洲股市大跌",
+   "analysis": "美联储维持高利率并暗示利率进一步上行，提升融资成本并压制风险资产需求，导致亚洲股市大幅回调。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "AI Jitters And Higher-For-Longer Rates Send Asian Stocks Tumbling",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/16/ai-jitters-and-higher-for-longer-rates-send-asian-stocks-tumbling/?utm_source=rss&utm_medium=rss&utm_campaign=ai-jitters-and-higher-for-longer-rates-send-asian-stocks-tumbling",
+     "published": "2026-12-16T02:47:18Z"
+    }
+   ],
+   "published": "2026-12-16T02:47:18Z",
+   "topic": "宏观",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "827ddd706f2878b2",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "资本外流导致本币贬值和融资成本上升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期看本币调整有利于出口型银行业务"
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "美元走强使其在非美元市场的产品价格竞争力下降"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司在全球布局，可通过对冲管理汇率风险"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美元坚挺，市场预期更多加息",
+   "analysis": "美元走强并伴随市场预期美联储继续加息，提升美元计价资产收益率，压低新兴市场资本流入。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Dollar holds ground as traders brace for more rate rises",
+     "source": "KELO-AM",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd3BUMWFNMXJiRjB0OFplNUQtaVdHTHpLb2gxN3lNYXBEMHMxZVNCU3IzeWdENHFVUng4Ymd4VS04bXJSY1RRVDRHa3g5Y29Za3JWRnJsSHlBTzR6ZXZRMS14VXZQaFB4M1VZN2pWYVNnVl9zaHNVTkxpeHhrTGRSWF9ZRERDVnBPV2VrTndR?oc=5",
+     "published": "2026-12-16T02:41:50Z"
+    }
+   ],
+   "published": "2026-12-16T02:41:50Z",
+   "topic": "宏观",
+   "photo_key": "finance",
+   "image": "https://images.unsplash.com/photo-1574218732130-6b19257fd9db?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "45a967ffb956c311",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "燃料成本下降提升利润率"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "低油价趋势若持续，可提升电力公司的长期盈利"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "油价跌至四个月低位，布伦特跌至83美元",
+   "analysis": "原油价格回落显著降低发电企业的燃料成本，对电力成本结构产生正面影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Oil Prices Hit Four-Month Low as Brent Drops to $83",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHdRVjdodDVrYUxwQURxOU85U1JBSXZFZkhxdE5vOXgxRy1BdmcwRTVSb05La2xvQ1JVZmJxcG9OLVYybHM5NnJGNW9MT1FKQ2VVRkFXNzJtYlI4d0VKWVVYbzRxRTdVMFZnVkRQNU1NWE5wYkp4VEZhT2ZueVhlNHVtMDE?oc=5",
+     "published": "2026-12-16T02:24:00Z"
+    }
+   ],
+   "published": "2026-12-16T02:24:00Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a09bc8de77b5a67c",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口管制可能限制其在马来西亚市场的产品交付"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "若管制长期存在，可能削弱公司在东南亚的增长潜力"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美国对东南亚的电脑出口激增后面临最新限制，马来西亚居首",
+   "analysis": "美国对东南亚的电脑出口受新出口管制影响，可能限制高性能芯片及服务器的供应，对依赖美国芯片的企业造成压力。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US computer exports to Southeast Asia surged before latest curbs, led by Malaysia",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTVieHQxbGFLQk9KdWNrS2MyRnd4cmZ4cHIyVFgzVVA0b2RGc28xUHM2SGlxT0RxeC1NdVh5UU1hZWZycUU0MS1hZUdJZjNpd2tEQVJpZ1BjY0hXclpZSHppMFpnU1pjOTJYX0I4UV9KQzBURUJ5cnFCcGlfNm5fODkxeXhYeVNtbTV5UHJLOUlmcVE0OGtCR29icldCSEQ2OF9ITTZWT3NjRDF0TlVBM3lxbmNQWlJrM1QtenJBUnJfZw?oc=5",
+     "published": "2026-12-16T02:21:35Z"
+    }
+   ],
+   "published": "2026-12-16T02:21:35Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "99b4b1b9fe83f987",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Tenaga Nasional受研究机构推荐并接受政府创新工作坊访问",
+   "analysis": "RHB Research 将 Tenaga Nasional 列为首选股票，提升市场关注度；随后马来西亚科技部（MOSTI）以创新工作坊计划走访公司，显示政府对其业务创新的支持。",
+   "short_term": {
+    "view": "利好",
+    "why": "研究机构推荐和政府访问可能在数天至数周内提振股价，短期情绪偏好。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若能转化为实际项目或政策扶持，长期有正面影响；否则对业绩贡献有限。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Tenaga Nasional stock in focus as RHB Research names top pick",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0dTX2R6cWdDVDZ3UWNnX3RkZGhKV2d0QUFUbERraXQ2X0Q4ZmlianJrbFhYc0lUejB6WFRBY3d3VzBHTkVWbk9NZlNsQ1lrMXREbDNMLWtqdnhDb2Y1bGt2YVoyYjVXX3hjcWI5Wk1WbHFlWDQ4ZTJJdkQtUXpuU1p3b2xGU1RRMGdURzZIRjJ4TDlKeV9VaHh3Uld5T29fTERiUG1DWURlc0FXdGl2QjRMaWpKT3diSkNCdA?oc=5",
+     "published": "2026-12-16T01:02:36Z"
+    },
+    {
+     "title": "Lawatan KSU MOSTI ke Tenaga Nasional Berhad (TNB) di Bawah Program Bengkel Inovasi GLC (BIG) 1.0",
+     "source": "www.mosti.gov.my",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQzJpN0lGRVB6emVYemxxNWwxUEotT0NZTkpBOHJTWF8xTW8yT3llOElDMURsdnNheWRsdFpOSFpIQnBkX1BSZzYxalQ0YlFodGEwZDBvaExUaXFENGxwZVp0QjU3QVlPX1o4Q0liUnNZSDBvMDVzcmtQaTNRcFVQUE5ZNktuQ2dvdVZnNkFXblFBZUMtX0lfSndlRmFoeE94LVpoOXRlVHBJV09pQWFIU3FpNnl2ZkF2UnVhQUJZQW1xdm8?oc=5",
+     "published": "2026-12-15T07:32:19Z"
+    }
+   ],
+   "published": "2026-12-16T01:02:36Z",
+   "price": {
+    "price": 12.16,
+    "chg_1d": -1.14,
+    "chg_1w": -3.8,
+    "chg_1m": -3.34
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "456fd0ef19a48c2d",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Maybank计划到2030年在东盟赋能300万人",
+   "analysis": "Maybank宣布将通过金融产品、数字平台和金融教育在东盟地区帮助300万人实现经济赋能。此举体现其深化区域业务、扩大客户基数的战略布局。",
+   "short_term": {
+    "view": "中性",
+    "why": "项目属长期社会责任计划，短期内对股价影响有限，可能已在近期小幅反映。"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "扩大金融普惠覆盖有助于提升存贷款规模和品牌影响力，长期可贡献收入和利润增长。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Maybank aims to economically empower three million people across Asean by 2030",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTTI2ZmkwSnU4am5oenlBd1RtVjl3U3o1MDFHc21SUGpoQ0pXT2JLSk91QV9uSjNCdXpuUERBVF91WkFLZjJva284dEVLQ3BNVUNpcUtlZHVpRmxfby1aYnFjTW9fZ2NjUWJhTTlMbEt4UW01eHoyRlBHaTVNUUQzd3F5VGhUcUxzc3Q3NEpFSjAwd0wzOTMydkl0bHRFWnRPZk9qZ2lsRkh0LVhmMTgyT0pCZkNSR1JNMXZpREk5NS0wWkVPdmlmai1oSC1SLXNzV2NOUUF3?oc=5",
+     "published": "2026-12-15T09:54:00Z"
+    }
+   ],
+   "published": "2026-12-15T09:54:00Z",
+   "price": {
+    "price": 9.89,
+    "chg_1d": -0.3,
+    "chg_1w": -0.6,
+    "chg_1m": -0.8
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "8f4c462aabb87af1",
+   "ticker": "4065.KL",
+   "name": "PPB",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "PPB 股价下跌 29 分，跌至 7.98 马币",
+   "analysis": "今日交易中，PPB Group 股价下跌 29 分至 7.98 马币，跌幅约 1.6%。短线波动可能受市场情绪或技术面影响。",
+   "short_term": {
+    "view": "利空",
+    "why": "股价短期下跌，可能导致投资者情绪进一步压制，影响几天到几周内的走势"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "该跌幅属于日常波动，对公司基本面和一年以上的盈利预期影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Hibiscus Takes The Crown Among Bursa Gainers As PPB Loses 29 Sen",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENyckRQb3RxcFVfVmpLdGExclFrcEpNRlcxTlJlVy1uNzkxd3NmSzdVT0gtVUJTZm1CNGJWVmZDU213Y2V3cE1Rc1ItTzA4Vko5Vy0xMFRxbWxqUHY5MVVNQmpZS1hlZ3U2OFNtTFRBaGhwcmpBOUY2VjlqNkxsZXhYQjQ2NE1ZQTFHRGh5NmliaUVsOFQyZ2xSMUdOdWpKRWh1UGNacE9jQjg0TEE?oc=5",
+     "published": "2026-12-15T09:20:32Z"
+    }
+   ],
+   "published": "2026-12-15T09:20:32Z",
+   "price": {
+    "price": 7.98,
+    "chg_1d": -1.6,
+    "chg_1w": -9.42,
+    "chg_1m": -7.21
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Consumer Defensive",
+   "photo_key": "staples",
+   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "3ac152e2594c78d5",
@@ -345,45 +774,6 @@
     "chg_1m": -25.62
    },
    "topic": "管理层|投资",
-   "img": null,
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "87991c9ff5db95de",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 5,
-   "headline_zh": "Nvidia因美国出口限制暂停向中国供应AI芯片",
-   "analysis": "受美国出口管制影响，Nvidia停止向中国客户交付符合规定的AI芯片，可能削减在全球最大AI市场的销量。",
-   "short_term": {
-    "view": "利空",
-    "why": "几天到几周内因中国需求下降导致股价下跌"
-   },
-   "long_term": {
-    "view": "利空",
-    "why": "长期若限制持续，将显著削弱公司在中国市场的收入和增长潜力"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters",
-     "source": "Investing.com",
-     "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html",
-     "published": "2026-12-15T05:53:04Z"
-    }
-   ],
-   "published": "2026-12-15T05:53:04Z",
-   "price": {
-    "price": 123.62,
-    "chg_1d": -3.07,
-    "chg_1w": -5.54,
-    "chg_1m": -25.62
-   },
-   "topic": "监管法律",
    "img": null,
    "sector": "Technology",
    "photo_key": "ai",
@@ -5119,12 +5509,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 13,
+   "n": 19,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 39,
+   "n": 50,
    "how": "RSS"
   },
   "Business Today": {
@@ -5134,7 +5524,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 99,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -5144,22 +5534,22 @@
   },
   "The Star": {
    "ok": true,
-   "n": 99,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 82,
+   "n": 83,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 86,
+   "n": 100,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 18,
+   "n": 30,
    "how": "Google 新闻"
   },
   "南洋商报": {
@@ -5169,7 +5559,7 @@
   },
   "东方日报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   },
   "中国报": {
