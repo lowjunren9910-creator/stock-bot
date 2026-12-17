@@ -92,14 +92,14 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.29,
-    "first_close": 1.29,
-    "first_day_pct": 19.4,
-    "first_open_pct": 19.4,
-    "last": 1.29,
-    "since_ipo_pct": 19.4,
-    "high": 1.32,
-    "days": 1,
+    "first_open": 1.15,
+    "first_close": 1.18,
+    "first_day_pct": 9.3,
+    "first_open_pct": 6.5,
+    "last": NaN,
+    "since_ipo_pct": NaN,
+    "high": 1.34,
+    "days": 13,
     "as_of": "2026-12-17"
    }
   },
@@ -230,8 +230,8 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.275,
-    "since_ipo_pct": -1.8,
+    "last": NaN,
+    "since_ipo_pct": NaN,
     "high": 0.29,
     "days": 7,
     "as_of": "2026-12-17"
@@ -322,7 +322,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "analysis": {
     "level": null,
     "avg": null,
@@ -423,7 +423,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -754,5 +754,5 @@
    "updated": "2026-12-16"
   }
  },
- "updated": "2026-12-17 10:33 UTC"
+ "updated": "2026-12-17 17:01 UTC"
 }
