@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 22:46 UTC",
+ "updated": "2026-12-17 10:33 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,419 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "0c5f03109354dbb9",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "燃料成本上升压缩利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过电价调整逐步转嫁成本"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "SMR 20指数创2012年以来最高，油价与区域期货走强",
+   "analysis": "原油价格上涨推高SMR 20指数，提升能源成本。对马来西亚电力公司Tenaga Nasional而言，发电成本上升，利润空间受压。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "SMR 20 hits highest level since 2012 amid firmer regional futures, oil prices",
+     "source": "NST",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXRaeEVQeldDNDN4MFZUU09vY3QtMHh1M3B6bDRQeExucDNZemZRR2tKZlZ6VlRwVFpyaHZaLV9Rd3VBMWpLR0hGV1lsNDU1ZG5laVNTQ185MEJoV3FnYkRLaHJOVkRyUmxjRnZEYnc5dGRpZmVYcE1iODN4WGFrVWFDcWthdDlXUnBhdHVCdTR3Q1pIUGRkWFhBZ19fdFd4bjlKZDM5SUVsTDU5VG8tNEVqb2hoVlRkbHVoMDl30gHDAUFVX3lxTFA4ajhsZE5EYXJPUkI0SWx4VG0xTVZETlVJZ3NnVGpaUlBWNzhzVnhzYW85VkRqRlhHZVZWYkg0N21nS0VveWtPdlNXY1BRY0JGVWk0TkRHTVJlblBwRHhrNHdxTlRQT2xwVWRSRGwtdkxwY2thT3VDTDJuX0FBdVRRclk5TDVzUlYtMkticFBrd0FvSHpYV29McmNnQnFsUERTNXo1RjZrMEFMelFrTF9tZENyTmllOUVrZ0wxSDNNb3dmaw?oc=5",
+     "published": "2026-12-17T10:26:46Z"
+    }
+   ],
+   "published": "2026-12-17T10:26:46Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "fde3d08f093a2b1d",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利好",
+      "why": "行业需求上升提振市场情绪"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续需求支撑收入增长"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "UWC第一季利润因半导体需求激增大幅增长",
+   "analysis": "半导体需求强劲推动相关公司业绩上扬，间接显示行业景气度提升，对Nvidia等芯片厂商构成需求正面信号。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "UWC's Q1 net profit jumps 136pct on semiconductor demand",
+     "source": "NST",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdDh6N2hHd1Y3eEJQMy1ucDAwSFhmVFNyOHhNdjBhUklVNXRYVU1EajZ5WlFtaE5PWXkwSVQxNFpySFNVQWxFenZhM0VMbG1WSnZsNWpCYXFrS0xvbzNsc3JfRGt4ZFZZeEpLRG00Z1ItU1lMd09IOFA5Q3YzNDJaRGpjcXRRX3g0anhmemFWMGtsdlc0dUdfa3VqT1J0bUZxUWJsNjRiS3J1R2p0a2Rz0gG0AUFVX3lxTE5vemlIS0lONFZGc090NUpiZk1xZnVSVkdUOXhGV0haWHRydk5kY2U1ajRtREpnUWNfSjhUOHM0WU1YLWJ5RFlyQ21FVndnemhyenQxRV84X05QX05ReWJzakJXenZVSGVCY1lZQ1RJRVY2OThETE9ReDgyTnNBZXlYdXNJWVc3QlRiMklXRkVuWnR4NUd0aVNaVUN4S25qdHByOGQxRG01d040aVV2a21fOGVESQ?oc=5",
+     "published": "2026-12-17T10:17:11Z"
+    }
+   ],
+   "published": "2026-12-17T10:17:11Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "bb6ee3556c02da3e",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "中性",
+      "why": "短期需求波动不大"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "供电瓶颈可能限制收入增长"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚电网供电承诺与实际供给之间的差距",
+   "analysis": "报道指出马来西亚电网供电能力可能不足，暗示未来对电力需求增长的约束。对Tenaga Nasional构成需求侧压力，短期影响有限，长期需关注供电能力投资。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Power reckoning: Has Malaysia’s grid promised more than it could supply?",
+     "source": "EdgeProp",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjlGOTZOQWFWR0ZvOWQySDZ0MkpiUFFOS2VfNGVUUjNjTGFrQkdqM2tXUmRpQXhXOVlTbVJ6UDJ0d2ZJWTdCS2hVOXduZElfOGJDek44YWp6TWZkbVhZMGtTWEhSTTF6a3phVURPQ3dTOTJPQl9zeEdYQkZVTHJYSjIwU05iMUpWUVZQT05qUVpMSTdGbDF1Ukp6eUphWldfdXlPMG1PVXBFVXMxa3NyR3dtbw?oc=5",
+     "published": "2026-12-17T10:07:30Z"
+    }
+   ],
+   "published": "2026-12-17T10:07:30Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "1802b6536743d90d",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "监管听证会增加不确定性，股价可能下跌"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "若出口限制持久，将削减中国市场需求"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国监管听证会聚焦Nvidia芯片出口，中国市场争议",
+   "analysis": "美国商务部长和Nvidia CEO将接受参议院质询，涉及限制Nvidia高性能芯片流向中国的监管措施。短期可能导致市场对Nvidia股价波动，长期若监管收紧则影响公司收入和供应链。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+     "source": "Northern Public Radio",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdG5JNzExYkY5U2FYWlBuQ1BJN3MwTU0zSFlmeHFPVmR0cXp3dFBXMk8wSTFsOXdFTTJEc1JfcnJlUGhXZGo5dkVVYkR4QktLNW0wcmpQa0Z3RlVadHZXa3pmMkh6Tk9acmN1SlJWLWx4bEkwU3lyNGpaSWtTWHVGdk5vWWQ3QUNfQlRqLWRmZFpzT0NiU1ZCYlpCMmM4bFIzV1Y2TGxsWkFkcUVYVFdINlU1RnJ5WWxiLVdsR09XbTc?oc=5",
+     "published": "2026-12-17T10:04:33Z"
+    },
+    {
+     "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXpHbHlTMnFTaURWSnNWeTF3bjZfeTVQY2Y1aTJrR3NkazZrU3VTeHNMUG5FRk9mMVlJV0hCaGFCTGtaRnE0ZjJEaEwzVTNyLUl4cElLYnFYUW5Eb0Y0MHpieEhveElGNTY3ZzZSUFFoUWdjSW9EbHRIWHdRcFNkeTk2N0NEMkxvaXc?oc=5",
+     "published": "2026-12-17T10:03:22Z"
+    },
+    {
+     "title": "What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls",
+     "source": "Gizmodo",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1FWa3QyY21nMk1UR2lLbW16dGZ4aDktTVZ2UnRzaXhhWnVoNlFNbzlZWFQ4UVI3bkdzQTlmZThUZ3ZQRjFyNGZtbXpqTTNSdExMY1JWTkxCN3FhaUxoN1VTQUM0VGpTU0JXN3RaX1hZZHZDek1uRzlQMUhDcXR4VnhaRmJiNl9wVHV1T2JqSTUtTGx5RWFSZHNQazl3LWFv?oc=5",
+     "published": "2026-12-17T10:00:39Z"
+    },
+    {
+     "title": "Lutnick to face questions about how restricted Nvidia chips allegedly ended up in China",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTlvUDFnbmZtYzdYeElCd0hmWm5xS0JwaHJkWFhCUENWMHhWWjhRblJsMTduQ2xQUUh5UGxpZlcxb1NUejl4N2JVNE0wcS1vXy05em9QbXZXTDFXcVZ5SXBVeU9HSk52dllRTV9xOFROVjZJZ3dPMjl1S1dkRURBTEc3Q3FDaTZNblpWTHh2Tk9fT1lBS2R0Y09XdWE0Nndjc21BNDN0RXlHdHlNVkRR0gG0AUFVX3lxTE9STVllSzc2VkRucHRjRXAwWktTa3dEWTBZU2tRTHFLRlRWenFGZGczNG84MjhPSDBJWE1lX1lVN2R4V0k4LWJ2MXpVTndGU0VWN2xYVWJVRHhQb3JrZm1uUkxwWDUtOFFWRmI4WVJoY19ZQ3dlM0YwUDBpV09BMF9ZeThXa3lDbVlKOF9nQ01sUS1wbjZhZ2l3RzM4aHRNZEhVZnU0WV9iT29WRXZGMWFOQnE1YQ?oc=5",
+     "published": "2026-12-17T09:57:35Z"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5",
+     "published": "2026-12-17T10:00:37Z"
+    }
+   ],
+   "published": "2026-12-17T10:04:33Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "5add3fa587345ab7",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "因参议院听证会前情绪，Nvidia 股价短线上涨",
+   "analysis": "在Jensen Huang被召唤参加参议院听证会前，市场对公司前景持乐观态度，导致股价在短期内出现上涨。",
+   "short_term": {
+    "view": "利好",
+    "why": "预计未来几天至数周内受情绪驱动，股价仍有上行空间"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "听证会本身对公司基本面影响有限，长期走势仍取决于业绩与AI需求"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Why Nvidia Stock Is Rising Ahead of Lutnick’s Senate Grilling",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
+     "published": "2026-12-17T09:57:00Z"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "published": "2026-12-17T09:15:48Z"
+    }
+   ],
+   "published": "2026-12-17T09:57:00Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/7e9d78b065824572871bc0fe231145098e0ac2ceeb76d37183c1d246dec154ff/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F10d0e8ea-54b7-4614-b7ec-b9b02034a780",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/7e9d78b065824572871bc0fe231145098e0ac2ceeb76d37183c1d246dec154ff/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F10d0e8ea-54b7-4614-b7ec-b9b02034a780"
+  },
+  {
+   "id": "18ad604e32bde099",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "Anthropic 正在洽谈价值 170 亿美元的 Nvidia 芯片采购",
+   "analysis": "Anthropic 与 Nvidia 就采购价值约 170 亿美元的 AI 芯片展开谈判，此交易若成，将显著提升 Nvidia 的营收和市场份额。",
+   "short_term": {
+    "view": "利好",
+    "why": "消息公布后股价可能在数日内继续走强"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "大额订单将巩固 Nvidia 在生成式 AI 市场的领先地位，提升未来一年收入"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
+     "published": "2026-12-17T09:38:17Z"
+    }
+   ],
+   "published": "2026-12-17T09:38:17Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "合约订单",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "8a86ad8a263e9ab0",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "分析师称 Nvidia 估值低廉，或成十年难得的买入机会",
+   "analysis": "多篇报道指出 Nvidia 当前市盈率低于历史水平且收入增长迅速，暗示股票可能被低估。",
+   "short_term": {
+    "view": "中性",
+    "why": "估值讨论对短期股价影响有限，已在近期波动中部分反映"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若估值确实偏低，长期持有者有望获得超额回报"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW44WjBQbGNKd20zcnN2Nm9vamI4YzFZeHF4OHdOa3I5b2lqRVllSDViTjhqWEU0bDI5TEpwSzlvOGEzVElwMnQwazBGU05KTF9fZ0UtNlJSOHNUeVJVT2lMVm93R0t4d1lSekYzWHNkSGlUb0VhMGh4Y29raV9lMUNzZHg5YWhTWDd4RGpRWGxYUTRJYnc?oc=5",
+     "published": "2026-12-17T09:26:01Z"
+    },
+    {
+     "title": "Nvidia Trades At 13x Earnings Despite Growth Prospects",
+     "source": "Real Investment Advice",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGFBNDJwcXh2SWk0eEpXUUVtLUFXY3BOeXl2a01nTXNvX3NvSDlwN25ENXFWclFuRjQxWHh1YVJvUzI2eGdlVHN0UXRyZmEyYXF2VS1OYlo0QXNXbWE1dWwyUTh5S05HeGFPLVBFU0hvZnZNRXF1cFRQRG53X0F0OW95LWFDWWM4VGtrRVAtRWhXSU01b250bzI1eUhPTVBITnI0YlBGSnFXRk5Ha3ptSUplOE5rQQ?oc=5",
+     "published": "2026-12-17T09:29:19Z"
+    },
+    {
+     "title": "My Ranking of the \"Magnificent Seven\" Stocks for 2027: Here’s Where Nvidia Stands.",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlExZE0wQ0xaTU9qMldpdXhCZ3VDd1ZoVWhXNDZyRVFWWDFCa095TjhMVURvWUNxZnpvR0lKMk81TFZ6LWxKVjhCbGFCVnNkakJQczR2dEN0OVRrelZOS2VEaHhIVnVlSFQ4cnpaZkZHSDhTN0RtR0tDY2IyLUJHd0xRWkRHQmRsS1hENUtnQWtYVUl5M0JuMnRaMWh5WUk?oc=5",
+     "published": "2026-12-17T09:30:00Z"
+    }
+   ],
+   "published": "2026-12-17T09:30:00Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "b6a6f284cb21e05f",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Jensen Huang 争议及高管大额抛售引发股价下跌",
+   "analysis": "媒体披露了 CEO 黄仁勋的争议以及公司最高律师在四个月内抛售 2180 万美元股票，引发投资者信心动摇，股价出现明显下跌。",
+   "short_term": {
+    "view": "利空",
+    "why": "负面新闻将在未来几天至数周继续压制股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司业绩保持增长，管理层争议的长期影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+     "source": "CNN",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5",
+     "published": "2026-12-17T09:22:45Z"
+    },
+    {
+     "title": "Nvidia's top lawyer sold $21.8 million in shares over four months",
+     "source": "CTech",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtc0FGeWR4VTZCbkN3OHhOS3VuWnBaenpmbGhsUUw3S2EzZnk3dmRTcGQzZkZwMHBvRDFxZkRLWEJvczY5eWNfMHNGQ3hfaXNzMjNlSk1CRl84RjFBUExjTnJVMDdLZmVJ?oc=5",
+     "published": "2026-12-17T09:03:00Z"
+    },
+    {
+     "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
+     "published": "2026-12-17T07:59:52Z"
+    }
+   ],
+   "published": "2026-12-17T09:22:45Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "1c0a8e25c22877df",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia 暂停向中国出货，营收风险上升",
+   "analysis": "公司因政策或合规原因停止向中国市场供货，可能导致数亿美元的收入受阻。",
+   "short_term": {
+    "view": "利空",
+    "why": "市场对收入缺口的担忧将在短期内压制股价"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若停供持续，长期营收和市场份额将受到负面影响"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkF1a3YzTWpxeFVzclRteVBHcU9HbktwOE1pbjBOMVQ1UVRVNTFxY1pael9wTU8zZ1F5dFNyNGVIXzNqcFRBZWQzOG9xbElHMUtUYVJvb0JjbHNWYl8zdi1wS1BfSzlHeFNpd01EekdwYm9NdTd2Vk9hUVE1MlRPM0QtNVQ0TmFZSFF4NDBGVzAyYU5MTTJ6em1vOVh5Zi1feTNBUzI2cGJWa0dPc2htekl3?oc=5",
+     "published": "2026-12-17T09:06:48Z"
+    }
+   ],
+   "published": "2026-12-17T09:06:48Z",
+   "price": {
+    "price": 123.28,
+    "chg_1d": 3.41,
+    "chg_1w": -7.18,
+    "chg_1m": -21.05
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "13efdfe7a1b1d009",
@@ -337,6 +750,45 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "04e57e4217794edd",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "阿曼纳萨哈姆·布米普特拉处置1800万股马来亚银行股份",
+   "analysis": "马来亚银行（Maybank）被阿曼纳萨哈姆·布米普特拉基金出售了1800万股股份。此举表明机构持股比例可能下降，对市场情绪有一定影响。",
+   "short_term": {
+    "view": "利空",
+    "why": "大额抛售可能在数天至数周内压低股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "机构持股变动对公司基本面影响有限，长期业绩仍取决于业务表现"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Amanah Saham Bumiputera Disposes 18 Million Maybank Shares",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnVrZEhSandZSV90eWZlOHV0TnR2TW15ZDZJRjV1ejduZkhMdTdKY0tVUWdwS0hoaU5ic0hIYnRVWEd6alc2YnphSG9GUEZwZ0pLQ2Y0Qm9nNjBuNW85YjlOeFN5WXgycUxaLWJOV0N0Y2YtX0psc2RXZ3l3RkxqT3ZuMEZTMWtEcTlYNzdDTEkxNlNGSzE5VVdnb1c2OWlQTUk4TQ?oc=5",
+     "published": "2026-12-16T20:35:41Z"
+    }
+   ],
+   "published": "2026-12-16T20:35:41Z",
+   "price": {
+    "price": 9.93,
+    "chg_1d": 0.81,
+    "chg_1w": -0.7,
+    "chg_1m": 0.1
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
   },
   {
    "type": "macro",
@@ -6051,7 +6503,7 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 31,
+   "n": 25,
    "how": "RSS"
   },
   "FMT": {
@@ -6086,13 +6538,12 @@
   },
   "NST": {
    "ok": true,
-   "n": 100,
+   "n": 97,
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=en-MY&g",
+   "ok": true,
+   "n": 21,
    "how": "Google 新闻"
   },
   "南洋商报": {
