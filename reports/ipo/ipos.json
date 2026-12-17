@@ -96,11 +96,11 @@
     "first_close": 1.18,
     "first_day_pct": 9.3,
     "first_open_pct": 6.5,
-    "last": NaN,
-    "since_ipo_pct": NaN,
+    "last": 1.29,
+    "since_ipo_pct": 19.4,
     "high": 1.34,
-    "days": 13,
-    "as_of": "2026-12-17"
+    "days": 12,
+    "as_of": "2026-12-16"
    }
   },
   "mydcd": {
@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": NaN,
-    "since_ipo_pct": NaN,
-    "high": 0.29,
-    "days": 7,
-    "as_of": "2026-12-17"
+    "last": 0.28,
+    "since_ipo_pct": 0.0,
+    "high": 0.28,
+    "days": 6,
+    "as_of": "2026-12-16"
    }
   },
   "empg": {
@@ -572,13 +572,13 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.58,
+    "first_open": 0.0,
     "first_close": 0.595,
     "first_day_pct": 10.2,
-    "first_open_pct": 7.4,
+    "first_open_pct": -100.0,
     "last": 0.595,
     "since_ipo_pct": 10.2,
-    "high": 0.605,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-17"
    }
@@ -754,5 +754,5 @@
    "updated": "2026-12-16"
   }
  },
- "updated": "2026-12-17 17:01 UTC"
+ "updated": "2026-12-17 21:30 UTC"
 }
