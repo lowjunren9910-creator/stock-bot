@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19 05:32 +08",
+ "markets": {
+  "bursa": {
+   "name": "🇲🇾 大马股市 Bursa",
+   "currency": "MYR",
+   "as_of": "2026-12-18",
+   "week": -0.54,
+   "month": -3.36,
+   "sectors": [
+    {
+     "name": "电讯媒体",
+     "week": 1.81
+    },
+    {
+     "name": "原材料",
+     "week": 1.27
+    },
+    {
+     "name": "非必需消费",
+     "week": 0.67
+    },
+    {
+     "name": "能源",
+     "week": 0.22
+    },
+    {
+     "name": "科技",
+     "week": 0.01
+    },
+    {
+     "name": "必需消费",
+     "week": -0.01
+    },
+    {
+     "name": "房地产",
+     "week": -0.14
+    },
+    {
+     "name": "工业",
+     "week": -0.8
+    },
+    {
+     "name": "金融",
+     "week": -1.0
+    },
+    {
+     "name": "公用事业",
+     "week": -1.38
+    },
+    {
+     "name": "种植",
+     "week": -1.63
+    },
+    {
+     "name": "医疗保健",
+     "week": -3.64
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "3182.KL",
+     "name": "Genting",
+     "price": 1.56,
+     "chg_1w": 21.87
+    },
+    {
+     "ticker": "7076.KL",
+     "name": "Cbip",
+     "price": 1.33,
+     "chg_1w": 20.91
+    },
+    {
+     "ticker": "5210.KL",
+     "name": "Bumi Armada",
+     "price": 0.3,
+     "chg_1w": 15.38
+    },
+    {
+     "ticker": "6399.KL",
+     "name": "Astro",
+     "price": 0.045,
+     "chg_1w": 12.5
+    },
+    {
+     "ticker": "1619.KL",
+     "name": "Drbhcom",
+     "price": 1.01,
+     "chg_1w": 11.6
+    }
+   ],
+   "losers": [
+    {
+     "ticker": "0138.KL",
+     "name": "MyEG",
+     "price": 0.035,
+     "chg_1w": -22.22
+    },
+    {
+     "ticker": "5330.KL",
+     "name": "Tmk",
+     "price": 2.65,
+     "chg_1w": -10.17
+    },
+    {
+     "ticker": "6963.KL",
+     "name": "VS Industry",
+     "price": 0.185,
+     "chg_1w": -9.76
+    },
+    {
+     "ticker": "2127.KL",
+     "name": "Comfort Gloves",
+     "price": 0.22,
+     "chg_1w": -8.33
+    },
+    {
+     "ticker": "7106.KL",
+     "name": "Supermax",
+     "price": 0.33,
+     "chg_1w": -8.33
+    }
+   ],
+   "track": {
+    "focus": {
+     "n": 140,
+     "avg_ret": -0.76,
+     "avg_excess": 0.37,
+     "hit_rate": 45
+    },
+    "oversold": {
+     "n": 140,
+     "avg_ret": -2.35,
+     "avg_excess": -1.23,
+     "hit_rate": 46
+    },
+    "growth": {
+     "n": 140,
+     "avg_ret": -4.1,
+     "avg_excess": -2.97,
+     "hit_rate": 36
+    },
+    "double_kill": {
+     "n": 62,
+     "avg_ret": -1.55,
+     "avg_excess": -0.44,
+     "hit_rate": 61
+    }
+   }
+  },
+  "idx": {
+   "name": "🇮🇩 印尼股市 IDX",
+   "currency": "IDR",
+   "as_of": "2026-12-18",
+   "week": -1.32,
+   "month": -0.27,
+   "sectors": [
+    {
+     "name": "工业",
+     "week": 3.14
+    },
+    {
+     "name": "金融",
+     "week": 2.15
+    },
+    {
+     "name": "原材料",
+     "week": -0.36
+    },
+    {
+     "name": "电讯媒体",
+     "week": -0.38
+    },
+    {
+     "name": "非必需消费",
+     "week": -0.38
+    },
+    {
+     "name": "医疗保健",
+     "week": -1.53
+    },
+    {
+     "name": "科技",
+     "week": -2.17
+    },
+    {
+     "name": "房地产",
+     "week": -2.72
+    },
+    {
+     "name": "能源",
+     "week": -2.75
+    },
+    {
+     "name": "必需消费",
+     "week": -3.68
+    },
+    {
+     "name": "种植",
+     "week": -6.95
+    },
+    {
+     "name": "公用事业",
+     "week": -10.92
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "MGLV.JK",
+     "name": "NexAI Digital Infrastruktur",
+     "price": 7175.0,
+     "chg_1w": 59.44
+    },
+    {
+     "ticker": "IMPC.JK",
+     "name": "Impack Pratama Industri",
+     "price": 735.0,
+     "chg_1w": 14.84
+    },
+    {
+     "ticker": "SUPA.JK",
+     "name": "Super Bank Indonesia",
+     "price": 480.0,
+     "chg_1w": 10.6
+    },
+    {
+     "ticker": "EMAS.JK",
+     "name": "Merdeka Gold Resources",
+     "price": 4800.0,
+     "chg_1w": 7.62
+    },
+    {
+     "ticker": "TPIA.JK",
+     "name": "Chandra Asri",
+     "price": 1255.0,
+     "chg_1w": 6.81
+    }
+   ],
+   "losers": [
+    {
+     "ticker": "VKTR.JK",
+     "name": "VKTR Teknologi Mobilitas",
+     "price": 216.0,
+     "chg_1w": -22.86
+    },
+    {
+     "ticker": "PGUN.JK",
+     "name": "Pradiksi Gunatama",
+     "price": 6775.0,
+     "chg_1w": -20.29
+    },
+    {
+     "ticker": "DSSA.JK",
+     "name": "Dian Swastatika Sentosa",
+     "price": 470.0,
+     "chg_1w": -13.76
+    },
+    {
+     "ticker": "BRMS.JK",
+     "name": "Bumi Resources Minerals",
+     "price": 232.0,
+     "chg_1w": -13.43
+    },
+    {
+     "ticker": "BREN.JK",
+     "name": "Barito Renewables",
+     "price": 2460.0,
+     "chg_1w": -12.77
+    }
+   ],
+   "track": {
+    "focus": {
+     "n": 135,
+     "avg_ret": -1.03,
+     "avg_excess": -1.25,
+     "hit_rate": 39
+    },
+    "oversold": {
+     "n": 135,
+     "avg_ret": -2.49,
+     "avg_excess": -2.71,
+     "hit_rate": 27
+    },
+    "growth": {
+     "n": 135,
+     "avg_ret": -3.29,
+     "avg_excess": -3.5,
+     "hit_rate": 29
+    },
+    "double_kill": {
+     "n": 131,
+     "avg_ret": -1.86,
+     "avg_excess": -2.1,
+     "hit_rate": 66
+    }
+   }
+  },
+  "us": {
+   "name": "🇺🇸 美股",
+   "currency": "USD",
+   "as_of": "2026-12-18",
+   "week": 3.56,
+   "month": -0.18,
+   "sectors": [
+    {
+     "name": "科技",
+     "week": 6.7
+    },
+    {
+     "name": "公用事业",
+     "week": 5.39
+    },
+    {
+     "name": "非必需消费",
+     "week": 4.63
+    },
+    {
+     "name": "电讯媒体",
+     "week": 4.04
+    },
+    {
+     "name": "工业",
+     "week": 3.84
+    },
+    {
+     "name": "房地产",
+     "week": 2.03
+    },
+    {
+     "name": "能源",
+     "week": 0.97
+    },
+    {
+     "name": "金融",
+     "week": 0.34
+    },
+    {
+     "name": "必需消费",
+     "week": -0.62
+    },
+    {
+     "name": "原材料",
+     "week": -1.33
+    },
+    {
+     "name": "医疗保健",
+     "week": -1.95
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "ARM",
+     "name": "Arm Holdings",
+     "price": 195.25,
+     "chg_1w": 24.4
+    },
+    {
+     "ticker": "ORCL",
+     "name": "Oracle",
+     "price": 120.46,
+     "chg_1w": 23.96
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "price": 512.84,
+     "chg_1w": 22.02
+    },
+    {
+     "ticker": "NET",
+     "name": "Cloudflare",
+     "price": 374.83,
+     "chg_1w": 21.14
+    },
+    {
+     "ticker": "CEG",
+     "name": "Constellation Energy",
+     "price": 273.67,
+     "chg_1w": 21.13
+    }
+   ],
+   "losers": [
+    {
+     "ticker": "BMY",
+     "name": "Bristol-Myers Squibb Company",
+     "price": 54.98,
+     "chg_1w": -8.21
+    },
+    {
+     "ticker": "PFE",
+     "name": "Pfizer",
+     "price": 25.79,
+     "chg_1w": -7.3
+    },
+    {
+     "ticker": "NKE",
+     "name": "Nike",
+     "price": 31.75,
+     "chg_1w": -7.06
+    },
+    {
+     "ticker": "ACN",
+     "name": "Accenture plc",
+     "price": 222.15,
+     "chg_1w": -7.02
+    },
+    {
+     "ticker": "AZN",
+     "name": "AstraZeneca PLC",
+     "price": 173.3,
+     "chg_1w": -6.17
+    }
+   ],
+   "track": {
+    "focus": {
+     "n": 135,
+     "avg_ret": 0.84,
+     "avg_excess": 1.87,
+     "hit_rate": 64
+    },
+    "oversold": {
+     "n": 135,
+     "avg_ret": 0.45,
+     "avg_excess": 1.48,
+     "hit_rate": 56
+    },
+    "growth": {
+     "n": 135,
+     "avg_ret": 0.67,
+     "avg_excess": 1.69,
+     "hit_rate": 57
+    },
+    "double_kill": {
+     "n": 127,
+     "avg_ret": -1.36,
+     "avg_excess": -0.28,
+     "hit_rate": 54
+    }
+   }
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "price": 9.93,
+   "change_pct": 0.81,
+   "chg_1m": 0.1
+  },
+  {
+   "ticker": "5347.KL",
+   "name": "Tenaga Nasional",
+   "price": 12.16,
+   "change_pct": -0.16,
+   "chg_1m": -3.34
+  },
+  {
+   "ticker": "4065.KL",
+   "name": "PPB Group",
+   "price": 8.09,
+   "change_pct": -0.37,
+   "chg_1m": -5.49
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "price": 141.22,
+   "change_pct": 2.5,
+   "chg_1m": -6.45
+  }
+ ],
+ "klci": {
+  "review": {
+   "review": "2026 年 12 月检讨",
+   "cutoff": "2026-11-23",
+   "announce": "2026-12-03",
+   "effective": "2026-12-21",
+   "days_to_cutoff": -25,
+   "days_to_announce": -15
+  },
+  "slots": 20,
+  "top": [
+   {
+    "name": "Westports",
+    "ticker": "5246.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "AMMB",
+    "ticker": "1015.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "United Plantations",
+    "ticker": "2089.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "ViTrox",
+    "ticker": "0097.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "Sime Darby",
+    "ticker": "4197.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "QL Resources",
+    "ticker": "7084.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "IGB REIT",
+    "ticker": "5227.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "Dialog Group",
+    "ticker": "7277.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "TIME dotCom",
+    "ticker": "5031.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "IJM Corp",
+    "ticker": "3336.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "Inari Amertron",
+    "ticker": "0166.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "Sunway Construction",
+    "ticker": "5263.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "KPJ Healthcare",
+    "ticker": "5878.KL",
+    "prob": 99,
+    "change": 0
+   },
+   {
+    "name": "Frontken",
+    "ticker": "0128.KL",
+    "prob": 97,
+    "change": 0
+   },
+   {
+    "name": "Malayan Cement",
+    "ticker": "3794.KL",
+    "prob": 97,
+    "change": 15
+   },
+   {
+    "name": "Alliance Bank",
+    "ticker": "2488.KL",
+    "prob": 92,
+    "change": -4
+   },
+   {
+    "name": "Sime Darby Property",
+    "ticker": "5288.KL",
+    "prob": 75,
+    "change": -7
+   },
+   {
+    "name": "Eco-Shop",
+    "ticker": "5337.KL",
+    "prob": 69,
+    "change": -4
+   },
+   {
+    "name": "Kelington",
+    "ticker": "0151.KL",
+    "prob": 53,
+    "change": 22
+   },
+   {
+    "name": "Gas Malaysia",
+    "ticker": "5209.KL",
+    "prob": 50,
+    "change": 0
+   },
+   {
+    "name": "Top Glove",
+    "ticker": "7113.KL",
+    "prob": 40,
+    "change": -29
+   },
+   {
+    "name": "Genting Malaysia",
+    "ticker": "4715.KL",
+    "prob": 37,
+    "change": 24
+   },
+   {
+    "name": "Bursa Malaysia",
+    "ticker": "1818.KL",
+    "prob": 34,
+    "change": -4
+   },
+   {
+    "name": "Sunway REIT",
+    "ticker": "5176.KL",
+    "prob": 32,
+    "change": 3
+   },
+   {
+    "name": "KLCC Property",
+    "ticker": "5235SS.KL",
+    "prob": 30,
+    "change": 0
+   }
+  ]
+ },
+ "ai_comment": "本周马来西亚股市微跌0.54%，电讯媒体板块领涨，种植与医疗保健板块表现最弱；印尼指数跌1.32%，工业板块表现最强，种植和公用事业板块领跌；美国市场上涨3.56%，科技板块领涨，原材料和医疗保健板块表现最差。自选股中，Maybank（1155.KL）小幅上扬值得关注，NVIDIA（NVDA）虽涨幅居前但月跌幅仍逾6%。下周留意美国科技股的持续动能以及印尼种植板块是否出现反弹。"
+}

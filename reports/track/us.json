@@ -2,7 +2,7 @@
  "market": "us",
  "market_name": "🇺🇸 美股",
  "benchmark": "标普 500",
- "updated": "2026-12-17 21:31 UTC",
+ "updated": "2026-12-18 21:31 UTC",
  "horizons": {
   "1w": "1 周",
   "1m": "1 个月",
@@ -12,18 +12,18 @@
  "summary": {
   "focus": {
    "name": "每日焦点",
-   "picks": 155,
+   "picks": 160,
    "1w": {
-    "n": 130,
-    "avg_ret": 0.43,
-    "avg_excess": 1.62,
-    "hit_rate": 63
+    "n": 135,
+    "avg_ret": 0.84,
+    "avg_excess": 1.87,
+    "hit_rate": 64
    },
    "1m": {
-    "n": 50,
-    "avg_ret": -8.01,
-    "avg_excess": -2.94,
-    "hit_rate": 38
+    "n": 55,
+    "avg_ret": -6.11,
+    "avg_excess": -1.47,
+    "hit_rate": 42
    },
    "3m": {
     "n": 0,
@@ -32,26 +32,26 @@
     "hit_rate": null
    },
    "now": {
-    "n": 150,
-    "avg_ret": 5.7,
-    "avg_excess": 7.0,
-    "hit_rate": 71
+    "n": 155,
+    "avg_ret": 6.64,
+    "avg_excess": 6.45,
+    "hit_rate": 70
    }
   },
   "oversold": {
    "name": "错杀股",
-   "picks": 155,
+   "picks": 160,
    "1w": {
-    "n": 130,
-    "avg_ret": -0.13,
-    "avg_excess": 1.07,
-    "hit_rate": 55
+    "n": 135,
+    "avg_ret": 0.45,
+    "avg_excess": 1.48,
+    "hit_rate": 56
    },
    "1m": {
-    "n": 50,
-    "avg_ret": -6.91,
-    "avg_excess": -1.84,
-    "hit_rate": 48
+    "n": 55,
+    "avg_ret": -5.33,
+    "avg_excess": -0.7,
+    "hit_rate": 53
    },
    "3m": {
     "n": 0,
@@ -60,26 +60,26 @@
     "hit_rate": null
    },
    "now": {
-    "n": 150,
-    "avg_ret": 11.18,
-    "avg_excess": 12.48,
-    "hit_rate": 89
+    "n": 155,
+    "avg_ret": 9.89,
+    "avg_excess": 9.7,
+    "hit_rate": 88
    }
   },
   "growth": {
    "name": "成长股",
-   "picks": 155,
+   "picks": 160,
    "1w": {
-    "n": 130,
-    "avg_ret": 0.35,
-    "avg_excess": 1.54,
-    "hit_rate": 56
+    "n": 135,
+    "avg_ret": 0.67,
+    "avg_excess": 1.69,
+    "hit_rate": 57
    },
    "1m": {
-    "n": 50,
-    "avg_ret": -2.99,
-    "avg_excess": 2.08,
-    "hit_rate": 66
+    "n": 55,
+    "avg_ret": -1.69,
+    "avg_excess": 2.95,
+    "hit_rate": 67
    },
    "3m": {
     "n": 0,
@@ -88,26 +88,26 @@
     "hit_rate": null
    },
    "now": {
-    "n": 150,
-    "avg_ret": 11.25,
-    "avg_excess": 12.55,
-    "hit_rate": 86
+    "n": 155,
+    "avg_ret": 10.34,
+    "avg_excess": 10.15,
+    "hit_rate": 79
    }
   },
   "double_kill": {
    "name": "双杀股",
-   "picks": 147,
+   "picks": 152,
    "1w": {
-    "n": 122,
-    "avg_ret": -1.77,
-    "avg_excess": -0.52,
-    "hit_rate": 55
+    "n": 127,
+    "avg_ret": -1.36,
+    "avg_excess": -0.28,
+    "hit_rate": 54
    },
    "1m": {
-    "n": 43,
-    "avg_ret": -6.39,
-    "avg_excess": -1.12,
-    "hit_rate": 51
+    "n": 47,
+    "avg_ret": -5.76,
+    "avg_excess": -0.91,
+    "hit_rate": 49
    },
    "3m": {
     "n": 0,
@@ -116,19 +116,19 @@
     "hit_rate": null
    },
    "now": {
-    "n": 142,
-    "avg_ret": 1.81,
-    "avg_excess": 2.96,
-    "hit_rate": 35
+    "n": 147,
+    "avg_ret": 2.78,
+    "avg_excess": 2.46,
+    "hit_rate": 39
    }
   }
  },
  "picks": [
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "focus",
-   "ticker": "ARM",
-   "name": "Arm Holdings",
+   "ticker": "APP",
+   "name": "Applovin",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -140,10 +140,10 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "focus",
-   "ticker": "AMD",
-   "name": "AMD",
+   "ticker": "NKE",
+   "name": "Nike",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -155,10 +155,10 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "focus",
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings PLC",
+   "ticker": "CSCO",
+   "name": "Cisco",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -170,10 +170,10 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "focus",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
+   "ticker": "FTNT",
+   "name": "Fortinet",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -185,10 +185,10 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "focus",
-   "ticker": "MRVL",
-   "name": "Marvell",
+   "ticker": "RIVN",
+   "name": "Rivian",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -200,7 +200,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "oversold",
    "ticker": "MU",
    "name": "Micron",
@@ -215,7 +215,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "oversold",
    "ticker": "SMCI",
    "name": "Super Micro",
@@ -230,7 +230,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "oversold",
    "ticker": "NRG",
    "name": "NRG Energy",
@@ -245,7 +245,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "oversold",
    "ticker": "STX",
    "name": "Seagate Technology Holdings PLC",
@@ -260,7 +260,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "oversold",
    "ticker": "GEV",
    "name": "GE Vernova",
@@ -275,7 +275,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "growth",
    "ticker": "PLTR",
    "name": "Palantir",
@@ -290,7 +290,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "growth",
    "ticker": "MU",
    "name": "Micron",
@@ -305,7 +305,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "growth",
    "ticker": "AVGO",
    "name": "Broadcom",
@@ -320,7 +320,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "growth",
    "ticker": "NVDA",
    "name": "NVIDIA",
@@ -335,7 +335,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "growth",
    "ticker": "SKHY",
    "name": "SK hynix",
@@ -350,7 +350,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "double_kill",
    "ticker": "ARM",
    "name": "Arm Holdings",
@@ -365,7 +365,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "double_kill",
    "ticker": "INTC",
    "name": "Intel",
@@ -380,10 +380,10 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "double_kill",
-   "ticker": "NOW",
-   "name": "ServiceNow",
+   "ticker": "ORCL",
+   "name": "Oracle",
    "ret_1w": null,
    "ex_1w": null,
    "ret_1m": null,
@@ -395,7 +395,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "double_kill",
    "ticker": "GOOG",
    "name": "Alphabet",
@@ -410,7 +410,7 @@
    "days": 0.0
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "strategy": "double_kill",
    "ticker": "GOOGL",
    "name": "Alphabet",
@@ -425,6 +425,306 @@
    "days": 0.0
   },
   {
+   "date": "2026-12-17",
+   "strategy": "focus",
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 1.38,
+   "ex_now": -0.08,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "focus",
+   "ticker": "AMD",
+   "name": "AMD",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 1.12,
+   "ex_now": -0.34,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "focus",
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings PLC",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -2.73,
+   "ex_now": -4.18,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "focus",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 2.5,
+   "ex_now": 1.05,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "focus",
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -0.84,
+   "ex_now": -2.3,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "oversold",
+   "ticker": "MU",
+   "name": "Micron",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -6.22,
+   "ex_now": -7.67,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "oversold",
+   "ticker": "SMCI",
+   "name": "Super Micro",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 2.44,
+   "ex_now": 0.98,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "oversold",
+   "ticker": "NRG",
+   "name": "NRG Energy",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.98,
+   "ex_now": -0.48,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "oversold",
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings PLC",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -2.73,
+   "ex_now": -4.18,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "oversold",
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 1.55,
+   "ex_now": 0.09,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "growth",
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 4.86,
+   "ex_now": 3.4,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "growth",
+   "ticker": "MU",
+   "name": "Micron",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -6.22,
+   "ex_now": -7.67,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "growth",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.51,
+   "ex_now": -0.94,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "growth",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 2.5,
+   "ex_now": 1.05,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "growth",
+   "ticker": "SKHY",
+   "name": "SK hynix",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": -3.33,
+   "ex_now": -4.79,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "double_kill",
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 1.38,
+   "ex_now": -0.08,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "double_kill",
+   "ticker": "INTC",
+   "name": "Intel",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.36,
+   "ex_now": -1.1,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "double_kill",
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.44,
+   "ex_now": -1.01,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "double_kill",
+   "ticker": "GOOG",
+   "name": "Alphabet",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 1.21,
+   "ex_now": -0.25,
+   "days": 1.0
+  },
+  {
+   "date": "2026-12-17",
+   "strategy": "double_kill",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "ret_1w": null,
+   "ex_1w": null,
+   "ret_1m": null,
+   "ex_1m": null,
+   "ret_3m": null,
+   "ex_3m": null,
+   "ret_now": 0.92,
+   "ex_now": -0.54,
+   "days": 1.0
+  },
+  {
    "date": "2026-12-16",
    "strategy": "focus",
    "ticker": "WDC",
@@ -435,9 +735,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.27,
-   "ex_now": 6.08,
-   "days": 1.0
+   "ret_now": 4.97,
+   "ex_now": 0.28,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -450,9 +750,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.14,
-   "ex_now": 7.95,
-   "days": 1.0
+   "ret_now": 8.11,
+   "ex_now": 3.41,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -465,9 +765,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 12.77,
-   "ex_now": 9.58,
-   "days": 1.0
+   "ret_now": 14.32,
+   "ex_now": 9.63,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -480,9 +780,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.6,
-   "ex_now": 8.41,
-   "days": 1.0
+   "ret_now": 12.85,
+   "ex_now": 8.16,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -495,9 +795,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.42,
-   "ex_now": 7.23,
-   "days": 1.0
+   "ret_now": 13.11,
+   "ex_now": 8.42,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -510,9 +810,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.24,
-   "ex_now": 4.05,
-   "days": 1.0
+   "ret_now": 0.57,
+   "ex_now": -4.12,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -525,9 +825,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.42,
-   "ex_now": 7.23,
-   "days": 1.0
+   "ret_now": 13.11,
+   "ex_now": 8.42,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -540,9 +840,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.23,
-   "ex_now": -0.97,
-   "days": 1.0
+   "ret_now": 3.23,
+   "ex_now": -1.47,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -555,9 +855,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.14,
-   "ex_now": 7.95,
-   "days": 1.0
+   "ret_now": 8.11,
+   "ex_now": 3.41,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -570,9 +870,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.97,
-   "ex_now": 1.78,
-   "days": 1.0
+   "ret_now": 6.6,
+   "ex_now": 1.9,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -585,9 +885,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.47,
-   "ex_now": 3.28,
-   "days": 1.0
+   "ret_now": 11.64,
+   "ex_now": 6.95,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -600,9 +900,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.24,
-   "ex_now": 4.05,
-   "days": 1.0
+   "ret_now": 0.57,
+   "ex_now": -4.12,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -615,9 +915,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.75,
-   "ex_now": 8.56,
-   "days": 1.0
+   "ret_now": 14.55,
+   "ex_now": 9.86,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -630,9 +930,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.6,
-   "ex_now": 3.41,
-   "days": 1.0
+   "ret_now": 3.05,
+   "ex_now": -1.65,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -645,9 +945,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.14,
-   "ex_now": 7.95,
-   "days": 1.0
+   "ret_now": 8.11,
+   "ex_now": 3.41,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -660,9 +960,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.76,
-   "ex_now": 1.57,
-   "days": 1.0
+   "ret_now": 6.71,
+   "ex_now": 2.02,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -675,9 +975,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 12.77,
-   "ex_now": 9.58,
-   "days": 1.0
+   "ret_now": 14.32,
+   "ex_now": 9.63,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -690,9 +990,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.21,
-   "ex_now": 6.02,
-   "days": 1.0
+   "ret_now": 9.6,
+   "ex_now": 4.91,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -705,9 +1005,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.26,
-   "ex_now": 1.06,
-   "days": 1.0
+   "ret_now": 4.72,
+   "ex_now": 0.02,
+   "days": 2.0
   },
   {
    "date": "2026-12-16",
@@ -720,9 +1020,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 5.09,
-   "ex_now": 1.9,
-   "days": 1.0
+   "ret_now": 6.36,
+   "ex_now": 1.66,
+   "days": 2.0
   },
   {
    "date": "2026-12-15",
@@ -735,9 +1035,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.55,
-   "ex_now": 2.15,
-   "days": 2.0
+   "ret_now": 9.11,
+   "ex_now": 3.19,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -750,9 +1050,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.79,
-   "ex_now": 6.39,
-   "days": 2.0
+   "ret_now": 11.21,
+   "ex_now": 5.29,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -765,9 +1065,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -2.18,
-   "ex_now": -6.58,
-   "days": 2.0
+   "ret_now": -3.01,
+   "ex_now": -8.93,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -780,9 +1080,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.02,
-   "ex_now": -1.38,
-   "days": 2.0
+   "ret_now": 8.4,
+   "ex_now": 2.48,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -795,9 +1095,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.29,
-   "ex_now": -2.11,
-   "days": 2.0
+   "ret_now": 3.85,
+   "ex_now": -2.06,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -810,9 +1110,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 15.68,
-   "ex_now": 11.28,
-   "days": 2.0
+   "ret_now": 8.49,
+   "ex_now": 2.57,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -825,9 +1125,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 20.63,
-   "ex_now": 16.23,
-   "days": 2.0
+   "ret_now": 23.57,
+   "ex_now": 17.65,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -840,9 +1140,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 5.12,
-   "ex_now": 0.72,
-   "days": 2.0
+   "ret_now": 6.15,
+   "ex_now": 0.24,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -855,9 +1155,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 23.52,
-   "ex_now": 19.12,
-   "days": 2.0
+   "ret_now": 20.15,
+   "ex_now": 14.23,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -870,9 +1170,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 14.03,
-   "ex_now": 9.63,
-   "days": 2.0
+   "ret_now": 15.79,
+   "ex_now": 9.87,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -885,9 +1185,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.46,
-   "ex_now": 5.07,
-   "days": 2.0
+   "ret_now": 14.78,
+   "ex_now": 8.86,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -900,9 +1200,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 15.56,
-   "ex_now": 11.16,
-   "days": 2.0
+   "ret_now": 18.45,
+   "ex_now": 12.54,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -915,9 +1215,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 15.68,
-   "ex_now": 11.28,
-   "days": 2.0
+   "ret_now": 8.49,
+   "ex_now": 2.57,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -930,9 +1230,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 16.48,
-   "ex_now": 12.08,
-   "days": 2.0
+   "ret_now": 12.6,
+   "ex_now": 6.68,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -945,9 +1245,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 23.52,
-   "ex_now": 19.12,
-   "days": 2.0
+   "ret_now": 20.15,
+   "ex_now": 14.23,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -960,9 +1260,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.45,
-   "ex_now": 5.05,
-   "days": 2.0
+   "ret_now": 11.48,
+   "ex_now": 5.56,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -975,9 +1275,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 23.11,
-   "ex_now": 18.72,
-   "days": 2.0
+   "ret_now": 24.81,
+   "ex_now": 18.89,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -990,9 +1290,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 14.17,
-   "ex_now": 9.77,
-   "days": 2.0
+   "ret_now": 14.58,
+   "ex_now": 8.66,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -1005,9 +1305,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 2.42,
-   "ex_now": -1.98,
-   "days": 2.0
+   "ret_now": 2.87,
+   "ex_now": -3.04,
+   "days": 3.0
   },
   {
    "date": "2026-12-15",
@@ -1020,9 +1320,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.32,
-   "ex_now": 1.92,
-   "days": 2.0
+   "ret_now": 7.6,
+   "ex_now": 1.69,
+   "days": 3.0
   },
   {
    "date": "2026-12-14",
@@ -1035,9 +1335,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -1.71,
-   "ex_now": -4.75,
-   "days": 3.0
+   "ret_now": 0.2,
+   "ex_now": -4.33,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1050,9 +1350,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.68,
-   "ex_now": -2.35,
-   "days": 3.0
+   "ret_now": 3.42,
+   "ex_now": -1.12,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1065,9 +1365,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 0.24,
-   "ex_now": -2.79,
-   "days": 3.0
+   "ret_now": 1.66,
+   "ex_now": -2.87,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1080,9 +1380,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 12.98,
-   "ex_now": 9.94,
-   "days": 3.0
+   "ret_now": 13.38,
+   "ex_now": 8.85,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1095,9 +1395,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -3.17,
-   "ex_now": -6.21,
-   "days": 3.0
+   "ret_now": -1.92,
+   "ex_now": -6.45,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1110,9 +1410,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 16.25,
-   "ex_now": 13.21,
-   "days": 3.0
+   "ret_now": 9.02,
+   "ex_now": 4.49,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1125,9 +1425,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 20.0,
-   "ex_now": 16.96,
-   "days": 3.0
+   "ret_now": 22.92,
+   "ex_now": 18.39,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1140,9 +1440,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.27,
-   "ex_now": 3.23,
-   "days": 3.0
+   "ret_now": 7.31,
+   "ex_now": 2.78,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1155,9 +1455,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 19.99,
-   "ex_now": 16.95,
-   "days": 3.0
+   "ret_now": 16.71,
+   "ex_now": 12.18,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1170,9 +1470,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 14.44,
-   "ex_now": 11.41,
-   "days": 3.0
+   "ret_now": 16.21,
+   "ex_now": 11.68,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1185,9 +1485,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.75,
-   "ex_now": 7.72,
-   "days": 3.0
+   "ret_now": 16.13,
+   "ex_now": 11.59,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1200,9 +1500,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 11.45,
-   "ex_now": 8.41,
-   "days": 3.0
+   "ret_now": 14.24,
+   "ex_now": 9.7,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1215,9 +1515,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 16.25,
-   "ex_now": 13.21,
-   "days": 3.0
+   "ret_now": 9.02,
+   "ex_now": 4.49,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1230,9 +1530,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.21,
-   "ex_now": 7.18,
-   "days": 3.0
+   "ret_now": 6.54,
+   "ex_now": 2.01,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1245,9 +1545,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 19.99,
-   "ex_now": 16.95,
-   "days": 3.0
+   "ret_now": 16.71,
+   "ex_now": 12.18,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1260,9 +1560,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.8,
-   "ex_now": 4.77,
-   "days": 3.0
+   "ret_now": 9.8,
+   "ex_now": 5.27,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1275,9 +1575,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 26.79,
-   "ex_now": 23.76,
-   "days": 3.0
+   "ret_now": 28.54,
+   "ex_now": 24.0,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1290,9 +1590,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 12.98,
-   "ex_now": 9.94,
-   "days": 3.0
+   "ret_now": 13.38,
+   "ex_now": 8.85,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1305,9 +1605,9 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 1.47,
-   "ex_now": -1.56,
-   "days": 3.0
+   "ret_now": 1.92,
+   "ex_now": -2.61,
+   "days": 4.0
   },
   {
    "date": "2026-12-14",
@@ -1320,608 +1620,308 @@
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.66,
-   "ex_now": 1.62,
-   "days": 3.0
+   "ret_now": 5.92,
+   "ex_now": 1.38,
+   "days": 4.0
   },
   {
    "date": "2026-12-11",
    "strategy": "focus",
    "ticker": "SHOP",
    "name": "Shopify",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 2.75,
+   "ex_1w": -0.58,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 3.32,
-   "ex_now": 1.47,
-   "days": 4.0
+   "ret_now": 2.75,
+   "ex_now": -0.58,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "focus",
    "ticker": "NET",
    "name": "Cloudflare",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 21.14,
+   "ex_1w": 17.81,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 18.3,
-   "ex_now": 16.45,
-   "days": 4.0
+   "ret_now": 21.14,
+   "ex_now": 17.81,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "focus",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 11.47,
+   "ex_1w": 8.15,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.9,
-   "ex_now": 9.06,
-   "days": 4.0
+   "ret_now": 11.47,
+   "ex_now": 8.15,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "focus",
    "ticker": "RIVN",
    "name": "Rivian",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 4.92,
+   "ex_1w": 1.6,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -1.34,
-   "ex_now": -3.18,
-   "days": 4.0
+   "ret_now": 4.92,
+   "ex_now": 1.6,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "focus",
    "ticker": "DELL",
    "name": "Dell",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 17.77,
+   "ex_1w": 14.44,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 16.28,
-   "ex_now": 14.43,
-   "days": 4.0
+   "ret_now": 17.77,
+   "ex_now": 14.44,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "oversold",
    "ticker": "MU",
    "name": "Micron",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 6.56,
+   "ex_1w": 3.23,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 13.62,
-   "ex_now": 11.77,
-   "days": 4.0
+   "ret_now": 6.56,
+   "ex_now": 3.23,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "oversold",
    "ticker": "SMCI",
    "name": "Super Micro",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 20.76,
+   "ex_1w": 17.43,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 17.89,
-   "ex_now": 16.04,
-   "days": 4.0
+   "ret_now": 20.76,
+   "ex_now": 17.43,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "oversold",
    "ticker": "NRG",
    "name": "NRG Energy",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 10.73,
+   "ex_1w": 7.4,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 9.65,
-   "ex_now": 7.81,
-   "days": 4.0
+   "ret_now": 10.73,
+   "ex_now": 7.4,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "oversold",
    "ticker": "STX",
    "name": "Seagate Technology Holdings PLC",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 20.42,
+   "ex_1w": 17.09,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 23.79,
-   "ex_now": 21.95,
-   "days": 4.0
+   "ret_now": 20.42,
+   "ex_now": 17.09,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "oversold",
    "ticker": "GEV",
    "name": "GE Vernova",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 19.38,
+   "ex_1w": 16.05,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 17.56,
-   "ex_now": 15.71,
-   "days": 4.0
+   "ret_now": 19.38,
+   "ex_now": 16.05,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "growth",
    "ticker": "PLTR",
    "name": "Palantir",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 13.59,
+   "ex_1w": 10.26,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 8.32,
-   "ex_now": 6.48,
-   "days": 4.0
+   "ret_now": 13.59,
+   "ex_now": 10.26,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "growth",
    "ticker": "NVDA",
    "name": "NVIDIA",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 10.73,
+   "ex_1w": 7.41,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 8.03,
-   "ex_now": 6.18,
-   "days": 4.0
+   "ret_now": 10.73,
+   "ex_now": 7.41,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "growth",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 11.47,
+   "ex_1w": 8.15,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 10.9,
-   "ex_now": 9.06,
-   "days": 4.0
+   "ret_now": 11.47,
+   "ex_now": 8.15,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "growth",
    "ticker": "MU",
    "name": "Micron",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 6.56,
+   "ex_1w": 3.23,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 13.62,
-   "ex_now": 11.77,
-   "days": 4.0
+   "ret_now": 6.56,
+   "ex_now": 3.23,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "growth",
    "ticker": "SKHY",
    "name": "SK hynix",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 2.65,
+   "ex_1w": -0.68,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.19,
-   "ex_now": 4.34,
-   "days": 4.0
+   "ret_now": 2.65,
+   "ex_now": -0.68,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "double_kill",
    "ticker": "ENPH",
    "name": "Enphase",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 8.23,
+   "ex_1w": 4.91,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 6.26,
-   "ex_now": 4.42,
-   "days": 4.0
+   "ret_now": 8.23,
+   "ex_now": 4.91,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "double_kill",
    "ticker": "ARM",
    "name": "Arm Holdings",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 24.4,
+   "ex_1w": 21.07,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 22.71,
-   "ex_now": 20.87,
-   "days": 4.0
+   "ret_now": 24.4,
+   "ex_now": 21.07,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "double_kill",
    "ticker": "INTC",
    "name": "Intel",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 7.59,
+   "ex_1w": 4.27,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 7.21,
-   "ex_now": 5.36,
-   "days": 4.0
+   "ret_now": 7.59,
+   "ex_now": 4.27,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "double_kill",
    "ticker": "NOW",
    "name": "ServiceNow",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": 5.22,
+   "ex_1w": 1.89,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": 4.75,
-   "ex_now": 2.91,
-   "days": 4.0
+   "ret_now": 5.22,
+   "ex_now": 1.89,
+   "days": 5.0
   },
   {
    "date": "2026-12-11",
    "strategy": "double_kill",
    "ticker": "VICI",
    "name": "VICI Properties",
-   "ret_1w": null,
-   "ex_1w": null,
+   "ret_1w": -1.51,
+   "ex_1w": -4.84,
    "ret_1m": null,
    "ex_1m": null,
    "ret_3m": null,
    "ex_3m": null,
-   "ret_now": -1.01,
-   "ex_now": -2.85,
-   "days": 4.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "focus",
-   "ticker": "AMAT",
-   "name": "Applied Materials",
-   "ret_1w": 9.99,
-   "ex_1w": 7.86,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 9.99,
-   "ex_now": 7.86,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "focus",
-   "ticker": "VRT",
-   "name": "Vertiv",
-   "ret_1w": 11.66,
-   "ex_1w": 9.53,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 11.66,
-   "ex_now": 9.53,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "focus",
-   "ticker": "CAT",
-   "name": "Caterpillar,",
-   "ret_1w": 7.44,
-   "ex_1w": 5.31,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 7.44,
-   "ex_now": 5.31,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "focus",
-   "ticker": "AMD",
-   "name": "AMD",
-   "ret_1w": 24.48,
-   "ex_1w": 22.35,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 24.48,
-   "ex_now": 22.35,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "focus",
-   "ticker": "LRCX",
-   "name": "Lam Research",
-   "ret_1w": 12.24,
-   "ex_1w": 10.12,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 12.24,
-   "ex_now": 10.12,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "oversold",
-   "ticker": "MU",
-   "name": "Micron",
-   "ret_1w": 21.14,
-   "ex_1w": 19.01,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 21.14,
-   "ex_now": 19.01,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "oversold",
-   "ticker": "SMCI",
-   "name": "Super Micro",
-   "ret_1w": 13.72,
-   "ex_1w": 11.59,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 13.72,
-   "ex_now": 11.59,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "oversold",
-   "ticker": "NRG",
-   "name": "NRG Energy",
-   "ret_1w": 8.02,
-   "ex_1w": 5.89,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 8.02,
-   "ex_now": 5.89,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "oversold",
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings PLC",
-   "ret_1w": 25.01,
-   "ex_1w": 22.88,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 25.01,
-   "ex_now": 22.88,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "oversold",
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "ret_1w": 16.4,
-   "ex_1w": 14.27,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 16.4,
-   "ex_now": 14.27,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "growth",
-   "ticker": "PLTR",
-   "name": "Palantir",
-   "ret_1w": 7.7,
-   "ex_1w": 5.57,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 7.7,
-   "ex_now": 5.57,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "growth",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "ret_1w": 9.72,
-   "ex_1w": 7.59,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 9.72,
-   "ex_now": 7.59,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "growth",
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "ret_1w": 20.58,
-   "ex_1w": 18.45,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 20.58,
-   "ex_now": 18.45,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "growth",
-   "ticker": "MU",
-   "name": "Micron",
-   "ret_1w": 21.14,
-   "ex_1w": 19.01,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 21.14,
-   "ex_now": 19.01,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "growth",
-   "ticker": "SKHY",
-   "name": "SK hynix",
-   "ret_1w": 9.79,
-   "ex_1w": 7.66,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 9.79,
-   "ex_now": 7.66,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "double_kill",
-   "ticker": "ENPH",
-   "name": "Enphase",
-   "ret_1w": 9.39,
-   "ex_1w": 7.26,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 9.39,
-   "ex_now": 7.26,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "double_kill",
-   "ticker": "ARM",
-   "name": "Arm Holdings",
-   "ret_1w": 26.61,
-   "ex_1w": 24.48,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 26.61,
-   "ex_now": 24.48,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "double_kill",
-   "ticker": "INTC",
-   "name": "Intel",
-   "ret_1w": 9.97,
-   "ex_1w": 7.84,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 9.97,
-   "ex_now": 7.84,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "double_kill",
-   "ticker": "NOW",
-   "name": "ServiceNow",
-   "ret_1w": -1.01,
-   "ex_1w": -3.14,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": -1.01,
-   "ex_now": -3.14,
-   "days": 5.0
-  },
-  {
-   "date": "2026-12-10",
-   "strategy": "double_kill",
-   "ticker": "GOOG",
-   "name": "Alphabet",
-   "ret_1w": 2.59,
-   "ex_1w": 0.46,
-   "ret_1m": null,
-   "ex_1m": null,
-   "ret_3m": null,
-   "ex_3m": null,
-   "ret_now": 2.59,
-   "ex_now": 0.46,
+   "ret_now": -1.51,
+   "ex_now": -4.84,
    "days": 5.0
   }
  ],
@@ -1932,7 +1932,7 @@
    "title": "价值投资派",
    "emoji": "🧓",
    "n": 0,
-   "pending": 12,
+   "pending": 13,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1942,7 +1942,7 @@
    "title": "成长股猎手",
    "emoji": "🚀",
    "n": 0,
-   "pending": 11,
+   "pending": 12,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1952,7 +1952,7 @@
    "title": "技术派交易员",
    "emoji": "📊",
    "n": 0,
-   "pending": 12,
+   "pending": 13,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1962,7 +1962,7 @@
    "title": "收息派老手",
    "emoji": "💰",
    "n": 0,
-   "pending": 12,
+   "pending": 13,
    "hit_rate": null,
    "bull_avg_excess": null
   },
@@ -1972,12 +1972,26 @@
    "title": "风控官·唱反调",
    "emoji": "🐻",
    "n": 0,
-   "pending": 12,
+   "pending": 13,
    "hit_rate": null,
    "bull_avg_excess": null
   }
  ],
  "panels": [
+  {
+   "date": "2026-12-17",
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "ratings": {
+    "value": "持有",
+    "growth": "强烈买入",
+    "technical": "持有",
+    "dividend": "持有",
+    "bear": "减持"
+   },
+   "ex_now": 1.05,
+   "days": 1.0
+  },
   {
    "date": "2026-12-16",
    "ticker": "NVDA",
@@ -1989,8 +2003,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 8.56,
-   "days": 1.0
+   "ex_now": 9.86,
+   "days": 2.0
   },
   {
    "date": "2026-12-15",
@@ -2003,8 +2017,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 11.16,
-   "days": 2.0
+   "ex_now": 12.54,
+   "days": 3.0
   },
   {
    "date": "2026-12-14",
@@ -2017,8 +2031,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 8.41,
-   "days": 3.0
+   "ex_now": 9.7,
+   "days": 4.0
   },
   {
    "date": "2026-12-11",
@@ -2031,8 +2045,8 @@
     "dividend": "持有",
     "bear": "减持"
    },
-   "ex_now": 6.18,
-   "days": 4.0
+   "ex_now": 7.41,
+   "days": 5.0
   },
   {
    "date": "2026-12-10",
@@ -2045,8 +2059,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 7.59,
-   "days": 5.0
+   "ex_now": 8.85,
+   "days": 6.0
   },
   {
    "date": "2026-12-09",
@@ -2059,8 +2073,8 @@
     "dividend": "持有",
     "bear": "减持"
    },
-   "ex_now": 4.57,
-   "days": 6.0
+   "ex_now": 5.73,
+   "days": 7.0
   },
   {
    "date": "2026-12-08",
@@ -2073,8 +2087,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 6.92,
-   "days": 7.0
+   "ex_now": 8.14,
+   "days": 8.0
   },
   {
    "date": "2026-12-07",
@@ -2087,8 +2101,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 5.63,
-   "days": 8.0
+   "ex_now": 6.82,
+   "days": 9.0
   },
   {
    "date": "2026-12-04",
@@ -2101,8 +2115,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": 0.63,
-   "days": 9.0
+   "ex_now": 1.68,
+   "days": 10.0
   },
   {
    "date": "2026-12-03",
@@ -2115,8 +2129,8 @@
     "dividend": "减持",
     "bear": "减持"
    },
-   "ex_now": -5.67,
-   "days": 10.0
+   "ex_now": -4.8,
+   "days": 11.0
   },
   {
    "date": "2026-12-02",
@@ -2129,8 +2143,8 @@
     "dividend": "持有",
     "bear": "减持"
    },
-   "ex_now": -6.43,
-   "days": 11.0
+   "ex_now": -5.57,
+   "days": 12.0
   },
   {
    "date": "2026-12-01",
@@ -2143,8 +2157,8 @@
     "dividend": "持有",
     "bear": "减持"
    },
-   "ex_now": -9.26,
-   "days": 12.0
+   "ex_now": -8.47,
+   "days": 13.0
   },
   {
    "date": "2026-11-30",
@@ -2157,8 +2171,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -7.67,
-   "days": 13.0
+   "ex_now": -6.84,
+   "days": 14.0
   },
   {
    "date": "2026-11-27",
@@ -2171,8 +2185,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -7.07,
-   "days": 14.0
+   "ex_now": -6.21,
+   "days": 15.0
   },
   {
    "date": "2026-11-25",
@@ -2185,8 +2199,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -7.92,
-   "days": 15.0
+   "ex_now": -7.06,
+   "days": 16.0
   },
   {
    "date": "2026-11-24",
@@ -2199,8 +2213,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -11.27,
-   "days": 16.0
+   "ex_now": -10.51,
+   "days": 17.0
   },
   {
    "date": "2026-11-23",
@@ -2213,8 +2227,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -15.97,
-   "days": 17.0
+   "ex_now": -15.32,
+   "days": 18.0
   },
   {
    "date": "2026-11-20",
@@ -2227,8 +2241,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": 5.61,
-   "days": 18.0
+   "ex_now": 6.84,
+   "days": 19.0
   },
   {
    "date": "2026-11-19",
@@ -2241,8 +2255,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -5.91,
-   "days": 19.0
+   "ex_now": -5.01,
+   "days": 20.0
   },
   {
    "date": "2026-11-18",
@@ -2255,8 +2269,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -7.0,
-   "days": 20.0
+   "ex_now": -6.15,
+   "days": 21.0
   },
   {
    "date": "2026-11-17",
@@ -2269,8 +2283,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -9.42,
-   "days": 21.0
+   "ex_now": -8.63,
+   "days": 22.0
   },
   {
    "date": "2026-11-16",
@@ -2283,8 +2297,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -8.8,
-   "days": 22.0
+   "ex_now": -8.0,
+   "days": 23.0
   },
   {
    "date": "2026-11-13",
@@ -2297,8 +2311,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -10.57,
-   "days": 23.0
+   "ex_now": -9.84,
+   "days": 24.0
   },
   {
    "date": "2026-11-12",
@@ -2311,8 +2325,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -11.89,
-   "days": 24.0
+   "ex_now": -11.19,
+   "days": 25.0
   },
   {
    "date": "2026-11-11",
@@ -2325,8 +2339,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -15.15,
-   "days": 25.0
+   "ex_now": -14.54,
+   "days": 26.0
   },
   {
    "date": "2026-11-10",
@@ -2339,8 +2353,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -14.11,
-   "days": 26.0
+   "ex_now": -13.46,
+   "days": 27.0
   },
   {
    "date": "2026-11-09",
@@ -2353,8 +2367,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -18.21,
-   "days": 27.0
+   "ex_now": -17.67,
+   "days": 28.0
   },
   {
    "date": "2026-11-06",
@@ -2367,8 +2381,8 @@
     "dividend": null,
     "bear": null
    },
-   "ex_now": -23.74,
-   "days": 28.0
+   "ex_now": -23.31,
+   "days": 29.0
   }
  ]
 }
