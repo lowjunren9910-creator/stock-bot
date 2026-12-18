@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17 21:30 UTC",
+ "updated": "2026-12-18 23:05 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 27,
+   "n": 25,
    "how": "RSS"
   },
   "FMT": {
@@ -18,7 +18,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -33,29 +33,27 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 82,
+   "n": 76,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 98,
+   "n": 100,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 28,
+   "n": 23,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-CN&gl",
+   "ok": true,
+   "n": 1,
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=e",
    "how": "Google 新闻"
   },
   "中国报": {

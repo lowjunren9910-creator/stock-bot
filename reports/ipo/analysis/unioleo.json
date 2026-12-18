@@ -9,20 +9,20 @@
  "proceeds_rm_m": 20.0,
  "pe": null,
  "pe_basis": null,
- "fy": [],
- "proceeds": [],
+ "fy": null,
+ "proceeds": null,
  "dividend_policy": null,
  "major_shareholders": null,
  "moratorium": null,
  "application_open": null,
  "application_close": null,
  "listing_date": "2026-12-22",
- "business_zh": "从事废旧轮胎回收业务，回收的轮胎材料供给再加工企业。",
- "model_zh": "通过回收废旧轮胎并出售再加工原料获取收入。",
+ "business_zh": "从事废旧轮胎回收业务，收集、处理并将轮胎转化为再生橡胶等产品，客户包括轮胎制造商、道路工程和其他再生材料需求方。",
+ "model_zh": "通过回收废胎获取原料，进行再加工后销售再生橡胶及相关产品获取收入。",
  "strengths_zh": [],
  "risks_zh": [],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），Unioleo Holdings Berhad 以每股0.20马币募集约RM20百万，发行100百万股，上市于2026‑12‑22，属于ACE 市场。公司主营废旧轮胎回收，估值以募集金额计较为低估，但缺乏财务数据及盈利预测，估值合理性与未来盈利仍存不确定性。",
+ "summary_zh": "根据新闻（未读招股书），Unioleo Holdings 计划以每股 0.20 马币的价格募集 RM20 百万，发行 1.00 亿股，新股认购倍数为 1.16 倍，上市于 2026‑12‑22。公司专注废胎回收，属环保再利用领域，估值看似较低，但缺乏财务数据、盈利情况及股东结构等信息，导致对其估值合理性和后市表现存有较大不确定性。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -62,5 +62,5 @@
   "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-12"
+ "analyzed": "2026-12-19"
 }
