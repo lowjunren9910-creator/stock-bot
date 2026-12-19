@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19 02:39 UTC",
+ "updated": "2026-12-19 08:37 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 26,
+   "n": 28,
    "how": "RSS"
   },
   "FMT": {
@@ -18,7 +18,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -33,17 +33,17 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 74,
+   "n": 77,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 100,
+   "n": 74,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 24,
+   "n": 20,
    "how": "Google 新闻"
   },
   "南洋商报": {
