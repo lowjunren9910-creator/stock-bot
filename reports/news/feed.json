@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:38 UTC",
+ "updated": "2026-12-19 14:40 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,172 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "71535066230f1e10",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制可能导致订单下降和供应链中断"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过多元化市场和内部研发缓解长期影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国加强芯片出口管制，针对 Nvidia 及相关企业",
+   "analysis": "美国国会拟进一步收紧对芯片技术的出口限制，源于近期 Nvidia 相关的合规争议；通过限制高端芯片及 AI 设计软件的出口，可能抑制 Nvidia 的海外收入并提升合规成本。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US Congress eyes tightened chip controls after Nvidia scandal",
+     "source": "AFP.com",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tV3VaTDFvRGFTNnJLZHRYV3BYNTdzdGh1Y1lBWGs5NHZWZkF3WnQyUThOLXZPZXJQakIyUE9jZTBVWE81VTNpMldmcw?oc=5",
+     "published": "2026-12-19T12:26:27Z"
+    },
+    {
+     "title": "US adds 13 more Singapore firms, including Aolani Cloud, to export control Entity List",
+     "source": "联合早报",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVFsWlJtSzFJRUU1M09UOW1LbmE0SHN0eEFqZGViQTNDRTNNblgtd29Hejg0LTlnZW11ZVFzN3diUkt1OTl4a2J4ZmlWdDNxbHl0NE16TXNOZS1JVFhGM1RmZmdkU2hFRmxTc2tubkVrOWI0MkQtXzgwMEc0RG5SY3RZWVBlYUVJWjZQYXBjSGhKeTNyWUc1RVZObkFPVHpoenFSOWJ1VUh4Z1VfWUNKRGJMZTd6TVBvQmJWVURlM19rUmJidFZr?oc=5",
+     "published": "2026-12-19T13:52:54Z"
+    }
+   ],
+   "published": "2026-12-19T13:52:54Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "8cd524e60d019123",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "中国市场需求受限"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "印度等新兴市场需求可能提升"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美国 AI 监管新红线，对中国严厉、对印度宽松",
+   "analysis": "美国对 AI 技术实施更严格的出口审查，尤其限制向中国提供先进算力平台；此举可能提升印度等新兴市场的 AI 需求，间接影响 Nvidia 的区域销售结构。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US AI crackdown: Red lines for China, green light for India",
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWtPOUJESXVEdGloZ0lDX2gtSHJFYlJUV3FtOGhadGVwRU5hdENPWVFMaVNFZ0NLZVFPM3psTldaemRlZ3hNQTJ4UmxpTmJYTUhnd2hNdE0teVJtZ0p1U1ZOb3Rhc3ktUWFjcHp6NzluM0hWTnRvWEFtTEwyVjczZVk0YUFsV3pOajlhdmdHT043bm92MFJYYjhaM3RvbzJGZGhsS1o3QklUeWgxZ3VvUXJtQVB0c0xxd2xPTG9CdDF0SmFfNVdV0gHMAUFVX3lxTFBUR01JYTNjLWVBVThLb2MzZmdQTTYwbkhXcWozREJ6aml6eEdsUFJUQ3Z5VzByU3AtRTdic2JVcjNxRDBWTFV6YWFJYThwVVFZVktTb1ZxUGNYYkxRMFluQ0Z1TEJnLW1QN2dra1Z0cjhWX21fZ09HWUUzTnpXX01kMXo2a25yVjBHc1RlNFEtNWE1VHZycFNNamdsbEdUdjFZYzBQWjVZemNSb3k3VVJKQlQ5NXItU0ZPQTRVeHRFRXgxa3hxYmVZMEdjSw?oc=5",
+     "published": "2026-12-19T13:08:00Z"
+    }
+   ],
+   "published": "2026-12-19T13:08:00Z",
+   "topic": "宏观",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "83574772e0f0127d",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "英伟达投资的云公司被列入实体清单",
+   "analysis": "英伟达此前对一家云服务公司进行投资，该公司近期被美国商务部列入实体清单，限制向其出口技术。此举可能影响英伟达在云业务的合作和收入。",
+   "short_term": {
+    "view": "利空",
+    "why": "监管限制可能导致相关业务收入短期下降，股价在未来几天至几周受压"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若实体清单持续，英伟达在云计算生态的布局受阻，长期盈利增长潜力受限"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lteVQwekc0WV9SUm5NRUtRRlBrQWtTZEJGZVlRZ1B4N2hDM0xrMGNTWlRKam5Mb0RlcVVCT2swRlhsVGxFYUE2TmRzOWVpQTdERUwyaWJRaU1la2NFMHAxQWIyU093TlVSMWRYNHU2eE1oQm4yMU5xR0F0ZDZYWmt0Rml2SjB5QTUzWGtBMXd1a2VKQlhwNmgtcEJhZw?oc=5",
+     "published": "2026-12-19T13:03:39Z"
+    }
+   ],
+   "published": "2026-12-19T13:03:39Z",
+   "price": {
+    "price": 141.22,
+    "chg_1d": 2.5,
+    "chg_1w": 10.73,
+    "chg_1m": -6.45
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "95053dda1dc2c5b8",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Maybank因周六系统故障恢复服务，现金及二维码支付受影响",
+   "analysis": "本周六马来亚银行出现系统故障，导致客户无法使用现金、二维码等支付方式，餐饮、加油等日常消费受阻，随后银行紧急恢复服务。",
+   "short_term": {
+    "view": "利空",
+    "why": "服务中断可能在未来几天导致客户流失及负面情绪，短期股价承压"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若系统问题快速修复并加强防护，对一年以上业务和盈利影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "No cash, no QR, no way to pay: Maybank restores services after Saturday banking disruption",
+     "source": "Malay Mail",
+     "link": "https://www.malaymail.com/news/money/2026/12/19/no-cash-no-qr-no-way-to-pay-maybank-restores-services-after-saturday-banking-disruption/247820",
+     "published": "2026-12-19T09:41:00Z"
+    }
+   ],
+   "published": "2026-12-19T09:41:00Z",
+   "price": {
+    "price": 9.89,
+    "chg_1d": -0.4,
+    "chg_1w": -1.1,
+    "chg_1m": -0.4
+   },
+   "topic": "其他",
+   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/19/380614.webp",
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/19/380614.webp"
+  },
   {
    "type": "macro",
    "id": "f599915a9e2826c9",
@@ -271,45 +437,6 @@
    "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
   },
   {
-   "id": "abad52b785648b3a",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 2,
-   "headline_zh": "SpaceX新发32亿美元债券将Nvidia芯片作抵押",
-   "analysis": "SpaceX在最新一轮债务发行中以Nvidia的芯片作抵押，导致其债券收益率接近垃圾级。此举间接暴露了Nvidia在AI硬件供应链中的关键地位。",
-   "short_term": {
-    "view": "中性",
-    "why": "短期内可能引发市场对Nvidia供应链需求的关注，但对股价影响有限"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "长期来看，成为大型企业融资的抵押资产提升了Nvidia在行业中的话语权"
-   },
-   "confidence": "中",
-   "articles": [
-    {
-     "title": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/",
-     "published": "2026-12-19T07:50:02Z"
-    }
-   ],
-   "published": "2026-12-19T07:50:02Z",
-   "price": {
-    "price": 141.22,
-    "chg_1d": 2.5,
-    "chg_1w": 10.73,
-    "chg_1m": -6.45
-   },
-   "topic": "业务扩张",
-   "img": "https://s.yimg.com/lo/mysterio/api/946d12331cc25e87b8c995b5cbea761bf5a761992f603f83d384a95e9d3b63aa/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F392ea0d772ea039577c237c19a6f8233.jpg",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/946d12331cc25e87b8c995b5cbea761bf5a761992f603f83d384a95e9d3b63aa/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F392ea0d772ea039577c237c19a6f8233.jpg"
-  },
-  {
    "id": "970febec1b56e97e",
    "ticker": "NVDA",
    "name": "NVIDIA",
@@ -386,45 +513,6 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "c510eba3c3e78d8c",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "前 Nvidia 高管 Alice Huang 失踪 引发情报与道德担忧",
-   "analysis": "CNN 报道称与 Jensen Huang 有不正当关系的前员工 Alice Huang 突然失联，且据称与中国情报机构有关联。这可能对 Nvidia 的声誉产生负面影响。",
-   "short_term": {
-    "view": "利空",
-    "why": "舆论发酵期间可能导致股价在数天内下跌"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "如公司及时澄清并无业务关联，长期影响有限"
-   },
-   "confidence": "中",
-   "articles": [
-    {
-     "title": "Where Is Alice Huang?",
-     "source": "CNN Business",
-     "link": "https://www.cnn.com/2026/12/19/business/video/where-is-alice-huang-will-ripley-digvid-hnk?cid=external-feeds_iluminar_yahoo",
-     "published": "2026-12-19T05:42:27Z"
-    }
-   ],
-   "published": "2026-12-19T05:42:27Z",
-   "price": {
-    "price": 141.22,
-    "chg_1d": 2.5,
-    "chg_1w": 10.73,
-    "chg_1m": -6.45
-   },
-   "topic": "监管法律",
-   "img": "https://media.zenfs.com/en/cnn_business_videos_909/879ba4ae7d90b4bb69175d3d97c2c068.jpg",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://media.zenfs.com/en/cnn_business_videos_909/879ba4ae7d90b4bb69175d3d97c2c068.jpg"
   },
   {
    "type": "macro",
@@ -8061,7 +8149,7 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 28,
+   "n": 26,
    "how": "RSS"
   },
   "FMT": {
@@ -8076,7 +8164,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 98,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -8086,17 +8174,17 @@
   },
   "The Star": {
    "ok": true,
-   "n": 100,
+   "n": 94,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 77,
+   "n": 64,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 74,
+   "n": 48,
    "how": "Google 新闻"
   },
   "星洲日报": {
