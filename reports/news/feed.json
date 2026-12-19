@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 14:40 UTC",
+ "updated": "2026-12-19 18:52 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,289 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "310cba4f485b070a",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia 股价跳涨近12%，市场估值出现大幅回调，出现买入机会",
+   "analysis": "Nvidia 在当天盘中涨近12%，为自去年11月以来最大单日涨幅；同时股价已回落至约137美元，估值大幅压低，分析师建议逢低买入。",
+   "short_term": {
+    "view": "利好",
+    "why": "短期内情绪回暖和估值吸引可能推动股价继续上行几天至数周"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若估值修复且AI需求持续，公司的盈利增长前景仍然强劲，长期趋势向好"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia jumped almost 12%, its best day since Nov. 23, and the 16 largest U.S.-listed chipmakers added roughly $900 billion in market value. See link below ⬇️\n\n📸 Andrew Kelly, REUTERS",
+     "source": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLW1DMm5Zd3JqYkFEN2hrMTJQV0ZoX1RoZjIwYWVEbkV0QmhvVG1Qd29KUGFtaXVuRXA3bENoUVAwcHZvR18wZVpKbzRhbHk4N05HaF9ya3FabkJ2UkJ0aEFmMnFncHZaMzYteDVVYzJBUW9SdzN0bDV2eHlvNm9Bc3JQMXNZa0VRNlByckVoMzA4SU00UjYwY0ZTRVhvNHNxek1SVC1fOWVHQ0lOWUk5SHJXMWRrWXZxZy1WeERRdDdtRnVLNG5SZHI4UEhHM05xYVRnS0tScERISTdGSFh1Vw?oc=5",
+     "published": "2026-12-19T18:30:08Z"
+    },
+    {
+     "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/",
+     "published": "2026-12-19T18:25:02Z"
+    },
+    {
+     "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/",
+     "published": "2026-12-19T17:53:01Z"
+    }
+   ],
+   "published": "2026-12-19T18:30:08Z",
+   "price": {
+    "price": 141.22,
+    "chg_1d": 2.5,
+    "chg_1w": 10.73,
+    "chg_1m": -6.45
+   },
+   "topic": "业绩",
+   "img": "https://s.yimg.com/lo/mysterio/api/a95b46ed7c3ea8f77e3a72b42f8e72e0cbeecf0a93105c3f2f0e9494a3983a7e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F65a3647a5fe5b591a44d3679be47eaa6.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/a95b46ed7c3ea8f77e3a72b42f8e72e0cbeecf0a93105c3f2f0e9494a3983a7e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F65a3647a5fe5b591a44d3679be47eaa6.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "f85fd12494b8b938",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本上升压缩净息差"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "利率上升可能转嫁至贷款客户"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "债务利息成本提升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期需求相对稳定"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美联储再次加息，暗示未来继续加息",
+   "analysis": "美联储提升关键利率，导致全球资金成本上升。对马来亚银行等地区性银行意味着贷款利率上调、融资成本增加；对马来西亚电力公司Tenaga Nasional来说，债务融资成本上升，资本支出压力加大。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+     "published": "2026-12-19T17:46:01Z"
+    },
+    {
+     "title": "Federal Reserve lifts key interest rate, signals more hikes to come",
+     "source": "Eagle-Tribune",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVdObXZ6Q3poTzVka3l6VU1tNm05X2ttQXNtTjQtVDJtLWlJRVc3dERrdDVvUTlhM0lOWkJPYjlrZjNWUFBjTk1jbTBFV2kwNUM4RlRVb2VXeE9MRmtCUVBZYnI0c25QMVhIUlREb1ItUVZIeXZvMW96ZWhRWDlTU0ZNa001R1ZPWkFpbmw1aEYzZVBxZWhVLUtjRHV2X0tENG5CMm1oV1pJV1dqWlhScFRlakRnZHY1Tjh0eklvdUVKeHV6d185ODZDdVFJeEt2b2UwQWU1aHhCWURwdnJ0UHVVNjctS09TT0RhaHpRUEk?oc=5",
+     "published": "2026-12-19T15:00:00Z"
+    }
+   ],
+   "published": "2026-12-19T17:46:01Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "257ac970658e3b27",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制压制销量"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "长期市场份额受阻"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国强化芯片出口管制，中国企业受限",
+   "analysis": "美国对芯片及相关技术出口实施更严监管，涉及对华高性能芯片限制，直接影响NVIDIA的AI芯片出货与收入预期。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia board consulted US national security officials before Huang's return",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+     "published": "2026-12-19T15:58:27Z"
+    },
+    {
+     "title": "Jensen Huang reportedly lobbied US government for years against tighter controls on chip exports to China",
+     "source": "联合早报",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVWkzeGtDcDJDc2JRZHkwbjRvS2FrMWIxZUVESlVQUk1BdWVDUEJUX0FFUXcwWWlfYWNlcGpnZ0g2b3RnQXVGOXBuVzY5VXowQ3hjZkFZZnl4VjdpalZDb1pYa0txSDhSdHhLcHJ2ZDZXNG85T0k1SFE5bDktVXd1RzNTR1A2dFQ0ZUJOaEJBcFpuQ1JvWHRPa205cF9aREhFaGxzU3B3V0g0dTk4MHQtT2RobHRuU3RXc25RZ1V0TUpfcnphTGhfc2doY2RQUHd3?oc=5",
+     "published": "2026-12-19T15:05:19Z"
+    },
+    {
+     "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
+     "published": "2026-12-19T13:17:31Z"
+    }
+   ],
+   "published": "2026-12-19T15:58:27Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "337f50e3ab0526a6",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "AI 资本支出贡献 S&P 500 约一半增长，Nvidia 贡献约四分之一",
+   "analysis": "高盛指出，2026 年 AI 资本支出约占标普 500 收益增长的 50%，其中 Nvidia 单独贡献约 25%，显示其在行业增长中的核心地位。",
+   "short_term": {
+    "view": "利好",
+    "why": "行业资金流入提升短期需求，股价可能在数周内受益"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的 AI 资本支出将巩固 Nvidia 长期收入和利润增长"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9",
+     "published": "2026-12-19T15:52:08Z"
+    }
+   ],
+   "published": "2026-12-19T15:52:08Z",
+   "price": {
+    "price": 141.22,
+    "chg_1d": 2.5,
+    "chg_1w": 10.73,
+    "chg_1m": -6.45
+   },
+   "topic": "行业动态",
+   "img": "https://s.yimg.com/lo/mysterio/api/6b6b794732d5268b1bc81431a7d2db3c6520ff3e9be210a1774fc325071c0af4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc8b8b134d0e745f1aa628ac37e334e34",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/6b6b794732d5268b1bc81431a7d2db3c6520ff3e9be210a1774fc325071c0af4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc8b8b134d0e745f1aa628ac37e334e34"
+  },
+  {
+   "id": "6590e0e2d6554e90",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "潜在 500亿美元罚款与数据中心禁令成 Nvidia 重大风险",
+   "analysis": "分析师指出，若监管部门对 Nvidia 处以最高 500亿美元罚款，或出现数据中心禁令，将对公司财务和业务产生重大冲击。",
+   "short_term": {
+    "view": "利空",
+    "why": "负面消息可能在数天内压低股价，导致短线回调"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若罚款实际规模远低于预期或监管压力缓和，长期影响有限"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/nvidia-can-pay-a-50-billion-fine-per-josh-brown-a-data-center-moratorium-is-the-real-threat?ref=yahoofinance&tlnk=yf-261219-w7ccfj73",
+     "published": "2026-12-19T15:21:38Z"
+    }
+   ],
+   "published": "2026-12-19T15:21:38Z",
+   "price": {
+    "price": 141.22,
+    "chg_1d": 2.5,
+    "chg_1w": 10.73,
+    "chg_1m": -6.45
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/9c0b4e4de2b5c7eff42abfad9d20f0fd2d950a842cf62547a6de0a93f6039b66/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F6d4c5dfa271c6347abeb7748af294e29",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/9c0b4e4de2b5c7eff42abfad9d20f0fd2d950a842cf62547a6de0a93f6039b66/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F6d4c5dfa271c6347abeb7748af294e29"
+  },
+  {
+   "type": "macro",
+   "id": "30abb979782f0c99",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "交易量受限导致手续费下降"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "限制为临时措施，长期影响有限"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚银行业临时设限每笔交易上限RM10,000",
+   "analysis": "监管部门为保障数字支付安全，暂时将单笔交易上限设为RM10,000，可能抑制银行的交易手续费收入和客户活跃度。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Banking, payment services industry imposes temporary RM10,000 transaction limit to safeguard digital payments",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWVdhRUZaVkQxZ0h6ejhONUM0cFY0UDlLLV9KaUhWSEVVZTZsaDg5UnJZZGV4TjNnbUd4aHhfamdXR0JWZm5hakh4VThITEVUYTc3cmlVNU1YN2ZiRThURlpPT3JWRzFObmRuWVI5SHhEMGZ2OHFveWkxV2ZmS3h5dmRVWHh0WFhHVjhJam5QMUZIZndQakFrOXN1cldoVkFzdngyOV9MWFY5ZnVUclBUUVlhOXJvaWk0ZmJYOFJDM2FrQ2h4YktISHJxb3lydUJZS3ZkSG9ubXllYlRDQzFIWjdVbE5DUQ?oc=5",
+     "published": "2026-12-19T14:12:01Z"
+    }
+   ],
+   "published": "2026-12-19T14:12:01Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "71535066230f1e10",
@@ -169,45 +452,6 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "95053dda1dc2c5b8",
-   "ticker": "1155.KL",
-   "name": "Maybank",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "Maybank因周六系统故障恢复服务，现金及二维码支付受影响",
-   "analysis": "本周六马来亚银行出现系统故障，导致客户无法使用现金、二维码等支付方式，餐饮、加油等日常消费受阻，随后银行紧急恢复服务。",
-   "short_term": {
-    "view": "利空",
-    "why": "服务中断可能在未来几天导致客户流失及负面情绪，短期股价承压"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "若系统问题快速修复并加强防护，对一年以上业务和盈利影响有限"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "No cash, no QR, no way to pay: Maybank restores services after Saturday banking disruption",
-     "source": "Malay Mail",
-     "link": "https://www.malaymail.com/news/money/2026/12/19/no-cash-no-qr-no-way-to-pay-maybank-restores-services-after-saturday-banking-disruption/247820",
-     "published": "2026-12-19T09:41:00Z"
-    }
-   ],
-   "published": "2026-12-19T09:41:00Z",
-   "price": {
-    "price": 9.89,
-    "chg_1d": -0.4,
-    "chg_1w": -1.1,
-    "chg_1m": -0.4
-   },
-   "topic": "其他",
-   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/19/380614.webp",
-   "sector": "Financial Services",
-   "photo_key": "bank",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/19/380614.webp"
   },
   {
    "type": "macro",
@@ -8164,7 +8408,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 96,
+   "n": 97,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -8174,22 +8418,22 @@
   },
   "The Star": {
    "ok": true,
-   "n": 94,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 64,
+   "n": 62,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 48,
+   "n": 53,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 20,
+   "n": 18,
    "how": "Google 新闻"
   },
   "南洋商报": {
