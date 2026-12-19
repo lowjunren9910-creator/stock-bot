@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:52 UTC",
+ "updated": "2026-12-19 22:32 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,186 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "796ad1a4173a8f71",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制削减美国以外市场的销量"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过渠道多元化和技术迭代逐步缓解"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国众议院将投票收紧芯片出口并将47家实体列入出口黑名单",
+   "analysis": "美国加强对高性能芯片的出口管制，限制对特定国家和实体的销售，可能导致NVDA的AI芯片出口受限，短期收入受压。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "House Plans To Vote on Monday To Tighten Chip Exports",
+     "source": "The New York Sun",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEN1WUliR0g1OHRYNVNmd0ZIOXJNSVZRajQzd3RsQ3ZlOERDWF9VZ21nS21DSzNRcWlHRHJycm5hNUZxOEVJQlEzTXZiQmxkREc3alV0T0M0X0daU284MHhrcmVYYVFYb0FWUmJBUVJPdnljeDZhTlo5MlpaZUZ4TjdnNnRkS0RRWURJ?oc=5",
+     "published": "2026-12-19T22:09:21Z"
+    },
+    {
+     "title": "Commerce adds 47 foreign entities to export blacklist amid chip smuggling concerns",
+     "source": "KOKI FOX 23",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWpCZTNvUFBFMDZrb28zUlo4Zk5Jb0xiMGNneDBMcThpMXlvNEFiMS1DOHdaQlZibmpab2t1YVAtakxjNktHQTNScmhua1BPRlhzRU1Sam5KUFRfbXE3NXlnQzZPQVBUTzVzR1ZjOWlqOFY3MHBZSHlzam9OSmFHOUhURzE1YVZ6ZTJtcENrMWs5cGNsTTNHNk1PejVWTkE4SjZLc3hYVlQyWVF6YldKd01zWHh1dGVNY3c?oc=5",
+     "published": "2026-12-19T19:37:27Z"
+    }
+   ],
+   "published": "2026-12-19T22:09:21Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "eb3e8b8a19160ab1",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利空",
+      "why": "产品售价下跌压缩利润空间"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期需求稳健，价格波动可通过对冲平抑"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "马来西亚棕榈油期货价格下跌",
+   "analysis": "棕榈油期货价格下降直接压低原料成本和销售价格，影响PPB集团旗下的棕榈油及谷物业务利润。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Malaysian palm oil futures lower",
+     "source": "Business Recorder",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0eFIycU9EV3BFVmloMzVGYXM4R25kTjJvSmR0QmpZN0dFcVRWTTB5b1dPOUdoZ0Y5UHZ3alIzUm10SDd4WkpfVEM4UHdiUlphS3NhTE54R3BNaThJWUNWUTNUOVFVNFE1eHdtNFJackVUenpvVjZlNk51eUrSAVZBVV95cUxORnVNYzktbnRKT3d0bjNaVy1kRWNkS08wOUFvd1QxSW83VHJ4dUU3RW45dnBZc2RsMlF6b3RpUUF5ZWQ1YTZJTXVWTHN3ZzJpRVBHaXJBQQ?oc=5",
+     "published": "2026-12-19T21:19:18Z"
+    }
+   ],
+   "published": "2026-12-19T21:19:18Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "4d362b6b46b8ec52",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "美国芯片政策转向聚焦AI基础设施，推动Nvidia搜索热度上升",
+   "analysis": "多篇报道提到美国政府的芯片政策正向AI基础设施倾斜，市场因此对Nvidia的AI需求预期上升，导致相关搜索和关注度提升。此类宏观政策变化对Nvidia的长期增长有积极暗示。",
+   "short_term": {
+    "view": "利好",
+    "why": "政策利好消息在短期内可能再推高股价，预计几天到几周内出现小幅上涨"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的AI基础设施需求和政策支持有望在一年以上提升Nvidia的业务规模和盈利能力"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONTZRMzZhaEhJOGN4Y04wa1dwWmZyZkJpc1pPc2RweUtyaEFVMWh6OW5lRXZhdUhBT0hhcWNZV05KZWFvbXdIeG1VcnV2NzRaQjJwUi0tYllrOWZxMVV6ZVNvQm85M1kxZkNzRnZ6Sjcxb0JpRWlUdFQtRFZQWDZqOGRhNjZfWG1ESzVYX2p6MHZGeG5JaGpUU3BCV3g?oc=5",
+     "published": "2026-12-19T21:12:01Z"
+    },
+    {
+     "title": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+     "published": "2026-12-19T19:12:59Z"
+    },
+    {
+     "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html",
+     "published": "2026-12-19T21:08:12Z"
+    }
+   ],
+   "published": "2026-12-19T21:12:01Z",
+   "price": {
+    "price": 141.22,
+    "chg_1d": 2.5,
+    "chg_1w": 10.73,
+    "chg_1m": -6.45
+   },
+   "topic": "行业动态",
+   "img": "https://s.yimg.com/lo/mysterio/api/e79477deccf5c47fe5b0cfb8c03f751114baea9b8edfa651ac1421b3fccfad89/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F3730f7340ade4524431170038c298305.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/e79477deccf5c47fe5b0cfb8c03f751114baea9b8edfa651ac1421b3fccfad89/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F3730f7340ade4524431170038c298305.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "346b51846fd46aff",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "中国市场订单受限"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "加速多元化市场和产品线"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "Nvidia因中国审查加强重新布局AI芯片销售",
+   "analysis": "美国对华高性能芯片审查升级，促使NVDA调整在华业务，短期可能导致订单下降，长期有望通过新市场布局恢复增长。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Why Is Nvidia (NVDA) Reworking AI Chip Sales As China Scrutiny Grows?",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWVBMFBSXzIzN3lscDMwWko3SzU3elA3UUNVN1I4S1E4OVM1UHF2Y2d3ZTBKMkFudkc3TkViQnp4X2RLbmNxUnNLWjZmb1plRHBhbDFIaC04WTlmb21WbkdoalIxaEVhb3EwY0ZoWkYyNkdyMmNaVmlqbi1YYWJiel9qNDVCdEdRWGFpejNZY3RqbjVhV1VaT2xtYlZhSnU3YTJsUkh0Wk5SYXhFc2NKWE54TzROS2hTZVAxU3ZiRlNBRnNZWmdwdEtGRdIB0AFBVV95cUxQSFlpN3lncjFSUnktN2ZoSGJsUlpJeElmV2N1N2VaTUppeEh1WU5zMjZHYXZJempwSi1UbDhNOFFKZFZIbkJ1bjNTaUZWcTdJZmZHTnl3UzhnZnFaOHJSeFZsYjlDWWJVYVY2LUdNNjViY0FjOXI5WU5wOUVSYzRuQ1VfVjZnQ3lyYnNteGV3OG91M0xQbEJKSEZPbkR4QlZjd1lLRHV3REUya2hNb3ViRXJnRHFoZnB1R0pqRXYyczJrdzd2VDRvN0g3Y2NXakZY?oc=5",
+     "published": "2026-12-19T19:12:12Z"
+    }
+   ],
+   "published": "2026-12-19T19:12:12Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "id": "310cba4f485b070a",
    "ticker": "NVDA",
@@ -206,45 +386,6 @@
    "topic": "宏观",
    "photo_key": "semis",
    "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "337f50e3ab0526a6",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "AI 资本支出贡献 S&P 500 约一半增长，Nvidia 贡献约四分之一",
-   "analysis": "高盛指出，2026 年 AI 资本支出约占标普 500 收益增长的 50%，其中 Nvidia 单独贡献约 25%，显示其在行业增长中的核心地位。",
-   "short_term": {
-    "view": "利好",
-    "why": "行业资金流入提升短期需求，股价可能在数周内受益"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "持续的 AI 资本支出将巩固 Nvidia 长期收入和利润增长"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9",
-     "published": "2026-12-19T15:52:08Z"
-    }
-   ],
-   "published": "2026-12-19T15:52:08Z",
-   "price": {
-    "price": 141.22,
-    "chg_1d": 2.5,
-    "chg_1w": 10.73,
-    "chg_1m": -6.45
-   },
-   "topic": "行业动态",
-   "img": "https://s.yimg.com/lo/mysterio/api/6b6b794732d5268b1bc81431a7d2db3c6520ff3e9be210a1774fc325071c0af4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc8b8b134d0e745f1aa628ac37e334e34",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/6b6b794732d5268b1bc81431a7d2db3c6520ff3e9be210a1774fc325071c0af4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc8b8b134d0e745f1aa628ac37e334e34"
   },
   {
    "id": "6590e0e2d6554e90",
@@ -8398,7 +8539,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 50,
+   "n": 48,
    "how": "RSS"
   },
   "Business Today": {
@@ -8408,7 +8549,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -8418,7 +8559,7 @@
   },
   "The Star": {
    "ok": true,
-   "n": 100,
+   "n": 98,
    "how": "Google 新闻"
   },
   "The Edge": {
@@ -8428,12 +8569,12 @@
   },
   "NST": {
    "ok": true,
-   "n": 53,
+   "n": 45,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 18,
+   "n": 19,
    "how": "Google 新闻"
   },
   "南洋商报": {
