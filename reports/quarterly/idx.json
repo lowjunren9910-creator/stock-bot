@@ -2,13 +2,11 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-18",
- "generated_at": "2026-12-18 16:31 WIB",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21 16:31 WIB",
  "tracked": 108,
  "universe_size": 110,
- "new_today": [
-  "TBIG.JK"
- ],
+ "new_today": [],
  "recent": [
   "TBIG.JK",
   "MDKA.JK",
