@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 18:31 UTC",
+ "updated": "2026-12-21 18:46 UTC",
  "stocks": [
   {
    "ticker": "1155.KL",
@@ -65,11 +65,11 @@
     "change_pct": 6
    },
    "triggered": [],
-   "price": 141.795,
-   "change_pct": 0.41,
-   "rsi": 46.5,
+   "price": 141.755,
+   "change_pct": 0.38,
+   "rsi": 46.4,
    "date": "2026-12-21",
-   "chg_1m": -2.87,
+   "chg_1m": -2.89,
    "high_6m": 243.37,
    "low_6m": 118.25
   }
