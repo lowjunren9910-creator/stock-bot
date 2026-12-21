@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:43 UTC",
+ "updated": "2026-12-21 19:57 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,239 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "bfc71ce627cf4234",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "政治不确定性可能抑制信贷需求和资产质量"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "若新政府稳定，政策连续性可恢复"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "政府财政不确定性或影响电力投资和收费政策"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期需求仍受经济增长支撑"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚政治动荡：BN 抽离联盟政府及 UMNO 拒任内阁职位",
+   "analysis": "马来西亚执政联盟出现裂痕，导致政府不稳定。政治不确定性可能影响宏观经济政策、财政支出及监管环境，进而对本地银行业务和公用事业的投资回报产生影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "General : BNÃ¢ÂÂs Withdrawal From The Unity Government",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2650667",
+     "published": "2026-12-21T19:57:29Z"
+    },
+    {
+     "title": "Politics : PM Anwar Remains Committed To Delivering Pledges Amid Political Pressure - PKR",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2650664",
+     "published": "2026-12-21T19:57:29Z"
+    },
+    {
+     "title": "General : UMNO Rejects Any Cabinet Post, Including DPM - Ahmad Zahid",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2650663",
+     "published": "2026-12-21T19:57:29Z"
+    },
+    {
+     "title": "General : PM Anwar's Decision To Take Action Against Zahid Hamidi A Right And Fair Move - Puad Zakarshi",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2650659",
+     "published": "2026-12-21T19:57:29Z"
+    },
+    {
+     "title": "General : MADANI Govt Should Remain Until Parliament Dissolved Ã¢ÂÂ Nanta",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2650654",
+     "published": "2026-12-21T19:57:29Z"
+    }
+   ],
+   "published": "2026-12-21T19:57:29Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "78c4c8b5e4d009ad",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "NVDA CEO黄表示团队让他失望",
+   "analysis": "CEO黄在内部备忘录中坦承团队未达预期，这暗示公司内部执行和产品交付可能存在问题。管理层的公开表态会影响投资者对公司治理的信心。",
+   "short_term": {
+    "view": "利空",
+    "why": "消息可能在数天内导致股价小幅回落，因市场对管理层执行力产生担忧。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能迅速整改并提升执行力，长期影响有限；否则可能拖累业绩增长。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "NVDA CEO Huang Admits Team Let Him Down in Memo",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3dXbS1SSDlIcmFSY0xBWnIyT2RjZUxPZnN1RTdZLTE3Q2MtOVlkdWYzeEZZRjZuTTdpN2ZYZ1VaNnQ1YU1OQ3VUYVVwWjBzZGxQeEx4bzEtMlB2cGVjZjV5TlNmVWhoOC15djgzSjlLMW4weHF2WFFTZ2pSeWlnLW1Na1FieXdpb01OZDB5VQ?oc=5",
+     "published": "2026-12-21T19:47:34Z"
+    }
+   ],
+   "published": "2026-12-21T19:47:34Z",
+   "price": {
+    "price": 140.76,
+    "chg_1d": -0.33,
+    "chg_1w": 13.87,
+    "chg_1m": -3.58
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "589b6eb259847c16",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制可能导致对华订单被削减"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过多元化市场和技术创新缓解影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国参议院通过限制向中国出口 AI 芯片的新法案",
+   "analysis": "美国立法机构通过严控 AI 芯片出口的法案，针对中国的高性能芯片限制将提高合规成本并可能削减出口订单。对 NVIDIA 这种主要供应美国 AI 芯片的公司产生直接影响，短期内可能导致订单下降，长期则取决于公司能否开拓替代市场。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Watch House Expects to Pass Chip Export Control Bill",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0Q4Z0pmcGtsbENhWUtQYjllTndhTGtTeDhaa01vMlpneWFQR3RaOTNIUG1RMDdoaWRSRzB4el90OHlnbEVEck9YUzdLQURTV1ZnZzdoMENfbHJMUW9LUThpcUc0Ync5YkNiNko0VXliYjQzT2pEYjczRk5iLVRhVWN6OEU1VXE4OHVWQmFjRi1UcWJ0MDh5N0ZoWWhqQWFiRzRJ?oc=5",
+     "published": "2026-12-21T19:40:28Z"
+    },
+    {
+     "title": "Senate passes sweeping expansion of AI chip export controls",
+     "source": "TechTarget",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDd6QW1yNXA0WGNILXpXQnpkMGlra3E5TnU3MEllRlFtUy12akNxZkowa3g2NmdKankxT0tyc2VmaDV1a05HdEJpYmtleGRPSHlWa2swcEtGV1FVR1VvQ3JtN1BHaVBVeXlRQm0wdkRnd0U5ejNZWHZrVDlUM183YlM1RG1iSFVvZ1h4YWNQcmQ5Y01vSDdqcDR0WXNUbTR0?oc=5",
+     "published": "2026-12-21T19:30:00Z"
+    },
+    {
+     "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+     "published": "2026-12-21T19:15:23Z"
+    },
+    {
+     "title": "US Senate Passes Chip Export Controls Aimed at China",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhlU2tjU1lwQkUwcF92MWVycmpLWUhsM2c1RGtZZ2xqSnJEZm5UbnJJSmRycTQtdXRCQ19jQVp1Q2IzMW1VZ29keXNoWUp5cmc0bVU4MU1kOWtXZlFHT3ZMaF81NW1mMGNoLTlTOGlXNVhIanotLVVwUF9iNjlWaFRvVFRIdllUazZnc0VqUEx4cTY0TkEwTWlqTFR4cTNRbGQyUDNnX1JWUQ?oc=5",
+     "published": "2026-12-21T19:13:48Z"
+    },
+    {
+     "title": "Congress Moves to Tighten AI Chip Export Restrictions on China",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVVUTVhhVTdjRXRmSmV0M1ZpZnZveEZONERGUEo3WUd1MExud25aaG9yUGowbUxkNEJkWW8xTG5kZUV6UGw1SUVRRkpmQ2VpalRvemFUVE1VNldUdEpQLXlUMnFMLVJUWnBBcWRfNlhIWjlfUmtTOEpPNXAxb25IakRoZVdia1A4MC1FQlA4cmxSQQ?oc=5",
+     "published": "2026-12-21T19:09:00Z"
+    }
+   ],
+   "published": "2026-12-21T19:40:28Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "c8bb66119e08c3d6",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "美国众议院和参议院投票通过针对中国的芯片出口限制",
+   "analysis": "美国立法机构通过对华芯片出口新规，可能限制NVIDIA向中国的AI加速卡出货。该公司在中国市场的收入占比不小，监管限制将直接削减其营收来源。",
+   "short_term": {
+    "view": "利空",
+    "why": "投票结果公布后数天内股价可能继续走低，已出现轻微回调。"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若限制长期生效，NVIDIA在中国的收入将受限，整体业绩增长可能放缓。"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia Stock Edges Lower as House Votes on China Chip Curbs",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPbmJOOXg2ZzJMamhiRE1lM3N5bF9zQnJpdEp2WU5vVmFpTHVJYm9GbHdfSC1vM0xtSWhjd1Z3OG1kdXRNTXFEODJObWNrU3piRlQwVGxnV2J3SF9XTFhPbS1LeElxVmJjUGl5UFl4dnktWWh3ZFY5b2VySXQ2dHVPMnlnS1NicUJXdFZHYkM2UWgxcWZ4ZWpDQTBkZU5YZm1HdW5Gd2pJMVlrenBSYTlMMlZ6MUduR1lIblN1UGFYR0F1N1NIM0YxS2Fkb0M0dGt4RWdWakFRcXJRa0xvNTFfdnlhMzJiU2pHbEtxLVF2SjNIVDMtdjNQVlcwZEtlSFNLc3V2QnB4RmxGMUhNVmFfbDF0dUwwT2hkY1RQSHRLdm9YdDRRT0JxTnVfd1E?oc=5",
+     "published": "2026-12-21T19:36:45Z"
+    },
+    {
+     "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+     "published": "2026-12-21T18:19:00Z"
+    },
+    {
+     "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5",
+     "published": "2026-12-21T17:11:03Z"
+    }
+   ],
+   "published": "2026-12-21T19:36:45Z",
+   "price": {
+    "price": 140.76,
+    "chg_1d": -0.33,
+    "chg_1w": 13.87,
+    "chg_1m": -3.58
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "09d2e2a4fd95f732",
@@ -8887,12 +9120,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 2,
+   "n": 4,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 25,
+   "n": 27,
    "how": "RSS"
   },
   "Business Today": {
@@ -8902,7 +9135,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 57,
+   "n": 95,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -8912,22 +9145,22 @@
   },
   "The Star": {
    "ok": true,
-   "n": 86,
+   "n": 99,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 52,
+   "n": 74,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 47,
+   "n": 70,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 8,
+   "n": 10,
    "how": "Google 新闻"
   },
   "南洋商报": {

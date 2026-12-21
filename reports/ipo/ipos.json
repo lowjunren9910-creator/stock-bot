@@ -92,13 +92,13 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.27,
+    "first_open": 0.0,
     "first_close": 1.26,
     "first_day_pct": 16.7,
-    "first_open_pct": 17.6,
+    "first_open_pct": -100.0,
     "last": 1.26,
     "since_ipo_pct": 16.7,
-    "high": 1.28,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-21"
    }
@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.285,
-    "since_ipo_pct": 1.8,
-    "high": 0.295,
-    "days": 9,
-    "as_of": "2026-12-21"
+    "last": 0.29,
+    "since_ipo_pct": 3.6,
+    "high": 0.29,
+    "days": 8,
+    "as_of": "2026-12-18"
    }
   },
   "empg": {
@@ -332,7 +332,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "analysis": {
     "level": null,
     "avg": null,
@@ -354,7 +354,7 @@
     "first_open_pct": -100.0,
     "last": 0.23,
     "since_ipo_pct": -17.9,
-    "high": 0.28,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-21"
    }
@@ -363,7 +363,7 @@
    "name": "Unioleo Holdings Berhad",
    "slug": "unioleo",
    "first_seen": "2026-12-02",
-   "stage": "认购结果",
+   "stage": "已上市",
    "articles": [
     {
      "title": "ACE Market-bound Unioleo records IPO Subscription Rate Of 1.16 Times",
@@ -446,7 +446,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -596,13 +596,13 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.6,
+    "first_open": 0.0,
     "first_close": 0.57,
     "first_day_pct": 5.6,
-    "first_open_pct": 11.1,
+    "first_open_pct": -100.0,
     "last": 0.57,
     "since_ipo_pct": 5.6,
-    "high": 0.6,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-21"
    }
@@ -778,5 +778,5 @@
    "updated": "2026-12-16"
   }
  },
- "updated": "2026-12-21 09:43 UTC"
+ "updated": "2026-12-21 19:57 UTC"
 }
