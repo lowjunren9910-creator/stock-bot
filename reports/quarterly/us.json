@@ -2,23 +2,15 @@
  "market": "us",
  "market_name": "🇺🇸 美股",
  "currency": "USD",
- "date": "2026-12-18",
- "generated_at": "2026-12-18 16:31 EST",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21 16:31 EST",
  "tracked": 171,
  "universe_size": 177,
  "new_today": [
-  "NVDA",
-  "ADI",
-  "CRWD",
-  "MRVL",
-  "OKTA",
-  "ACN",
-  "DE",
-  "MDT",
-  "TJX",
-  "WMT"
+  "MU"
  ],
  "recent": [
+  "MU",
   "ACN",
   "ADI",
   "CRWD",
@@ -77,8 +69,7 @@
   "SPOT",
   "TLN",
   "TMUS",
-  "TSLA",
-  "UNH"
+  "TSLA"
  ],
  "items": {
   "AAPL": {
@@ -1293,55 +1284,54 @@
    "found": "2026-12-18"
   },
   "MU": {
-   "period": "2026-08-31",
-   "prev_period": "2026-05-31",
-   "yoy_period": "2025-08-31",
-   "revenue": 54229000000.0,
-   "net": 37701000000.0,
-   "eps": 32.87,
-   "rev_yoy": 379.3,
-   "net_yoy": 1077.8,
-   "rev_qoq": 30.8,
-   "net_qoq": 33.5,
-   "net_margin": 69.5,
-   "net_margin_yoy": 28.3,
-   "gross_margin": 86.8,
+   "period": "2026-11-30",
+   "prev_period": "2026-08-31",
+   "yoy_period": "2025-11-30",
+   "revenue": 63613000000.0,
+   "net": null,
+   "eps": 41.19,
+   "rev_yoy": 366.3,
+   "net_yoy": null,
+   "rev_qoq": 17.3,
+   "net_qoq": null,
+   "net_margin": null,
+   "net_margin_yoy": 38.4,
+   "gross_margin": null,
    "trend": {
     "periods": [
-     "2025-08-31",
      "2025-11-30",
      "2026-02-28",
      "2026-05-31",
-     "2026-08-31"
+     "2026-08-31",
+     "2026-11-30"
     ],
     "revenue": [
-     11315000000.0,
      13643000000.0,
      23860000000.0,
      41456000000.0,
-     54229000000.0
+     54229000000.0,
+     63613000000.0
     ],
     "net": [
-     3201000000.0,
      5240000000.0,
      13785000000.0,
      28243000000.0,
-     37701000000.0
+     37701000000.0,
+     null
     ]
    },
-   "score": 5,
-   "verdict": "亮眼",
-   "icon": "🌟",
+   "score": 2,
+   "verdict": "稳健",
+   "icon": "👍",
    "reasons": [
-    "营收按年 +379.3%",
-    "净利按年 +1077.8%",
-    "净利率升到 69.5%（去年 28.3%）"
+    "营收按年 +366.3%"
    ],
    "ticker": "MU",
    "name": "Micron",
    "currency": "USD",
    "watch": false,
-   "found": null
+   "found": "2026-12-21",
+   "ai": "本季收入达636.13亿美元，同比增长366.3%，环比增长17.3%。最值得关注的是收入增速极快，已从去年同期的136.43亿美元提升至本季的636.13亿美元。下季需要留意净利润及每股收益的最新披露情况。"
   },
   "NET": {
    "period": "2026-09-30",
