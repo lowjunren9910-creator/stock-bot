@@ -92,15 +92,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.29,
-    "first_close": 1.27,
-    "first_day_pct": 17.6,
-    "first_open_pct": 19.4,
-    "last": 1.27,
-    "since_ipo_pct": 17.6,
-    "high": 1.3,
+    "first_open": 1.27,
+    "first_close": 1.26,
+    "first_day_pct": 16.7,
+    "first_open_pct": 17.6,
+    "last": 1.26,
+    "since_ipo_pct": 16.7,
+    "high": 1.28,
     "days": 1,
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-21"
    }
   },
   "mydcd": {
@@ -230,19 +230,79 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.29,
-    "since_ipo_pct": 3.6,
-    "high": 0.29,
-    "days": 8,
-    "as_of": "2026-12-18"
+    "last": 0.285,
+    "since_ipo_pct": 1.8,
+    "high": 0.295,
+    "days": 9,
+    "as_of": "2026-12-21"
    }
   },
   "empg": {
    "name": "Empg Group Berhad",
    "slug": "empg",
    "first_seen": "2026-11-23",
-   "stage": "认购结果",
+   "stage": "已上市",
    "articles": [
+    {
+     "title": "EMPG Group Closes Below IPO Price After Weak Bursa Debut",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNV3RUbzB0d2VoU2Y4M3JxaG9MU1dIMlBOY2FMNlRjMW85ZjJZUkVmdGs3ZjVHTE9HbEpZVl9VeTN0alR6TmV4RXJkSGVmMFNNblRFM2RCWFktdDdQMTFBVWUtSGhEdFZrajIzVkRDUGlXZTJLcUVfTVctQ1I1TGhYVkRUbmtLSjZFT1Z5OHhOakxYa3NmeUZTaC1ESDlzeUFyOE5ObEcwU3BGVUZxRHVmeS1wQ1BRdy1EX3pqSWltMlZJUmxTNzBxTHZrWS1fV1BDQjNuLVpZNzc2c1NyUkpHYUQtSUV6SGxQX2ZMNzZUTDVjOWZBcnBTWGhBX2w3RGdtaUhhOVY0VFNyU3VXaHFvdEhCR180WUphT1ltUkl2a2dSNi1uZzRHeg?oc=5",
+     "published": "2026-12-21T09:06:03Z"
+    },
+    {
+     "title": "EMPG Group makes ACE Market debut at RM0.28 per share",
+     "source": "Borneo Post",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkpaOXdOT3ZaLXV1TldJTjBjazIzSm91X2JtTk5acTdUUVR6YTN0c3VQZU1XUjVDX01EVXFZcXlERHN0Z3VZbm1IYWRMZF9NbHBBVDBNZ0hkemdZcUNPMWRRblBZWEItMzVtZ0ZxTFppUGpOZXp3N2JNaENpSDRMYXNjM1Y2ckZ4SEIzcXZkMGw5cTJBOExzSjJmQQ?oc=5",
+     "published": "2026-12-21T08:50:52Z"
+    },
+    {
+     "title": "EMPG Group Berhad Makes Debut on ACE Market",
+     "source": "Newswire",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlRXMDIyTmFoS3dEUDNlSVFYT3h0cjdMTWhhaEJTd1R5WlFCazdfbkZKcEY3bW1WMmJpNlNJR0htLTF1SVNPYUhvaFk4N21mQ0FJM2hLODZNa256THNKbVo0NHdJQ0FqOEhvQUJ0cUlLNFJ2OE5pOE5URmdteDVrbjRJQXRNRGhJdmdCeldGcnF2bkVMbDRmb3pCU3VCcC1YNnBybEJOQlMyaXlhZkR4azNrTFZwWVlf?oc=5",
+     "published": "2026-12-21T08:25:00Z"
+    },
+    {
+     "title": "EMPG makes flat ACE Market debut at 28 sen",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjhqcVUtZjJ0Sm44R01oVTRjRU43U2p5ZE1ocGp6bnZrdWwwb3JlWXlLaG9ubkFNOXBIdmdOc25wS3pjSk5NeEliZ3BWNkpWc3UyVWVrZ3NiNld2dHVIclR3MlRCcDBoTEhaMkNQbXhSSEZGYlFocXBEZXNyc3FLZDF2dmpQYjBtNklWMURFVQ?oc=5",
+     "published": "2026-12-21T07:46:59Z"
+    },
+    {
+     "title": "EMPG secures 30 new consignment counters under retail expansion plan",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnYwZ1dqblJKZ1k0Y1ZJdFFRUVNHaXJxMnNqN0pYSzZQdjdqMmdXOVRIR0tuZlVIb0tfS1ZYV1FUWG1BX3M2WmUyTkF1Z0hXOTNyQmNLMzROb2xiTWZycjJON2YycXVlVk1kOUpqcVowamZNVWdVOWVZM0NVZEJCSUJsTk5CS3pBR19CTlBtd0ZhN0NNOEtIWFNldFNENnIxa0tJb3FCVFJUeGRDQ0tGdkRBbDdkTnBrNmc?oc=5",
+     "published": "2026-12-21T04:12:32Z"
+    },
+    {
+     "title": "Apparel firm EMPG opens flat on ACE Market at 28c/share",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZyT3NoQnp4djVUeS1wZHZucEYxOHNTYUU0YmxJQTdlOXRPUjJWZTFEMGYxYlJwRlhwRHMyMGF4NXNZYUZoNjdWREV0UnpEREVFX3RPWkNZUmplRFJmN1N0NjAtMmNSdEVEbjlkLTNkQnZTVEh6WnJ4dWlMQ2QtTjZRZWtKQTdTaGRMdzZvTE5xOHBISmJtc1dCV1FxREo4VjllcVktZW4?oc=5",
+     "published": "2026-12-21T04:07:50Z"
+    },
+    {
+     "title": "EMPG Group Opens Flat In Bursa Debut",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOclVMaEE5RzVhX3VpUkxXRkJ6dE5CTDVTazZ3ZDFQbDlYS1ZFT2lGVHNQc3NRZFFtdF9aSHJzcURqeTd6Ny1Fb29GSmw4b1E2VlJDMWNZQ09qNV83YmpmMzRMWEhaWGw2NjQ0RjZWVEpVbnd0amZWTjktdTdEWlVGUzc4VUVNWWpS?oc=5",
+     "published": "2026-12-21T01:55:56Z"
+    },
+    {
+     "title": "EMPG Group shares fall 12.5pct after flat market debut",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3ozRmxvb2l1eVJSV2FySzlGRXRvUDdNY1BYYVZUSWhmcU9sQVVaYXhwQUd3VGRTc2t0eEx5Ui1iUmlzTjQ0bjQ2eUNoMEZIaWVrSW9NWUcwRHZBM09pUnhDUkdVUVBudG94dnpYMFhxS0JfZWFmLXJUN0xycl9vd2hMN0llU0tqMEN4Z2xoYmxRR2F3NVRoZVpFRnZUUHRIWlRoNmgyNA?oc=5",
+     "published": "2026-12-21T01:52:14Z"
+    },
+    {
+     "title": "[UPDATED] EMPG Group shares fall 12.5pct after flat market debut",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHVXeU50NlBhX0VRcW5wNzVQYW5sYkFpZDNnM1lmbUhFWlc0eGZfMWppUjhtMnVhMkV5V3gtd3JfRjY0Ui1TV3B2U1YwVE10S3RITGg3a0NQb21zN3VxUzYyRTAzODNDcU9iNmlobHZXYjRYZEFUQjFRQ3ZWbXZOUXdaNXRlb1E1M1ZFX0djRHpyZ25YaWdrQnlVQmNGWlIzcUtoN18wNEdseU5ETlp1TUN3?oc=5",
+     "published": "2026-12-21T01:52:14Z"
+    },
+    {
+     "title": "Apparel retailer EMPG opens flat, then slips in ACE Market debut",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GbmdBYmltcFBvUTV3Slk2aFdiTGxwWDBEU09LVmxpNUZRWkw5S1lZbTBmeFl2VndWYlJwRGZLMW5nSGxsLXVNVFdaXzhZTDVn?oc=5",
+     "published": "2026-12-21T01:18:31Z"
+    },
     {
      "title": "EMPG’s 28 sen IPO to raise RM34.05m for retail expansion",
      "source": "The Sun Malaysia",
@@ -254,60 +314,6 @@
      "source": "The Star",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREo5aWdUV1lyZll2OUp4LUN2QVhkVHRzY2ZPR2lwQjVlV3JNamFzc3FjcFI4QWFZeVJ3MTI2cXhOaWd2T1M5SDdOM2gza194V1JDZFppX2Y4djFQemw4ZU82cFp0YmpReXNqb0otczNpaGhTN3ExY0RhMURoR3Q3eUIzVDk2Z0NwWUpsRThndDM1ZEQ0QUVaMXJ3?oc=5",
      "published": "2026-12-08T00:26:51Z"
-    },
-    {
-     "title": "EMPG IPO oversubscribed by 0.54 times, Bumiputera portion undersubscribed",
-     "source": "The Malaysian Reserve",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0NucW1yRGtNM0dFaTBCMmRtV1lDcEd2VVlpUFVubW8ybFExZVgzMnJoQk4tT0FxYmFKTmdLb3hSSnp2S3R0eUx6N0s0N3RDcXdLdWRTTDk0Nk8ySUJhNlRXSUFzN3RSdDhDR2xBcXlndkVfakFkMGEzVzQ5djd5a25aaVIzeTBUX29fc1VjY0E0NzVvdUFXYjRERnN5eGU3V05zN2dPVVM3NUFhRDgtRUt6N0VZY1U?oc=5",
-     "published": "2026-12-07T06:31:24Z"
-    },
-    {
-     "title": "EMPG Group IPO receives 1.54 times subscription from Malaysian public",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeF9oV2pXSkNSRVJrbVpsa0NNTGtweWVjUUxnejA3VGhVN3kzT1RpMFhiOFlRQ0lYMXFtMUsySUlFR0NMNWRBZUdlSTdzZDFEbDBBZ2NhNHRnM2tiSF9NZU5QR2JuOGkzZ3pZUDNIQnRtVmVfczdaN21udUt5NGZIUjdKem5Oc0FfZk1Gb19JRzBIVUFJNlhNM3h1dGVSVXBlYmMyeG9LZ0ZwWUN4UzhTd0dXazhVZw?oc=5",
-     "published": "2026-12-07T16:20:25Z"
-    },
-    {
-     "title": "ACE Market-bound EMPG's IPO Oversubscribed By 1.54 Times",
-     "source": "BernamaBiz",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pY01RWS1MVkpNNEFEX0FIQVFCNndvdFRxQjlianJ1a1NBOUFlTUQxNWpiZTl0QVVFaUpuNHFCcVcxYThRYV9FS3hydWc0RWZfam9VTmMtSTE2UQ?oc=5",
-     "published": "2026-12-07T14:56:05Z"
-    },
-    {
-     "title": "EMPG's IPO oversubscribed 1.54 times",
-     "source": "NST Online",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2JJVFVVeTZRcmFUdkJUbk8zdlpnanRXZVNrTXFuZUt6djFtZW5oUHBUZUdxbEpFMWVKVmtIWlYzVHNQS19VME1qT2w3WW56OUktRjhHaDY1aDVLZnl1aWV4ZEtoOHg3Yi1zaDBuNW80dHRtS1J1SDVZTW8xY3BhcDBQX3kyNmdxYmpfQ0luaWJEQnpfejFn0gGcAUFVX3lxTE1TY3JTcWZpdkFzZFNfMi1adUNnY0tWeklRTUgxU29OcG1VZ21WeXRIMnRqMTlvZ3dYSnhURldiY2RBeHo1SngzdlJEcFVNbWx5TWppbVd5QTJvamxiQXdwSmcwLXRRS1RNTkRTdzdlai1oQ0w0YWpFUEZrWDZDb0JZSHliMC1EcXViOV9WeExZLXMxSWlqQkd2ejROdw?oc=5",
-     "published": "2026-12-07T06:27:43Z"
-    },
-    {
-     "title": "EMPG Group's ACE Market IPO Public Tranche Oversubscribed 1.54 Times",
-     "source": "www.marketscreener.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdy0ySXI2bVZNZTh3NlBWSnd6QzFnRTh1ejV1WXZQcFYxRnBweG50WURfRlJqNHRqODQ2ZUYwZzJkeW5nM3FhTVFLeFcwMlU3UTdOS3hDWGpOWDlaamxEX1RFbFZZd0xDbFdrX25vdGRRbVpUZXpCTTBUQ3VuWUFYS3FKaFRaYnREYkRBYzNUVjNkTmVWdXc4WjJEbXpZN3l6Smx3VHJ5OXVmcTM5ZnI4b2lpRW9jSWhWRnFCNlVR?oc=5",
-     "published": "2026-12-07T06:24:16Z"
-    },
-    {
-     "title": "Public portion of EPMG's IPO oversubscribed 1.54 times",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3k3VEhqSDBRQ0tZYm1XSlV5eG5jXzVNVGxkcjFKZVN3eUxlZTlvOVl0MDhsRDVFNTd4dWs1dTJtZFJXTGppUXpuTEpaTGt5SkNyR3psdG9kTW1HM0h4cnJLT25LakE5QmlYYjkzUFJkMU8wejZjSEs0THM1WlktRWE1aklaRUdxR0ZTdHhXVXlfYkJESmdwXzZQQndvQUh2UUZNMXlXVQ?oc=5",
-     "published": "2026-12-07T06:20:56Z"
-    },
-    {
-     "title": "EMPG Group IPO Receives Modest 1.54 Times Subscription",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMzhlSjUwSzZHNDdTZUZveUJBU3V6V3AwSV9WZGlwTFlkTTZNT1lwanF1Tm9xUDl1N25mLW9CSjlUcF9MVl9VUUpzTTl3UjFuR1lacEhpMllvaXZnZUEzMy1CbkIzdGN1TE51NXRYekdUeEF3Q1AxU3NWUUF3VW01MnlMejdqbWlJcldEX0hTNS1zVGhjVEtKT1Z1LVpsY3M3eUQ5VjliZU5DY1N6R242cWFBaTd4dXJMNVlVX3NTejl3YWE2Z3owMTNDOFB0bEJZS1hFTS1yTEVaOHhRYmtrRTlKSGE4VFRnaXlJdWJMbDFmZ1VKa1cxdEhTNi1WQzhqVjRoMHdBTGt6VVl4R1ZuMEZlUEJhLVVMMnRPWmp5X1lBTjg?oc=5",
-     "published": "2026-12-07T06:18:33Z"
-    },
-    {
-     "title": "EMPG Group IPO records subscription rate of 1.54 times ahead of ACE Market listing",
-     "source": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlBCZjBONTF2bzN3VUhkZy16LTkxRzJLSlRZNkpaMmRoR2NwbTJwTk5raGtLbnB6TV9XYzlHSHFzeGpkdWQ3ZGpkQk94aVBuVGNwMnQyMEI1R0tLRlV2bkFQTGQ1eExkQzhCdU90MDI5VTlESnE2bXJuamdSdmkxV1pCaEpXNlN1LUhSTG5CalF5SkdFdHlXcVJ3?oc=5",
-     "published": "2026-12-07T06:12:00Z"
-    },
-    {
-     "title": "Apparel retailer EMPG’s public tranche oversubscribed by 1.54 times",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkU4Vy1RRWxsTEItcXhyWms1UXF1NTQ0OXVwcmRFRF9VQ1Y5c1JpYW5KNVd2WVpvOXFXYllQMGRHUU5iaEpKNU81aVNZUUtVRVVsOE9wVWwxdDhCM3poVjZicHhKUi1EZmgwcnRPVFNjaV9xVTBFNE12cml2ZDZ3Rk0tdzl6Y0R2bmU3endiTXJxazEtX1hNOThsb21MX3RESXFtWHB0cGtueUJsT2h0b2o4OEZsOS1E?oc=5",
-     "published": "2026-12-07T06:02:10Z"
     }
    ],
    "history": [
@@ -318,11 +324,15 @@
     {
      "date": "2026-12-08",
      "stage": "认购结果"
+    },
+    {
+     "date": "2026-12-21",
+     "stage": "已上市"
     }
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "analysis": {
     "level": null,
     "avg": null,
@@ -333,8 +343,21 @@
    },
    "proceeds_rm_m": 34.05,
    "business": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。",
-   "market": "Main",
-   "oversub_times": 1.54
+   "market": "ACE",
+   "oversub_times": 1.54,
+   "listing_date": "2026-12-21",
+   "ticker": "0488.KL",
+   "perf": {
+    "first_open": 0.0,
+    "first_close": 0.23,
+    "first_day_pct": -17.9,
+    "first_open_pct": -100.0,
+    "last": 0.23,
+    "since_ipo_pct": -17.9,
+    "high": 0.28,
+    "days": 1,
+    "as_of": "2026-12-21"
+   }
   },
   "unioleo": {
    "name": "Unioleo Holdings Berhad",
@@ -423,7 +446,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -573,15 +596,15 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.595,
-    "first_close": 0.6,
-    "first_day_pct": 11.1,
-    "first_open_pct": 10.2,
-    "last": 0.6,
-    "since_ipo_pct": 11.1,
-    "high": 0.605,
+    "first_open": 0.6,
+    "first_close": 0.57,
+    "first_day_pct": 5.6,
+    "first_open_pct": 11.1,
+    "last": 0.57,
+    "since_ipo_pct": 5.6,
+    "high": 0.6,
     "days": 1,
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-21"
    }
   },
   "mmis": {
@@ -755,5 +778,5 @@
    "updated": "2026-12-16"
   }
  },
- "updated": "2026-12-19 22:32 UTC"
+ "updated": "2026-12-21 09:43 UTC"
 }

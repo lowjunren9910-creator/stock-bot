@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 22:32 UTC",
+ "updated": "2026-12-21 09:43 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,359 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "09d2e2a4fd95f732",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "增加网络安全支出"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "提升系统韧性有助于长期稳健"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚金融体系在网络威胁上保持韧性",
+   "analysis": "持续的网络安全威胁提升了银行业的合规支出和风险管理成本，对马来银行的运营成本产生一定压力，但也可能提升对网络安全服务的需求。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Business : Malaysia's Financial System Remains Strong, Resilient Despite Rising Cyber Threats Ã¢ÂÂ Liew",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2650499",
+     "published": "2026-12-21T09:43:22Z"
+    },
+    {
+     "title": "Malaysia's financial system remains strong, resilient despite rising cyber threats - LIew",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSG5ydTB5eFl0UEtCMXB5SlBzYndlcjQ5aVVDU0p5WXZqTFZ3eDFMbEpnZmN5MnFocHh5WnNxV3c3SUUySUwtVF83V1AydXJtTDFtZWdqTGNfZnNYeTdoQndibVo5cEFOZ1VQcXMwS2E2a0l5Ml9hRTMxbm1zdzRTczgtcXlrVHBQWlA3NGxCTjN6VE1WeDlsbEktRUVuWVZnazB2eS00RXRyODBaMTJlRXhfcEJQOC1NT0ZNZjRUVUNsZnhlX1ROVENDOVI1X2QtWk9BOFNESlZmZnRHaFFmLUNsaEU4QQ?oc=5",
+     "published": "2026-12-21T09:10:00Z"
+    }
+   ],
+   "published": "2026-12-21T09:43:22Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "6b36b62815f988af",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口受限削减美国以外市场销量"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过多元化市场和技术迭代抵消影响"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "中性",
+      "why": "数据中心需求可能受限但影响有限"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "电力需求整体稳健"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国参议院通过限制向中国出口AI芯片的法案",
+   "analysis": "美国通过新法案限制高端AI芯片对中国的出口，直接冲击NVIDIA的芯片出口业务，导致短期订单减少；同时对马来西亚数据中心运营商的采购策略产生影响，可能间接影响电力需求。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US Senate Unanimously Advances AI Chip Export Control Bill Targeting China Access",
+     "source": "Crowdfund Insider",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVZ3VGdMdVBnVVdBR2VwLXdIbVVydDVYaEl5SUNqWHVDTUxzbENUdFdKYzZzTk0xbFNJSGY4SkplTHRvWEY0M1lrQ01NZDFkcmpNY2YxUXRyZGtpSGxTd0JFb3M2NkVmSDBnNGx2NmFtS1RZaFhaT25ibmhGQ0RubnIwLXM2QklNYkFDS0w1ZEVLUEFXSzBXalAtSmdKODhTR3B6TWFWTHNyMmtyZ3pUbW9oY2dsMFlVUlVKN1lhb1FPelNraFNjUWd3?oc=5",
+     "published": "2026-12-21T09:41:29Z"
+    },
+    {
+     "title": "China warns of ‘resolute measures’ after US Senate clears bill to tighten export control of advanced chips to Beijing",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMWdKZ1lubWVkbjlacmVGWlVnM1hkNkszVWFQSGJFYlZMLUN4d2lmY2RBRmt5LXZ6Yjh5V1ItZEpjd3pEUGRTb21ReWFRWW1GQUFlSHF1b29MMGJhR28wUGVHWVNYTUZZbjB4YUxZNjNaTlg1WUx2SVZtVEkwelk0Z1Z4NDUzNVF3a2lVWFIyTHViTDA2ZTI2a3VGZ1REbEUzM1duanZ2Vlhja1R6X2NDSE5lR1pVWk1ZN3ZUMVlPeDBoU2cwdFVUYXBMcnhVNjRlZ2MtUU1ERkUwbzZ5YUUycklVSWxwQVhHZ1dMT3BLb0JuUXBIbkR2Y3hjY2x6VG1i0gGGAkFVX3lxTE1uMVB4LTI3dlUzaDkzY0xpQmpPNG1abEw4MzFBREMxNjdidUprMzNYejFmLXdnajkyeGFJTEdMTjgwOWVzYnkyeUdHOFYycU15MXdfcjZKSTZVNDl3Y1NWRGhvU1NnVFAtWGhhV3BrLVdJazQxLTcxNUJSUnVaZXJ4QnVLY0huNkdxeEU1RlB5b01KTjVWRS14UE9HVHRQdnBDNXlWTFFjMDN6b1hoaE45c2J6MTZlaXMwanNaRDRUX2ZSTjJhZnZlNHhUMGFCX3ItZlJXX1g0U2ZiM3E3SmlqUVh6R0ZabFNBUkNpSFJsLXZPTm90V1pmRzhaR3BCclhhNXVET1E?oc=5",
+     "published": "2026-12-21T09:31:56Z"
+    },
+    {
+     "title": "New US chip export Bill will tighten the screws on South-east Asia",
+     "source": "The Straits Times",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3AtU2MwMzExMk85djFKdnJwVlZvYTMxX2dJa1RlRnREdEcwU3UzT29ENy12QWdKTXE3ZTZQaFNUNHM0MlFHWlhJakxfdFZzWVBiZ0F4c0lQajZBZjFjYVZmX2NWUWxVZHdJOGJJZUpyMEtQdWFMWHEzUjhraFZKV0NZaXBRRXpESjlXdWZseWVaT0FrWXBKUF91NWhHc081Y09iUjVsSm9ZYTNOV1N6eFhPb012QQ?oc=5",
+     "published": "2026-12-21T09:30:00Z"
+    },
+    {
+     "title": "US Senate Passes Bill to Tighten AI Chip Export Controls on China",
+     "source": "bloomingbit",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQV1BXNlFVRjhVTWpnUWxpdEZRZTB0UXZJcnFMQlhPd1haazRfT3BNa2x3dFI5elpDZjBGVUN1clUtYUxqdlFaa1Q0RWU5SWQwUGNULQ?oc=5",
+     "published": "2026-12-21T09:09:56Z"
+    }
+   ],
+   "published": "2026-12-21T09:41:29Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "8c01c8f147d0bc81",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "美国参议院通过AI芯片出口管制，分析师警示Nvidia前景，租赁模式受关注",
+   "analysis": "多家媒体报道美国参议院通过新一轮AI芯片出口限制，同时前华尔街半导体分析师发出对Nvidia及其他AI基建股的重大警告，此外有观点探讨将芯片租赁而非销售的商业模式。此类政策与市场情绪变化对Nvidia短期股价和长期业务模式具有重要影响。",
+   "short_term": {
+    "view": "利空",
+    "why": "出口管制可能在未来几天至几周压制订单，导致股价短期回调。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司成功转型芯片租赁业务，可在一年以上缓解出口限制的负面影响。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia stock: could renting AI chips deliver better economics than selling them?",
+     "source": "Invezz",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmpRcUZsZ0J5cFVUZW9QYkotX01fM2NtbFhxeERMNUI0TFpUSUFVRDdTcE8zZDJBOGliTFktVkdQaTgza21Yc2lURFNmSVlYSXljRk4taGs0aGN1Y3ZzY21mZFJNOXlRZnlfbzBGZGVfcnJhaUxndi10WmJ6dk9TeDlKZnlVRUYtSWVVVkVJUENGNGpkNGM4STBFQkdPYS1QeWtxWHBUemhfUkFqc2JuNllfTFhQaXBs?oc=5",
+     "published": "2026-12-21T09:36:11Z"
+    },
+    {
+     "title": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5",
+     "published": "2026-12-21T09:33:01Z"
+    },
+    {
+     "title": "Senate passes AI chip export controls; OpenAI halts model - what’s moving markets",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/technology/ai/articles/senate-passes-ai-chip-export-092848429.html",
+     "published": "2026-12-21T09:28:48Z"
+    },
+    {
+     "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/21/could-nvidia-stock-double-by-the-end-of-2027-here-s-my-honest-take/",
+     "published": "2026-12-21T09:22:01Z"
+    },
+    {
+     "title": "Chip Stocks NVDA, LRCX, and AMAT Are Trending Lower in Overnight Trading on Dec. 20. Here’s Why",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzM0UjViSURvN09KMkVyVlB3NTJJbWpUQ2tTckRRZ2tZTmtHWXlzR253cFpzVDVzMHFZeERWRXVPeDJyNm9Gbnd0anpHRWxURThDOWN0X1hZUHNwVl9Cc1ViaUNOWUx6TUVFMncyNzBoRjQ0dVl6eWdsV3o5bWdSTWNSLVhoVWNyWnJVcjRXUDBqc1dnUGtXSjBXRzI0NkMtbi1ISElESUN2empFVWh5RnJ6cWJTblhiTXJMbQ?oc=5",
+     "published": "2026-12-21T07:59:04Z"
+    }
+   ],
+   "published": "2026-12-21T09:36:11Z",
+   "price": {
+    "price": 141.22,
+    "chg_1d": 2.5,
+    "chg_1w": 10.73,
+    "chg_1m": -6.45
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/f6d375a4b62645f7bff00fdae42bd10c272627f7939515dd2aeff15c7bae81ce/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1076332bcf7ec5526a97ca0e92fe8037.png",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/f6d375a4b62645f7bff00fdae42bd10c272627f7939515dd2aeff15c7bae81ce/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1076332bcf7ec5526a97ca0e92fe8037.png"
+  },
+  {
+   "type": "macro",
+   "id": "e6cbc34b71e272b2",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "汇率波动导致外币资产负债表压力"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "央行可能介入稳定汇率"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "进口燃料成本上升压缩利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期电价调价可转嫁成本"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "林吉特跌至最低点，因国阵撤回支持",
+   "analysis": "林吉特大幅贬值提升了进口成本，压缩银行净息差并增加外币负债压力；对依赖进口燃料的电力公司 Tenaga Nasional 造成成本上升压力。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Ringgit falls to lowest level following BN's withdrawal of support",
+     "source": "Sinar Daily",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2lQcEgzQ0xRNFJwZ051a0ptLUxBbGFOSGZKQVp5d0pqTC1PYTdYSU5ZY0I3VFEwbDdIQXMyMjBSQmNCY19vbTZvT1BSM3VfRGlCSFNOajlXTHFDeVkyQngteVF1ODJRTnNmcTBGZXpPYnRWQ09ITW9Xc1RwZ3dIeVptM1QwMjRjOUdsU0dHMHJLYU02eGplekxJVi1WUEVJSTZkRzZQNEJSa2VNRnZ1XzBZc2tGNi1hSkJsQTFn?oc=5",
+     "published": "2026-12-21T09:18:00Z"
+    }
+   ],
+   "published": "2026-12-21T09:18:00Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "58f22f3eebc91ef1",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "Maybank 股价今日估值合理",
+   "analysis": "Simply Wall St 对 Maybank（马来亚银行）的股价进行估值，认为当前价格合理。该类评论对投资决策帮助有限。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内对股价影响有限，可能已在市场价中反映"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "估值观点对公司基本面无实质改变"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Maybank (KLSE:MAYBANK) Stock Looks Reasonably Priced Today",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlFCN2ZENk5VbURSbHNZdzR4TXlvVFQyYXNIejdjRk80Y2VVdXdIajM5Rnc5dUxCbmhtR3I4N1J2QS1odmQxR3FRdVJtOS1RdDd3MHh4UXd5ajRubUx0MFhla2l5b1JqVE1NVkZfQS03bXlJTm1OQ1VtcjhrUGZING8tNC1aekdfU2JtOHYxem1HeDJEdEI4MERiMGJVWlZGV21pSlNNU3hOXzBWZnIzWFVOUmM0ZS1QbHdrTzVRcnlhV0VQZC1fcmxmMTQzX3F0cEs2MDJVRUbSAd4BQVVfeXFMTW9saW9yaW5mcHplLXJ4ZEp4T1RjamllOE1nVi1WdVZwX0dnU3gyNWROc0FITFotYUxhdFAyb2lsV1NwTVFwYlRtakNqYm1QTmtBQWNJcnNKU25JYm1PbmVnckIzSlNoWjNaSklGaTJuVUttLVNUOGZlU3Awa1UwYnN5aTFBSVBzdmNsOElHdVdrRG9uVEE5Z01GUFRDUFlac2FjM3hWY1RWMGR4eWY1dnB4TlVOQkZRaFVxUlJ4V3BpeUFjbC01dDNsaEh1XzBsX2s3MTdmb05pcU1jTDJR?oc=5",
+     "published": "2026-12-21T08:10:06Z"
+    }
+   ],
+   "published": "2026-12-21T08:10:06Z",
+   "price": {
+    "price": 9.85,
+    "chg_1d": -0.4,
+    "chg_1w": -0.81,
+    "chg_1m": -0.2
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "47f524c34a6f59a1",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "马来亚银行暂时限制交易以加强客户保护",
+   "analysis": "马来亚银行为保护客户，临时对部分交易设限，确保服务可用性。此举显示银行在风险管理和合规方面的积极措施。",
+   "short_term": {
+    "view": "中性",
+    "why": "交易限制可能导致短期客户不便，但对股价影响有限，持续数天至数周"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "提升风险控制能力，有助于长期客户信任和业务稳健"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Malayan Banking : Banking Services Remain Accessible as Temporary Limits on Transactions Strengthen Protection for Customer",
+     "source": "www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVWZyZWxMdWpEd1oxdUNCQW90NkJ3aFBDbUVSRjBzU2F3VFFqcHA5SjR3TFhDWVZ0N3EyNHNIMUJTaFNkQUprRm5NZ1VQS0pIdWljQ0tJalpBaEFrbVRWRzZzUDBHQkpsNHAtbk9RbUVxSXIxckhkbDRsYW5BeTE5bGtDb0ZXVUJWQk92dkROYTRxWGxwcUljMHc2MEVQNzBFRDF2emVJY2NCOFU3bHZGQXhlUXBMRC1fMTFHTkN0SGZLVTRSMWdxTmY0eDNSekV5Q3ZPUlVSeHhla2pXcGh5cXpSdlM2UGJlR2Z2T3VMOFJ4bDN4cXctMk5VSTMzQzBJakRiOTJRcGotWWljRWxOREZyYURrdmp2ZUlzRVB0eDhoLXNtM3NFUEpsTV8yaVY5U2l4Q3laNWp1RXRTTnFSeENHLXRVT2ZmYTFZQWhsOGwtclVBS0RQZA?oc=5",
+     "published": "2026-12-21T04:14:03Z"
+    }
+   ],
+   "published": "2026-12-21T04:14:03Z",
+   "price": {
+    "price": 9.85,
+    "chg_1d": -0.4,
+    "chg_1w": -0.81,
+    "chg_1m": -0.2
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "b2a85ead377a27d6",
+   "ticker": "4065.KL",
+   "name": "PPB",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 1,
+   "headline_zh": "PPB在马来西亚股市周涨跌榜中互换位置",
+   "analysis": "新闻仅报道PPB本周在股市表现从涨转跌，未披露具体业务或财务信息。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内仅反映市场情绪，可能在几天内已被股价消化"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "对公司业务和盈利无直接影响，长期影响有限"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "MPI And PPB Trade Places In Bursa’s Weekly Gainers And Losers",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdGpIV19YOURzVFVnRmt6VHpCRUt3V1NVY25IbjVuQkpWdnd1dWlEWkl1SEZpQlh4VjZzM25aSWlfWlJQcHNhNXBEVlJBM0N3MUxNdHNZRGpJay1lcDJocUdrY1JDa2NaQW1wRE5RX3BiZnJJTFhYd2lPa1FQc1hoTUtnei0wckxzb0lPTG8xYTlIQV9mS1RGaGp1QTBHb0JmMUVSZmY1SFc?oc=5",
+     "published": "2026-12-20T01:45:00Z"
+    }
+   ],
+   "published": "2026-12-20T01:45:00Z",
+   "price": {
+    "price": 8.2,
+    "chg_1d": -2.61,
+    "chg_1w": -2.38,
+    "chg_1m": -2.84
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Consumer Defensive",
+   "photo_key": "staples",
+   "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "796ad1a4173a8f71",
@@ -8534,12 +8887,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 26,
+   "n": 2,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 48,
+   "n": 25,
    "how": "RSS"
   },
   "Business Today": {
@@ -8549,7 +8902,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 98,
+   "n": 57,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -8559,27 +8912,27 @@
   },
   "The Star": {
    "ok": true,
-   "n": 98,
+   "n": 86,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 62,
+   "n": 52,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 45,
+   "n": 47,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 19,
+   "n": 8,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 1,
+   "n": 0,
    "how": "Google 新闻"
   },
   "东方日报": {
@@ -8589,7 +8942,7 @@
   },
   "中国报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   }
  },
