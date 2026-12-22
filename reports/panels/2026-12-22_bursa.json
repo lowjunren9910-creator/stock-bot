@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-22",
+ "market": "bursa",
+ "panels": [
+  {
+   "ticker": "1155.KL",
+   "name": "1155.KL",
+   "price": 10.0,
+   "opinions": [
+    {
+     "id": "value",
+     "name": "老陈",
+     "rating": "持有"
+    },
+    {
+     "id": "growth",
+     "name": "Kelly",
+     "rating": "减持"
+    },
+    {
+     "id": "technical",
+     "name": "阿杰",
+     "rating": "卖出"
+    },
+    {
+     "id": "dividend",
+     "name": "Auntie Lim",
+     "rating": "持有"
+    },
+    {
+     "id": "bear",
+     "name": "冷面周",
+     "rating": "减持"
+    }
+   ]
+  },
+  {
+   "ticker": "5347.KL",
+   "name": "5347.KL",
+   "price": 12.180000305175781,
+   "opinions": [
+    {
+     "id": "value",
+     "name": "老陈",
+     "rating": "持有"
+    },
+    {
+     "id": "growth",
+     "name": "Kelly",
+     "rating": "减持"
+    },
+    {
+     "id": "technical",
+     "name": "阿杰",
+     "rating": "卖出"
+    },
+    {
+     "id": "dividend",
+     "name": "Auntie Lim",
+     "rating": "持有"
+    },
+    {
+     "id": "bear",
+     "name": "冷面周",
+     "rating": "减持"
+    }
+   ]
+  },
+  {
+   "ticker": "4065.KL",
+   "name": "4065.KL",
+   "price": 8.25,
+   "opinions": [
+    {
+     "id": "value",
+     "name": "老陈",
+     "rating": "持有"
+    },
+    {
+     "id": "growth",
+     "name": "Kelly",
+     "rating": "持有"
+    },
+    {
+     "id": "technical",
+     "name": "阿杰",
+     "rating": "卖出"
+    },
+    {
+     "id": "dividend",
+     "name": "Auntie Lim",
+     "rating": "持有"
+    },
+    {
+     "id": "bear",
+     "name": "冷面周",
+     "rating": "持有"
+    }
+   ]
+  }
+ ]
+}
