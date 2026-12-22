@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 19:57 UTC",
+ "updated": "2026-12-22 22:27 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,534 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "c73a7d3022b33e1f",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "政府采购增加订单"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续的本地需求提升业绩稳健性"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "政府机构从2027年1月起优先采购本地农产品",
+   "analysis": "强制性本地采购提升国内农产品需求，对从事粮油及农业务的企业构成需求支撑。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "General : Gov't Institutions To Prioritise Local Produce From Jan 1, 2027",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2651023",
+     "published": "2026-12-22T22:26:46Z"
+    }
+   ],
+   "published": "2026-12-22T22:26:46Z",
+   "topic": "宏观",
+   "photo_key": "market",
+   "image": "https://images.unsplash.com/photo-1689732888407-310424e3a372?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "4d67ed9cebb47f8f",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "消费需求增长带动食品销量"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "税收政策短期效应明显，长期影响有限"
+     }
+    }
+   ],
+   "importance": 2,
+   "headline_zh": "截至2026年11月30日税收退税额达2134亿令吉",
+   "analysis": "大额税退提升居民可支配收入，刺激消费需求，对消费类企业形成需求提振。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Business : Tax Refunds At RM21.34 Bln As Of Nov 30, 2026",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2651027",
+     "published": "2026-12-22T22:26:46Z"
+    }
+   ],
+   "published": "2026-12-22T22:26:46Z",
+   "topic": "宏观",
+   "photo_key": "finance",
+   "image": "https://images.unsplash.com/photo-1574218732130-6b19257fd9db?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "9c0776967f82c74b",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "美国国会通过更严芯片出口限制，S&P下调NVIDIA信用评级",
+   "analysis": "美国国会通过《出口管制现代化法》收紧对华芯片出口，S&P随即将NVIDIA的信用评级下调一档，导致股价当日跌近5%。此举直接影响公司海外销售和融资成本，属于重大监管风险。",
+   "short_term": {
+    "view": "利空",
+    "why": "评级下调和出口限制将在数天至数周内压制股价，已导致今日跌约5%。"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "长期来看，持续的出口限制可能削减中国市场收入并提高融资成本，对业绩增长构成压力。"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdjY4aC1KdzlDXzQ1S2h5WHBTTG83aUlnajFrTmpEUWlqTlk1SXY5UVU3Tl9CTGh2ZV9yMUQxOU15T0J5R2U2cUsyRjBVQ1JOSGxwaFp2MEtqZnB2WjZwOFZIelYwOUFTU3J3a0ViUE1sQ2ZBcDVlQXZrc0Q3c21LYk1tVExpSjc3UUVRYWMzdGp0ZlBMVUlDcnpwLWJ4cTBraGpzb0lGdWYxcDk3WWRZSjl6ek9UVHFBbHFDMzhVQWFLMjJJRkFRbk9LOGpGUUhPSWFFQjBMeG41Smg0U2J3cVpB?oc=5",
+     "published": "2026-12-22T22:20:02Z"
+    },
+    {
+     "title": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
+     "source": "CryptoRank",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUxQQy10OWNCWG5OT3RwVXpkRlkwSHFpZVI4bTgyaDM5YVFtbk9FeTFTalR2N3ZKXzFBSlc5SXFZTmxORHZqVWN0cjFGeE9HcTlhVUdoUmtad0MtZGdFSkl5T2JXTzBoa05NLXRobFk5UXhtR3VfcmViQk9FZTlLT1k5TXNLNFZtRUJ4NGxleE5YbnMxaVJiVF9GRGFXYjBkT2pDNk4xTWQ?oc=5",
+     "published": "2026-12-22T22:09:24Z"
+    },
+    {
+     "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
+     "source": "Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+     "published": "2026-12-22T21:43:00Z"
+    },
+    {
+     "title": "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns",
+     "source": "Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5",
+     "published": "2026-12-22T21:39:20Z"
+    },
+    {
+     "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
+     "published": "2026-12-22T21:27:05Z"
+    },
+    {
+     "title": "S&P cuts Nvidia's credit rating after Jensen Huang's message to workers",
+     "source": "The National",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2FXOHI5ME5PcnpwSUdKOFFnVTQ1dUhRM1IxSk9hTnlsdjNXVFp6SXJwZEdpaFI2ajAwNHhKZnYyRnluSFZETmQtV1YzRTRPb1lSc2VuZ2ItZWtEN0JYQXloQkphR0h3SWZicnlwNnpqaDI3VElqUDJ1TDg5RzlTQjlsZm1QTHM4WmZWVjM5aUl6UQ?oc=5",
+     "published": "2026-12-22T21:26:14Z"
+    },
+    {
+     "title": "Wall Street weighs the fallout from new AI chip restrictions",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+     "published": "2026-12-22T21:19:34Z"
+    },
+    {
+     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+     "published": "2026-12-22T21:15:11Z"
+    },
+    {
+     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+     "published": "2026-12-22T21:07:46Z"
+    }
+   ],
+   "published": "2026-12-22T22:20:02Z",
+   "price": {
+    "price": 134.93,
+    "chg_1d": -4.6,
+    "chg_1w": 13.18,
+    "chg_1m": 7.49
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/5840b379a99ef6fa0399430e098e973cad8337977d93391a0c7eb2415c3864fd/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797974342257_3357.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/5840b379a99ef6fa0399430e098e973cad8337977d93391a0c7eb2415c3864fd/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797974342257_3357.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "88ad960ecea297d3",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口受限导致订单下降，股价即时下跌"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可能转向其他市场或加速自研，长期影响有限"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国通过严格AI芯片出口管制 法规将冲击NVIDIA",
+   "analysis": "美国国会通过新芯片出口控制法，限制高端AI芯片对中国等国家的出口，导致市场对相关公司预期下降，直接影响NVIDIA的出口业务和盈利预期。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+     "published": "2026-12-22T22:15:00Z"
+    },
+    {
+     "title": "Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do.",
+     "source": "Kharon",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01M1BaTkpoMHl1WDlFRlhod05WQlpKUHZOZURob1NnYXBicnhOSG02SUE0b1RpTXlfOXZNTkN1U1YwMkVHWWpZVmw1M3pjMVR6eUdqQ3RIMkg1eHM0RzJzMnRIR2s4NjRSUkZRUzVhNmxQSVcwcmZrbkZB?oc=5",
+     "published": "2026-12-22T22:04:36Z"
+    },
+    {
+     "title": "U.S. chip export controls reached Japan through years of China curbs",
+     "source": "qz.com",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMVFVRzBmcWpQeXQxNExyRkpGOExUZTJ5cUJaX3ctUTVKdzhxbzgzWEJvSnpBZzFDcVZSZ1daal8weGVlUExSc1QzSHpqbnZJcVZOZFdNU2VwUTk2bkZzMVlBcXlOYmdMaXF5MlBiRWFxa0otb3UtMTY2eUc?oc=5",
+     "published": "2026-12-22T22:01:16Z"
+    },
+    {
+     "title": "How AI chip curbs led to the Export Controls Modernization Act",
+     "source": "qz.com",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05djVnSjUxLTZxN0FWVklScDN4Q3RxUlR6a05Xd2E4QjFUNUl2MlVZREwxTmNiRkNaOVpKajVGRHk4RUpCamxERGpQMVJVS3Nqd0xnU0FHdnU0NUNid3VzVGQxQ0ZpaUM2WDNaOHdEVFF3MUdySHNEUXd0ZHg?oc=5",
+     "published": "2026-12-22T22:01:13Z"
+    },
+    {
+     "title": "Congress follows through on stricter chips export rules, more possible in 2027",
+     "source": "WPDE",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc3Y1N1hnX0QwaEQtdF9FOVlIOVo5SG9GVE1JZXpibHp0QnBDbVd0bE1JQXFhMENacFRnWE5saXhZYnQ3LXBJaFBIanB1bld5cUo1dnR3VHB2VExZSFZUNmxjbEdkX3lpYVdYWXpOX0NiSnZ4dzlLbUduNFUySC04U3EyQ2hXQjJLZl9YY2ZMaDB4WXd5bG5vYVR5Wlc3ZnVsV2ZKU1JoUm5RNk93Tm94S25iVFBCdktwMzQtSVJ4SjB4Mk12Yk1nMFFCU3ExSGh2N2s3N3Z6TE1SUQ?oc=5",
+     "published": "2026-12-22T21:56:15Z"
+    },
+    {
+     "title": "House passes sweeping AI chip export controls 331-0, sends bill to Trump",
+     "source": "Florida’s Voice",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHQ5TThqaUJlSGVtSkY1dzg2RDY0NHNTMlhpMkdDN0J4MTg5b2dRb1RMa0NjSWdtb2E3dmRTOGRtRy1jcm5GUzg4dTgzcmUtRG9kXy1ReFU4TVdKa0tETXJHOE82VGh6ZW9aRGxnY3dkT1FCaTNIanNsRjNXVkU0MjI1RE03Zjg5THdQR29rLTR4RVZfdHd5bXlDOHg?oc=5",
+     "published": "2026-12-22T21:23:00Z"
+    },
+    {
+     "title": "New export controls put global AI chip industry on edge, rattling markets",
+     "source": "NBC News",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+     "published": "2026-12-22T21:17:29Z"
+    },
+    {
+     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+     "published": "2026-12-22T21:15:11Z"
+    },
+    {
+     "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+     "published": "2026-12-22T21:27:42Z"
+    },
+    {
+     "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+     "published": "2026-12-22T21:21:00Z"
+    }
+   ],
+   "published": "2026-12-22T22:15:00Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a0403165b51728fe",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "贷款利率上升削弱息差收益"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "利率环境长期回落或保持稳定"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本上升压缩利润率"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "电价调整可部分抵消成本上升"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美联储或继续加息 对全球金融市场形成压力",
+   "analysis": "美联储利率预测显示仍有上调可能，提高全球资本成本，提升贷款利率，压缩银行净息差并增加公用事业融资成本。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVlFSTE93QVowLUw0dllSYkEtclpjQlRrekFDU0lIWVdtOS1zRDVDUVJuYWR0Y0xZNkdqWU90cWo0emd0MFZuTHgxcVBJWk42WXlzTXk1QjRuR09jSDFPQ1hRQV9majFGX001YWo0NjJzc3ZDTjljaFkyMEctbFdCUUZ5TmVrY0FLT0IydXctem5pUVNBcmlZd1lsM2YtRVdfMzNGaV84T3dPaHFYa3JSVDhDMjRlUmxxcExhNmE5Z1N1ZEVLaVU3QzJKVGdnbTJPZjRCY1M1SFZWczZfQVQwU0RCQWFrd1FldlNoOUJjb29RcG00YXBNS0Jmd1BHNHY4LV9NWWZ1Q1RSaUxLQndmajdIZmlBWGNBNG1NSGNWYWxwV21JUDRQRG5hS0RRaWfSAbQCQVVfeXFMT0k1ekJ6UjQwSnhBcUlhYWcwVWEzOTVGRE5yTE1YSEI0S09aNmQyUXJOamRCOGw0VFpWWnlKSFdrMHhwbUxUNXExR1llQkRVclJfdDROR1dydXZYcVBzQ1FFNXBxYmt4QWI5TjFTdW12eXIybjBUOFFMeENwSGtLaWxCNDZzaHN3SkdYeUw4bGhLcFpQWV9JbHgtVFY4Y1RsMjBKbXVTNkRrT25LUVZPTTk2Zk4ydk5WRTJBRUZGcENpd05zU2libWMzaUZHMzU3ZjBFQUY3ME0yUDVvblRSVHV0QkRhNHBIclQ5MXFqb29tZ0ppZnJDeExZcnNRVnRuSzR0OEY4M3ZqY1RtMExVM1N0N01XVDBQdkpqZmJPMHFGZ294UllWYWFqS2hSdmdXYzJRRk8?oc=5",
+     "published": "2026-12-22T22:11:46Z"
+    },
+    {
+     "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+     "published": "2026-12-22T21:10:00Z"
+    }
+   ],
+   "published": "2026-12-22T22:11:46Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "753916026f768dbd",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "粮油业务收入随CPO价涨提升"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "高价位有助于利润率改善"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "节庆需求推动棕榈油（CPO）价格上行预测",
+   "analysis": "CPO价格上扬提升原料成本，但对拥有上游粮油资产的公司来说，可带来更高的销售收入。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Upside forecast for CPO prices on festive demand",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTN6SXFMc29WY0Z4dzZIdWgxb0Vrb2kxazBNMDRRSHZPb2tYbGFrN2xwcmRNSTloaUtLZFQyeC1mVkpsd1dDSjU0QlJZdVJObVFIa1p5NUFlTlRCZEZBamh3Qko0YndZN0owMVVkTG9RRmE2SXJSc2xSLW0xOTFIOWRxa240N0ZpaXViWlZaMjRTR2p2SGs1bTFtQk5ZMnVoYjhrUDdLa2Z6WkRYRnc?oc=5",
+     "published": "2026-12-22T22:03:07Z"
+    }
+   ],
+   "published": "2026-12-22T22:03:07Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "f6f047b0e7bfd70b",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL",
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "外币负债成本上升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "本土业务占比大，汇率影响有限"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "燃料及设备进口成本上升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期电价可随成本传导调整"
+     }
+    },
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "粮食出口收入以美元计价提升"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "汇率优势持续提升国际竞争力"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚令吉可能面临贬值压力至2027年",
+   "analysis": "本土货币走弱将提升进口成本并改善出口竞争力，对外币计价收入的公司有正负两面影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Ringgit might face testing start to 2027",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXg0YjNCUXFVMVliNUdOdTZrcU1fQXJEdHhUTFVVVm1zTEF1S2VnOGtrQkZUcWc4Uy0wc01ORlhvLTEzOWdtNXl2RU9vTVcwTmE0Tmg0V0h6elV2eVJ3MG92ck5aYTRxRGN1LXBnV2tVUFcwWFB6S1pTMFlLQkFqcDlDb29LOEdVdGE1MjZuMkFfemtOUjk2ZWdSTnV5M3gzSEdJ?oc=5",
+     "published": "2026-12-22T21:56:15Z"
+    }
+   ],
+   "published": "2026-12-22T21:56:15Z",
+   "topic": "宏观",
+   "photo_key": "finance",
+   "image": "https://images.unsplash.com/photo-1574218732130-6b19257fd9db?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "0229606befe80e6f",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "分析师对NVDA未来业绩与估值给出乐观预测",
+   "analysis": "部分机构基于NVDA Q4指引和潜在市场机会给出上调目标价的预测，认为公司仍具长期增长潜力，尽管面临短期监管压力。",
+   "short_term": {
+    "view": "中性",
+    "why": "乐观预测与近期负面消息相抵消，短期股价波动可能有限。"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若公司能在受限环境下保持技术领先，长期业绩仍有望增长。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Stock Price Forecast — NVDA ($134.19) $156.67 Upside Target on $130B Q4 Guide and Chip Export Bill",
+     "source": "TradingNEWS",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV180TXBiaE9iaUluUEpTeF9oWDlCRTFRTE5Rd3NjVG8xMU8yZWEzcURhSmJSekdzTzFhZzBxNGRqMjM1czFiTTZxQzZIY2U2MVl5cG5NZXdnbE1pampHZkM5WGxlSVFZUzdQd2xhNzJDZGNfWl85X1MxazEwWXNxRXFodFlQRUktQTR0VXU0eTZjZm43eG5EUTNjT2tNUGhqN254bGNKWVhNSHBGWHdobDR2bEJpemVsZkhEME9R?oc=5",
+     "published": "2026-12-22T21:16:11Z"
+    },
+    {
+     "title": "What To Watch Before Buying Nvidia Stock In 2027",
+     "source": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5",
+     "published": "2026-12-22T21:16:08Z"
+    },
+    {
+     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhPelpxSlhTamNUVjZ6eFNXcXE0blozLUxRZ0RXZGZmSVJGT04yQXpXNnlwbGMyNVNLZVZySDBWdWdZbWNlWnJQeDA5RGdwUHdzWlJIQ1YzTzkxSEp0dy13MFdVa1dpeXgyNUY0TjlOWmY0bDRJeVo0VGdVSk0wOHZwVdIBiAFBVV95cUxPM2FPdTZfeURLX3dpb3RFRm9yYWM0bXVuZUhaSFNoV0F0OVFueFU0UFRaM2NQUUpfZUNLb1E5VlBiOTUxdkgySkEyMUtncEhjUG9mRFZ0SUZtMnJfVndlMmRNR3RsUUdZLVk3WVpGVlItMUxtX2Q3ZHh3WTBSejRjaVk1enhneGZv?oc=5",
+     "published": "2026-12-22T20:56:26Z"
+    }
+   ],
+   "published": "2026-12-22T21:16:11Z",
+   "price": {
+    "price": 134.93,
+    "chg_1d": -4.6,
+    "chg_1w": 13.18,
+    "chg_1m": 7.49
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "dd53b5215acb7f24",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 1,
+   "headline_zh": "马来亚银行市值信息发布",
+   "analysis": "两条新闻仅是 TradingView 上的市值数据展示，没有透露业务、业绩或其他重大信息。",
+   "short_term": {
+    "view": "中性",
+    "why": "几天内股价影响有限，已在行情中体现"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "对公司业务和盈利没有实质性影响"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Malayan Banking Bhd. Market Cap – MYX:MAYBANK",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pb2YzRUdZSkp1OXViX0syQ1I4RTFLVlZEajFCWnhFc1hSbWczUHRHajdFMFFINGRqT1pBS0hDWVJZemR2ajAydzY2cW56MXlXem1RQ1Blc0x6OXJCZ1dGenliaTFuUkc2ajRPaEcwNGlBbFJ4c0tqNjRB?oc=5",
+     "published": "2026-12-22T18:00:53Z"
+    },
+    {
+     "title": "Malayan Banking Berhad Market Cap – OTC:MLYNF",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93TjRYZFJHeWVQMFZqMHZwOTNhRUdXbzJFRHJXTUpEd3ZlQ2ktMDFrQzQ4RTlKS2pkYmxtSEVYZjZiaUZTRDZzdUl4aC1LN1JObE8wU20wTm9MX0ZzTTBxYmdrODk4dldGMk5IR283WXlENVZaSUpz?oc=5",
+     "published": "2026-12-22T17:46:08Z"
+    }
+   ],
+   "published": "2026-12-22T18:00:53Z",
+   "price": {
+    "price": 10.0,
+    "chg_1d": 1.52,
+    "chg_1w": 0.81,
+    "chg_1m": 1.11
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "bfc71ce627cf4234",
@@ -9120,12 +9648,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 4,
+   "n": 11,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 27,
+   "n": 50,
    "how": "RSS"
   },
   "Business Today": {
@@ -9135,7 +9663,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 95,
+   "n": 97,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -9145,27 +9673,27 @@
   },
   "The Star": {
    "ok": true,
-   "n": 99,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 74,
+   "n": 91,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 70,
+   "n": 96,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 10,
+   "n": 23,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 0,
+   "n": 2,
    "how": "Google 新闻"
   },
   "东方日报": {
@@ -9175,7 +9703,7 @@
   },
   "中国报": {
    "ok": true,
-   "n": 1,
+   "n": 0,
    "how": "Google 新闻"
   }
  },

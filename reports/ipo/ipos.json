@@ -16,10 +16,10 @@
    "issuing_house": "Malaysian Issuing House",
    "updated": "2026-11-26",
    "analysis": {
-    "level": "强",
-    "avg": 5.0,
-    "summary": "根据新闻（未读招股书），Yes Group 以 0.18 令吉每股发行 137.8 百万股，募集资金约 16.54 亿元人民币，市值约 24.8 亿元人民币。公司定位为旅游代理，依托佣金模式，强调区域扩张、英国市场及新增培训和第二家园服务，估值看似合理，但对旅游需求的高度依赖和宏观经济风险仍需关注。",
-    "date": "2026-12-16",
+    "level": null,
+    "avg": null,
+    "summary": "根据新闻（未读招股书），Yes Group 以 0.18 马币每股定价在 ACE 市场成功上市，募集约 16.54 百万马币，市值约 24.8 百万马币。公司卖点在于高认购倍数和计划的欧洲及英国扩张，但估值是否合理仍取决于其能否有效执行跨境业务，最大疑问是国际扩张的执行风险及对旅游需求的依赖。",
+    "date": "2026-12-23",
     "file": "analysis/yes-management.json",
     "basis": "news"
    },
@@ -52,8 +52,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 是马来西亚迄今最大规模的 REIT IPO，目标融资额 RM2.1 亿，定价 0.91 令吉，市值约 RM5 亿。估值以租金收益为支撑，整体估值相对合理，但对租金收入的依赖以及利率波动是主要不确定因素。",
-    "date": "2026-12-16",
+    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 通过96 sen IPO 发行，目标募集 RM2.1 亿，估值约 RM5 亿，成为马来西亚史上最大 REIT IPO。其卖点在于稳健租金收入和强大资产基础，但缺乏具体财务细节和运营风险披露，估值合理性仍存疑。",
+    "date": "2026-12-23",
     "file": "analysis/ioipg-malaysia-real-estate-investment-trust.json",
     "basis": "news"
    },
@@ -93,14 +93,14 @@
    "ticker": "5358.KL",
    "perf": {
     "first_open": 0.0,
-    "first_close": 1.26,
-    "first_day_pct": 16.7,
+    "first_close": 1.21,
+    "first_day_pct": 12.0,
     "first_open_pct": -100.0,
-    "last": 1.26,
-    "since_ipo_pct": 16.7,
+    "last": 1.21,
+    "since_ipo_pct": 12.0,
     "high": 0.0,
     "days": 1,
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   "mydcd": {
@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.29,
-    "since_ipo_pct": 3.6,
-    "high": 0.29,
-    "days": 8,
-    "as_of": "2026-12-18"
+    "last": 0.28,
+    "since_ipo_pct": 0.0,
+    "high": 0.295,
+    "days": 10,
+    "as_of": "2026-12-22"
    }
   },
   "empg": {
@@ -243,6 +243,18 @@
    "first_seen": "2026-11-23",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "EMPG Group Berhad debuts on Bursa ACE Market at RM0.28 per share",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGlGcllQUXdtZDB5MEdQaEp4U2ZaeFlIMGdza3VvYTgzWEpaVWttVDl4LVo5RnVQanlGZ0FoaERxSklLdGRiN0cyR1lOZ1F0MXI0aXRrYnp0aUktenlzM1dIb1ptRlpIQTM2NkdWLXZYbVNyY0RqUmNuN1k4MzRZYTdaWGVRZkNmcnR4V3pXX0NrMDJDQzJPbW9LdVplQVk2aFJlOEFDNmd5M3czMFE?oc=5",
+     "published": "2026-12-21T22:32:30Z"
+    },
+    {
+     "title": "Apparel retailer EMPG raises $8.14M in flat ACE Market debut",
+     "source": "Dealroom",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3dHOWV5YVdLRUNRbi1vRk1Uc0Ywb1dpMlJ0VEZWNDhRMVV2LXV6b3g1dEhQOTItU1UwelFMUFhHUHJaM1JMbmM2d2NybUtISkRQLV8tdEtWTU8tdEJLaVU2MTFGbnM1YXJRMFdLcXBkSU1KY0JxUi1MRXUtVzgzZXdIN1BNemFkazhLTnJJZF9lX2hxQWpNMA?oc=5",
+     "published": "2026-12-21T03:36:19Z"
+    },
     {
      "title": "EMPG Group Closes Below IPO Price After Weak Bursa Debut",
      "source": "BusinessToday Malaysia",
@@ -302,18 +314,6 @@
      "source": "The Edge Malaysia",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GbmdBYmltcFBvUTV3Slk2aFdiTGxwWDBEU09LVmxpNUZRWkw5S1lZbTBmeFl2VndWYlJwRGZLMW5nSGxsLXVNVFdaXzhZTDVn?oc=5",
      "published": "2026-12-21T01:18:31Z"
-    },
-    {
-     "title": "EMPG’s 28 sen IPO to raise RM34.05m for retail expansion",
-     "source": "The Sun Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZHFYZEE3MmprN1AwQUR6RXQybmEzVDVHdnNDRm8tb19DMkFMNC1aSW5JM2ZqNUM2T1g4U0tzeVhWQlpCT2lkRDQ1UURaanBFQUlJdDdPU3owQjBsSC1aWXhLdHkybnNRaENYVl9QaUFyLW9iWlVObXZYSnV0OFhuYzhvYTNGaDFqSlVV?oc=5",
-     "published": "2026-12-09T15:15:53Z"
-    },
-    {
-     "title": "EPMG IPO oversubscribed 1.54 times",
-     "source": "The Star",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREo5aWdUV1lyZll2OUp4LUN2QVhkVHRzY2ZPR2lwQjVlV3JNamFzc3FjcFI4QWFZeVJ3MTI2cXhOaWd2T1M5SDdOM2gza194V1JDZFppX2Y4djFQemw4ZU82cFp0YmpReXNqb0otczNpaGhTN3ExY0RhMURoR3Q3eUIzVDk2Z0NwWUpsRThndDM1ZEQ0QUVaMXJ3?oc=5",
-     "published": "2026-12-08T00:26:51Z"
     }
    ],
    "history": [
@@ -332,7 +332,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "analysis": {
     "level": null,
     "avg": null,
@@ -341,22 +341,22 @@
     "file": "analysis/empg.json",
     "basis": "news"
    },
-   "proceeds_rm_m": 34.05,
-   "business": "EMPG 是一家服装零售企业，经营 Pierre Cardin、Hummer 等品牌，面向马来西亚本地消费者，以线下门店和线上渠道销售服装。",
+   "proceeds_rm_m": 33.6,
+   "business": "服装零售",
    "market": "ACE",
    "oversub_times": 1.54,
-   "listing_date": "2026-12-21",
+   "listing_date": "2026-12-22",
    "ticker": "0488.KL",
    "perf": {
     "first_open": 0.0,
-    "first_close": 0.23,
-    "first_day_pct": -17.9,
+    "first_close": 0.22,
+    "first_day_pct": -21.4,
     "first_open_pct": -100.0,
-    "last": 0.23,
-    "since_ipo_pct": -17.9,
+    "last": 0.22,
+    "since_ipo_pct": -21.4,
     "high": 0.0,
     "days": 1,
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   "unioleo": {
@@ -365,6 +365,48 @@
    "first_seen": "2026-12-02",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "Tyre Recycler Unioleo Set for Dec. 22 ACE Market Debut to Fund Fourth Plant",
+     "source": "International Business Times",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSFpFQnF5c0JiN3BYZXdFYUNVa1ZJd1Yzd2FqMm1ieVViSVpvSVRvX2V4NlN1T0VMMzg2S0lKaGJIRFRERm02NG1SYURkTEhCN3g0cW4yT2RVRmU3Z3RDSzJBekR1cUJMNUM5ZndhV0M?oc=5",
+     "published": "2026-12-22T11:48:35Z"
+    },
+    {
+     "title": "Unioleo Shares Close Flat At 17.5 Sen On Bursa Debut",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1dzZkQ5ckgzUWRnQjMzZTFDdGRlWXNrNlVjb2FjcnRTM2l4UmlfaURzWkZHdE5ZSnZqVTNIbTRWc0lvMElRZDRaeVNTVTI5M05hUG9mMFZ4eVBYM0xvN1lyOWpNa1l2YXNIaFBYM1RNOGJXOEZQUUhJd3pTT21SeklNS3pxcWJteWYzbjlsMjNsUUhzQldBUEZObXc4Zw?oc=5",
+     "published": "2026-12-22T09:12:45Z"
+    },
+    {
+     "title": "Unioleo debuts at 17.5 sen, 12.5% below 20 sen IPO price",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZTB3NGtINEJ3WHFEajR5WkVvQ0EwSWpvQW5sRUJyUmRXVUlaamRXdjVnZmdqTW9nejZzRVFkZ0gzTzE2bF8yMHpleml1bDZncFlfMExMcldoSmhjc3dVaFNoNHlDVGdsQnptT2hIQTN3N0dQSDB3UFM4aG1XWi1VVHlVWi1HVURXT2puYURqeFhLb1JRR0k5VkRldk5vTGs?oc=5",
+     "published": "2026-12-22T06:22:47Z"
+    },
+    {
+     "title": "Unioleo skids 12.5pct on Bursa debut amid year-end market gloom",
+     "source": "NST Online",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaG9RRS1LWjdVeFpXQjhmQzk5OGF4eDlRU2VjUmdGZ0tjWVZSaFVuMVp3WnkwOTZmTUk0cm5zSWp3MjRlQUhyNWNDQkpQdExYajBrVXZCb01ycW9FSTQ5RU9mWjhhdUlUb2E2eU43TENuZFg0dWo1S2hFZG5vTkx3NGg4SWJSVTM3Tm9LckVld0pfbzFCMTFWMldEdjVCY3ZqeVYxVUV6YWFVRC0wSjZKYS1IaDI0enZq0gG-AUFVX3lxTE1TblJUcy1ZRGFqS2VIQ1FwSlJXZWxjOGdWcmxvTTQ0SEpNZVQ3YU5XRXhSRkNLR2ZKUlR1bDB5RHA4d3dFWjAzUDhHaUJqeW5OZHZvdnAwVWlKQm83ZEdrc01qMUNSWjdiMm9ZQTB0eVU2cDEyMnI2Vkt2WmYxVGlhZjJMU1BGdEhSOUE5cTFSaGhfcWhQMFVzWERVd25wdFdmQjJiZDY5ekdrajJFdnZjRWt1di1LTHV2VWd5dnc?oc=5",
+     "published": "2026-12-22T01:46:17Z"
+    },
+    {
+     "title": "Tyre recycler Unioleo ends below IPO price in first trading day on ACE Market",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6bzMwNVJBVEZfSW92X2RFRnVGUXFxRXNfd2N4NE1LT0c2SVp0WTJONmtCcC1wR2VfQjU2MlpXenk5dWtiSkVERVMwaEJFb1dh?oc=5",
+     "published": "2026-12-22T01:33:51Z"
+    },
+    {
+     "title": "Tyre recycler Unioleo opens below IPO price in ACE Market debut",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVlNVlRwMUM3Qm1EMkEzUjh3OERLS01kdkZuam9pb0pQSnJOZDdKVThKUl83TXVXell2Q0NMV2VabzFjU3ZaYjJza05qdFlLQlppdEl1X0FuZURWX0hWakw5a21UZnRyOUhpcjlNOUNFWGQ4VVVseVEwbWVFRWFsQjc3aHBjLTU5WjhfdGN1Qy0xWXlmUS1sUGtLSURxdGVWdlRydTRuZFMyUnpONkJRN0J4cw?oc=5",
+     "published": "2026-12-22T01:33:51Z"
+    },
+    {
+     "title": "Unioleo Holdings Opens 12.5% Below IPO Price On Bursa Debut",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPREVpX3hlSE1UODl5aDFmaDlzNDI1eWgtU2Nhek0yaDgxbnNVcVo1eTQxT3llQUZOSksyOGQxcW9XVW9uXzVOSTV6U2t4dFBwd2I1bkhFTGlzZjJwbXJ6SVZXTUlHTXU5X0NhQUpTOU1fVzFFYUxzSi1TTWRSS2FfX2RYWmc0emZtdXNKVnE1MkoxMWYwUVlUUV9LbldzV0pWb3NYSVF3?oc=5",
+     "published": "2026-12-22T01:20:12Z"
+    },
     {
      "title": "ACE Market-bound Unioleo records IPO Subscription Rate Of 1.16 Times",
      "source": "BernamaBiz",
@@ -394,48 +436,6 @@
      "source": "The Edge Malaysia",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qY1VJNDQ5aUY4X29PNlVhMG4xdmNzUnNlSFZOWVpLLUVQN01UWXlwUDBZTHVzTHdUVDdtU3RmWXlsYmlFdFhJSThBYTZUaWhq?oc=5",
      "published": "2026-12-11T10:33:09Z"
-    },
-    {
-     "title": "Unioleo's IPO draws 1.16 times subscription",
-     "source": "NST Online",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlczNTkzLUd0Qi1HYnZkUkptU2szSDd6U0F3LWlwZEpEM01kbHVicFVUaTlrc3UzZ2VtTFcyOUhOUDlPcVFSTGJuRFl0LXZaQm1ZN2kxQzJsaFJvS2ozRm05aXdPanQ3LTNETE1hZVphOF80UW84aDZDU2RzV2VyUnFBemIxaC1waVk2WmFtOEI0YUJ2bTN5WXBPYjlyTW5ZT1hlM3hwMVQ3OFhvcElUTXVRZ9IBpgFBVV95cUxOMmJNUzlUMEk5TzhqcUs2SXFxN2JabTMyWDItMjdRdXhBQUJTQm5USG5hUzZvUVlkY2JIOUljTEh4aldKTGhJT3NQaVVlSkNQRXZxbDluSkhjODJuUmVEVldEYzVmQmNxWHVDYXo3cTRvZjJWd1ZsNTlsY0NmNmlxMUFaTGx4S3dYNXNmelZHVTgxUkM4aUNoNGRnUG11XzVRTmx2M193?oc=5",
-     "published": "2026-12-11T10:32:08Z"
-    },
-    {
-     "title": "Unioleo aims to raise RM20mil from impending IPO",
-     "source": "The Star",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMElqbVpISjhrUDQ5eEhHY3FFYklFV0U3TnI3WmVxZFJURmpnUl9POW5QS25pOHFGQnJTZ184VkkxMHNmZXg5TjkwREVUUmNlQWNrT1RLNWR3SFVLZkQyQkRocV9nNG00NTlpQUg3ZzJnRTk2TjhWX0psVzlvV1pLRk5lSWN2NUtnSG9JX09FSDNJME1DT2V2UkkxLVBvXzMxMksydGYxQXRtQ3M5Znc?oc=5",
-     "published": "2026-12-02T23:04:18Z"
-    },
-    {
-     "title": "Waste tyre recycler Unioleo to raise RM20m in ACE Market IPO at 20 sen a share",
-     "source": "The Malaysian Reserve",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDNMV2l3T1FuejVyQWJvZnFrMEctbkx0V2h2dmx6UTY0VEk1MFRCZnZraHQ3aE96SWQydERWYXNLMzRkcDlvTEpMUUFPeUx6cDZ1WEpweGgxd25vZlRKTlJnNjNxZFV0UUdzQ1drOGdpMWdPQkt4TkNMSTdaMElkZ3I2TEc1T1pkMVVIUTAxblV4QWxlWmRQbWVndjd4S0lsQW1hd240ZWVJVU45Yk4xMlZuV1FhejZMYjhzcTg3bw?oc=5",
-     "published": "2026-12-02T09:21:08Z"
-    },
-    {
-     "title": "Unioleo eyes RM20m from ACE Market IPO",
-     "source": "The Sun Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUWttX2J5T3dVRWUxQjZhQUxpTVJkVnRKSUlydVROY0gzSkRYVWpvYWM2eFJaNkt5M1BBZkpkbUl0ZW90ZFlQOFBSQm1TVEt4Q3FpcGR0SVFuSTZEWHNDUU5sZjVqSlFvd0pqd3lINVAxSkhU?oc=5",
-     "published": "2026-12-02T08:34:30Z"
-    },
-    {
-     "title": "Unioleo to raise RM20mil from ACE Market IPO",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVNLemZPMkVpSUY3cW9xUGx4Mmk1OE1FY1J3SnB4bXZsSUc5Qk5VY0VkR0lCcmNFZTZ0UDQ4UWZaWjMyNUMzTi11RVRIdUh3cngtZldqRFg2QVdWcHRIallrd2doMlItaVg4Y3RyMThCYnVqNG9MSVZJaFI2YUR5ajJ0bkk2dWZCRHY2UnlFdS1uTmxDTF9HTjB3?oc=5",
-     "published": "2026-12-02T05:35:18Z"
-    },
-    {
-     "title": "Waste tyre recycler Unioleo launches ACE Market IPO at 20 sen per share",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42Z2pKVUt1bDRnamU1UUdINGI4UG9CdFplY3RSbmttNUxQbC1PYU9iZXNjREJvYklES3FPWUZLU2lVYUZMbV9YUXhSWEFrSzho?oc=5",
-     "published": "2026-12-02T05:36:27Z"
-    },
-    {
-     "title": "Unioleo Holdings Launches IPO At 20 Sen, Targets Listing On December 22",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNHQ4SEJndW1vVjVmZmstd2FSVE4xNEVuWU4tbEVLMFNfMGJnZlg1emRNQVJ6T0JueHFZTnU5THFOczRKQ2M1VjdOZlJ3cnZDQjhkSENmT2I2WUVkbGNLZ0ZGdjQyQmtZZm5sQWpaSkd2WlgyZ2dSdk1fOHA2S2NNVlB2ZXQ5Zm9yTzFlTlRQV0psaHl5eGh6UHlyRGYwNGh4aElOVEtiODhmS3UySU5XTHRkSjE?oc=5",
-     "published": "2026-12-02T04:32:57Z"
     }
    ],
    "history": [
@@ -446,12 +446,12 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
    "listing_date": "2026-12-22",
-   "business": "轮胎回收业务",
+   "business": "轮胎回收",
    "sector": "回收再利用",
    "analysis": {
     "level": null,
@@ -462,7 +462,18 @@
     "basis": "news"
    },
    "oversub_times": 1.16,
-   "ticker": null
+   "ticker": "0489.KL",
+   "perf": {
+    "first_open": 0.0,
+    "first_close": 0.175,
+    "first_day_pct": -12.5,
+    "first_open_pct": -100.0,
+    "last": 0.175,
+    "since_ipo_pct": -12.5,
+    "high": 0.0,
+    "days": 1,
+    "as_of": "2026-12-22"
+   }
   },
   "egh": {
    "name": "EGH International",
@@ -494,6 +505,12 @@
    "first_seen": "2026-12-05",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "Christopher & Lee Ong advises underwriter in KK Mart’s IPO",
+     "source": "Law.asia",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMURtN1JzYlZoazlDbElfajF2WGh3TVdyODgtUjM1czduS25XVFV4NnlVbWpCYmZNdFZ5cWVDaC1HTjNtUVZLS2x3ZDV1cmIwQjJRR1E5a09sVnZWR0Qzd0JJbWJWQlZ3cV9QRHVYejdxVW56S25xeQ?oc=5",
+     "published": "2026-12-22T15:47:38Z"
+    },
     {
      "title": "Malaysia's KK Mart bets on 'midnight economy' as it goes public",
      "source": "Nikkei Asia",
@@ -559,12 +576,6 @@
      "source": "BusinessToday Malaysia",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3B1THF1UmZYSzV6ekFxUWdDbTFvQnoxcElrUlNkSkhpcGxlTEw1dDhVbjM5MmhHbWhNNXRKQW1IZmhkcHFUNzJKWktZYjRVdlVNRk01bUtud2VtUHZEMkJNajlmTlhjNDkxNDhGS0F4Mkp6YWlUWVVlNzg0MkJIbVVycndGRHQzMktnU3MzbzA5VjNQQUQyaTgzMA?oc=5",
      "published": "2026-12-15T01:26:42Z"
-    },
-    {
-     "title": "KK Mart opens one sen higher in Main Market debut",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Oa3NEcGpIQlhhZ05Gd3U5ZVo1ejRTQUhSaWxTWHhOamZod1dNT0tCc0tKY0R3WThkcFFMdDJCMUNtSFhIR3ZvenA2bW84Y3ZQ?oc=5",
-     "published": "2026-12-15T01:26:18Z"
     }
    ],
    "history": [
@@ -579,7 +590,7 @@
    ],
    "ipo_price": 0.54,
    "oversub_times": 11.33,
-   "updated": "2026-12-19",
+   "updated": "2026-12-23",
    "analysis": {
     "level": "强",
     "avg": 5.0,
@@ -591,20 +602,20 @@
    "market_cap_rm_m": 1860.0,
    "proceeds_rm_m": 462.0,
    "business": "连锁零售超市",
-   "market": "Main",
+   "market": "ACE",
    "listing_date": "2026-12-15",
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
     "first_open": 0.0,
-    "first_close": 0.57,
-    "first_day_pct": 5.6,
+    "first_close": 0.55,
+    "first_day_pct": 1.9,
     "first_open_pct": -100.0,
-    "last": 0.57,
-    "since_ipo_pct": 5.6,
+    "last": 0.55,
+    "since_ipo_pct": 1.9,
     "high": 0.0,
     "days": 1,
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   "mmis": {
@@ -776,7 +787,70 @@
    "history": [],
    "market": "Main",
    "updated": "2026-12-16"
+  },
+  "cib-development": {
+   "name": "CIB Development",
+   "slug": "cib-development",
+   "first_seen": "2026-12-23",
+   "stage": "招股中",
+   "articles": [
+    {
+     "title": "Bursa Malaysia approves CIB Development IPO ahead of ACE Market listing",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbGRrZEhEXy1uMnpnVnFicGpnVnJVdUhKY2hoRGtGR3lub0E3ZkhWVVZDcXJyZ2FaWHhvbFZIUzRuUzFpZW1RWVR0TkZEQzlrWER3a2loQXBtN2RGME1wUGp1cWd3bm1GS3kzNkh2Q1pORGxlN2tEcS1QWTdMV3BwZ2tJZ1JuR3k1ZGF3SQ?oc=5",
+     "published": "2026-12-22T06:56:37Z"
+    },
+    {
+     "title": "Bursa Malaysia approves CIB Development's ACE Market listing",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFp3ZUpXTzhjZ1A1YVdPd3dwY0RmSWRUa2NTRFBsdG1YVkxYejJ1UnVKWGJkMWhfWHM4UjNmN2FaN0MwblBZRG9RM2tFaFZORFNocThUQlR6b2VQZDJzc1IxUFBBR2JXSHBOX0NzTENFNlBCS3dZVjlzMGhMWnB6WFpZSEp4NWZJT0gtTTZIY3JfS0xqT0tXZGpwN1hheGlMZ09oOVVHcF9acDlrWFFJ?oc=5",
+     "published": "2026-12-22T06:07:23Z"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "stage": "招股中"
+    }
+   ],
+   "market": "ACE",
+   "updated": "2026-12-23"
+  },
+  "panda-eyes": {
+   "name": "Panda Eyes",
+   "slug": "panda-eyes",
+   "first_seen": "2026-12-23",
+   "stage": "计划中",
+   "articles": [
+    {
+     "title": "Panda Eyes postpones IPO launch",
+     "source": "The Star",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObjBQMHVzbVJIdVVxWEJmZGY0SzRHcXpDU0NfV2pPekV3amw5eHRhSDFIamVjc0F2MzJmQTVGQ0dxdDdsbXRXaWN1V0RJRlYzZXpha0I4LTBoaVlValRVaDdnbXN4bFZpbHBYc3dXWGlBQVpzVnNUVDdkY3loRlRhVTJIN1FzWnFzZ09mQjZMdlo0OVJINW53?oc=5",
+     "published": "2026-12-22T21:00:00Z"
+    },
+    {
+     "title": "Panda Eyes postpones IPO launch on ACE Market",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFBMWpBMkkzalpsLVJ6SjBlTEdfdmtIdk41TzdaN3J0R1N5ZThEUEh3WWs3XzQ4MzRkdUc0M0dQNWNxaXR4Z0JfbkVBX0NXajhhSG5JRmxaN0JlTjhOWUE4a2g2eTJTWVM2U3JsZjl6VXhYMWozUEZxbFZDUFh1dmVkbm1aWXQ0eTRiVUZ3?oc=5",
+     "published": "2026-12-22T02:42:07Z"
+    },
+    {
+     "title": "Fashion retailer Panda Eyes postpones ACE Market IPO launch",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oS2lMSldzZ1ZyZGZMVmJjejhkZnFlazZ2Mk4xUnNZQkloZEF1VHpkb2JkdXZuM1hhWkg3aXhOcVllSXdnMjBod05PdnVJeWVQ?oc=5",
+     "published": "2026-12-22T02:24:14Z"
+    },
+    {
+     "title": "Fashion retailer Panda Eyes postpones ACE Market IPO launch by five months",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVHJYSHVaTXhTUUZHYnBZaG9GNjdaNk80S3ludmVlUzc2V00yS0JlZEdreFRGVTFaekpyTzZXUjloWHhadFVOUUlUbmlDR1Zjd3VaUFl5Q3N6QUVGR2NKWVBaRHdFQk5RY0VmSVRacGlyNDc2RGJONUpXcnVXOEg1dTdjVXFSc29qN3BRMllsSGNLaEJSbktYeHU2YWNHcllyb3JfZzRoVFUyMk43b2pLR3JLSEtDcFBzUjBiazhObnEyZw?oc=5",
+     "published": "2026-12-22T02:24:14Z"
+    }
+   ],
+   "history": [],
+   "market": "ACE",
+   "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-21 19:57 UTC"
+ "updated": "2026-12-22 22:28 UTC"
 }

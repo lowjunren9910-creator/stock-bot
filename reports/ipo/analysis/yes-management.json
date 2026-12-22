@@ -4,42 +4,35 @@
  "ipo_price": 0.18,
  "enlarged_shares_m": 137.8,
  "market_cap_rm_m": 24.8,
- "public_issue_m": null,
+ "public_issue_m": 91.9,
  "offer_for_sale_m": null,
  "proceeds_rm_m": 16.54,
  "pe": null,
  "pe_basis": null,
  "fy": [],
- "proceeds": [
-  {
-   "use": "区域扩张及新业务（Yes Academy、MM2H服务等）",
-   "rm_m": 16.54,
-   "pct": 100,
-   "growth": true
-  }
- ],
+ "proceeds": [],
  "dividend_policy": null,
  "major_shareholders": null,
  "moratorium": null,
  "application_open": null,
  "application_close": null,
- "listing_date": "2026-11-26",
+ "listing_date": "2026-11-25",
  "business_zh": "Yes Group 是一家旅行社，提供出境及本地旅游产品和服务，主要面向个人消费者，通过收取佣金和服务费获利。",
- "model_zh": "通过向消费者收取旅游产品佣金和服务费实现盈利。",
+ "model_zh": "通过旅游产品的佣金和服务费赚取收入。",
  "strengths_zh": [
-  "拥有区域扩张计划",
-  "在英国市场有布局",
-  "推出Yes Academy培训业务",
-  "提供MM2H（马来西亚第二家园）服务"
+  "已获准在 ACE 市场上市",
+  "公众配售认购倍数高达 2.8 倍",
+  "计划进军欧洲及英国市场",
+  "布局 Yes Academy 与 MM2H 服务拓展业务线"
  ],
  "risks_zh": [
-  "旅游业受宏观经济波动影响大",
-  "行业竞争激烈",
-  "对出境旅游需求依赖度高",
-  "监管政策变化可能影响业务"
+  "旅游行业受宏观经济和疫情影响波动大",
+  "国际扩张面临监管和运营风险",
+  "竞争激烈，价格及服务压力大",
+  "对单一收入模式（佣金）依赖度高"
  ],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），Yes Group 以 0.18 令吉每股发行 137.8 百万股，募集资金约 16.54 亿元人民币，市值约 24.8 亿元人民币。公司定位为旅游代理，依托佣金模式，强调区域扩张、英国市场及新增培训和第二家园服务，估值看似合理，但对旅游需求的高度依赖和宏观经济风险仍需关注。",
+ "summary_zh": "根据新闻（未读招股书），Yes Group 以 0.18 马币每股定价在 ACE 市场成功上市，募集约 16.54 百万马币，市值约 24.8 百万马币。公司卖点在于高认购倍数和计划的欧洲及英国扩张，但估值是否合理仍取决于其能否有效执行跨境业务，最大疑问是国际扩张的执行风险及对旅游需求的依赖。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -62,8 +55,8 @@
    },
    {
     "name": "募资用在扩张的比例",
-    "score": 5,
-    "value": "100%"
+    "score": null,
+    "value": "—"
    },
    {
     "name": "旧股东套现比例（越低越好）",
@@ -71,13 +64,13 @@
     "value": "—"
    }
   ],
-  "avg": 5.0,
-  "level": "强",
+  "avg": null,
+  "level": null,
   "pe": null,
   "pat_cagr": null,
   "margin": null,
-  "growth_pct": 100.0,
+  "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-16"
+ "analyzed": "2026-12-23"
 }
