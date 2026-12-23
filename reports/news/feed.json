@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 02:55 UTC",
+ "updated": "2026-12-23 10:55 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,311 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "be5261712a4a5afd",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "交易量和贷款需求上升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "效应有限且季节性"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚考虑永久恢复F1赛于雪邦，预计带来9.5亿令吉经济提振",
+   "analysis": "大型体育赛事将提升旅游及消费，带动本地消费和金融交易，利好银行业务和消费类公司。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Malaysia weighs permanent F1 return to Sepang after estimated 950 million ringgit economic boost",
+     "source": "Scuderia Fans",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDM4dl8tSnQ3dUlpSmVTMXAzVkJtRnZua3ZRTElXMTNRazc2QXZfS3ByVEJWQzZBTHhTUm5KSl9KRncxSTd1clYyQ3ZSRlc5WVhsemFaQmQ3bU1TRm40M2NlNkpzNXNtZ3dSVXBNVDhHX1lfNVZJUlI1azJ1M29HNjBMSk1sR2R4X1JZbzRXY3RTS1RuWmhwLWpqRTNndDllM1R3dzg4c2pNaGlvbXIzeE1sdU9tekFHdVFyT1pNRQ?oc=5",
+     "published": "2026-12-23T10:49:35Z"
+    }
+   ],
+   "published": "2026-12-23T10:49:35Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "1fe22a2b44c306b2",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "原材料受限导致成本上升"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "供应链不确定性削弱行业增长"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "中国考虑稀土出口禁令 与美国对华芯片限制争议升级",
+   "analysis": "稀土是制造高端半导体关键原料，禁令及美国芯片出口限制将压缩供应链，提升成本或延迟交付，直接影响AI芯片生产商。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "China Considers Rare Earth Export Ban As Trump Declines To Commit To Signing AI Chip Restrictions",
+     "source": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkl3OWN3S3lDeEdqVkp2ZnU5YmUxdEUwY0QxWjhucmNEVHlDMnJpREJHNWMxVnpNTzZlaVlKclN6SFNNRE9Xc3RKSmJRajNFSFBvRlo0NENWWnlfTHpuWWI1aVhSRU8tdnZLRUEyRnF1WGJHNnM2ME1oOEJvZlBsaWFqYVltRFcxS2dHNFdSSllIVEk2LXU5eHNFalNzUXFEZU1OLU92ZjdJeWZaaUhpMmFfZ01PZnZ0WTRCbGJBaU5DTTVfV1NvQnlqYzItMUVfS05IQUFiQUE4MG1k?oc=5",
+     "published": "2026-12-23T10:45:57Z"
+    },
+    {
+     "title": "Trump warns China chip export bill could spark trade war - report",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcjByZ0o4S1h6RnRLSVNzQnEzWk05c2lPRjFhYjN1SEk2VG1INFpNSGR3a3NlZFpMdFkzbmJVOFkyZ3l2T0d4U0hvTkFMZlRmdDdNc1hoOVAxanhIYzR0YlQ1Y3RUT3ljNU15U3NzRW56eEpoQUxyM1JQWnFjUlNXNVNrU2RXUmNkbTdBNkNuZlRlakJKc0dXS0xRYUZ3SmpFeHpXZXNHR29SVG1fYU9Ib2pjSWlobW10WUJUTVVsUktsZURV?oc=5",
+     "published": "2026-12-23T10:09:50Z"
+    }
+   ],
+   "published": "2026-12-23T10:45:57Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "b37291bef909c526",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "S&P下调NVDA评级至AA-并质疑继任计划，股价应声下跌",
+   "analysis": "标普因公司治理风险及高管继任不确定性将NVDA的信用展望降至AA-，导致股价当日跌4.6%。此类评级变化常被视为对公司长期治理的警示。",
+   "short_term": {
+    "view": "利空",
+    "why": "评级下调和继任疑虑通常在数天至数周内压制股价情绪"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司及时解决治理和继任问题，长期业绩不受根本影响"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "NVDA Cut to AA- by S&P Global on Governance Risks",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVJ4dUFKQk84MDJkNENNMnhiOVZsMmxJeG9FMmRpMWtVNmNNVzlmZmZzamJHSkZyalQtWlNJMU9zaDNlZHV4MkEwa2FfN3VjUy0yRFJkR1p0ZU5HLWF1NkQ3MF9tSWJ3UlpnNDZueklkN000MHZLcmlkaTIxZjREVVlzSVFrdi1vTlhmYzdQRQ?oc=5",
+     "published": "2026-12-23T10:25:52Z"
+    },
+    {
+     "title": "NVDA Falls 4.6% After S&P Outlook Cut, Succession Doubts",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWktTa0VaaVA0eVdhTXNGeDZoSkFBLWpmNHBnd2cyNzlwMXRlSHVBRFBhMjZObno5bENnT3pWclM4UGstbU1wbllJLXYwZWJrS3FyVWowVFpGNUh5Q1pZcmhSbVRndzRSaXUwOVFlc2NpU3lUWWlqY2VJQ0ZGcTFEb2paTnlKeG9iNnVZQkV5U3ROd2xOT2c?oc=5",
+     "published": "2026-12-23T10:09:15Z"
+    },
+    {
+     "title": "Look Out Below: 2 of the Stock Market's Hottest AI Application Stocks Can Plunge Up to 61% in the New Year, According to Select Wall Street Analysts",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/23/look-out-below-2-stock-market-hottest-ai-stocks-plunge-up-to-61-new-year-according-to-wall-street-analysts/",
+     "published": "2026-12-23T10:21:02Z"
+    },
+    {
+     "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027.",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWtxWHljYmVZdm1NZmFZRlJ4WElBOHd4VWhLTi1qYWRuLWtUX0ZtSGwxREVYZkJxdGtKUHo0bjg2ay1wVUJ4Z0JBa1AzVHZucV9ycnhOYUpKb216UjloV3NFMVF1NlJTNzV6V2NPWHhqR3pBN3o3Wm1pWk0ycl8xa0NlRVdPOXZsbnRpXy1tNHRLbi00di03ZHZJQWQ0d0NfNWlsYjkxekw0RjZXMXlfVXJVbmNlYVk?oc=5",
+     "published": "2026-12-23T10:45:02Z"
+    }
+   ],
+   "published": "2026-12-23T10:45:02Z",
+   "price": {
+    "price": 141.44,
+    "chg_1d": 0.16,
+    "chg_1w": 14.42,
+    "chg_1m": -3.11
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/5e806b966a0d7743dad091c231ae703885c11629a8d3b3a947baa88a831ab67b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fdc763adbcb21ab094ff8af81c0c375f4.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/5e806b966a0d7743dad091c231ae703885c11629a8d3b3a947baa88a831ab67b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fdc763adbcb21ab094ff8af81c0c375f4.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "6b70fb05a2d3d366",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "潜在利率上升提升贷款成本"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "银行可通过利差调整应对"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "黄金价格在美国PCE通胀数据前徘徊至3600美元",
+   "analysis": "黄金价格走稳反映通胀预期，若通胀高企可能导致央行加息，提升融资成本，对银行业构成压力。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Gold consolidates near $3,600 ahead of US PCE inflation data",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
+     "published": "2026-12-23T10:39:45Z"
+    }
+   ],
+   "published": "2026-12-23T10:39:45Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "1e4e251f04c96660",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "燃料成本上升压缩利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过调价转嫁成本"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "全球油品短缺因霍尔木兹海峡问题加剧",
+   "analysis": "霍尔木兹海峡局势导致原油供应紧张，油价上涨预期将提升电力公司燃料成本，同时推高整体能源价格。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Russia’s Novak: There is global oil shortage due to Hormuz problems",
+     "source": "www.tmgm.com",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTW81MzBhc19yRzVwUk9mWXRQejRHcUVlNU5iX3RNcUlQVVp0Q3dJRXR5czhCRnVJdlZBeVdhZlNnSDhJZzJDejc3ZXRFaXRyc3UyNEpfMi1sN3FoSTlfWHVMYlU2aGdnd0VVeHpwZ21naE5mUkxYNnNiVGpLTzkxYjA4Nlg1bTJYeU1MOHZaQUZjUEFaYW4yMTVmV20xa2VKbWtMWVdTTnQ3Q05UMEhPMXp3azVTMjVyWDctZTBhT3ozNGdCT1luZ3NkdDQ0TEk?oc=5",
+     "published": "2026-12-23T10:18:34Z"
+    }
+   ],
+   "published": "2026-12-23T10:18:34Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "b1211d8c658b582a",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "欧洲与中国的芯片出口法案导致NVDA股价大幅下跌",
+   "analysis": "最新芯片出口限制法案引发欧美与中国的贸易摩擦，直接冲击NVDA及ASML的业务前景，导致两家公司股价同步下跌。",
+   "short_term": {
+    "view": "利空",
+    "why": "出口限制会在数天至数周内削弱市场对公司营收的预期"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若限制长期生效，将削减NVDA在中国市场的收入占比，影响盈利增长"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Chip Export Bill Sinks Nvidia and ASML Shares as Europe and China Object",
+     "source": "Technology Org",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEF0bTlZblRLMGM5QmtFZ3ladURUSlFySUt1a3ozZ1ZqOEFnckJhLUhsS3V3RmNSMW5KeFlvVGhTd1dWa0NWRDdSRzA1Q0tOQV9fejZTcU91WnRqdTUzbGRHYUNXbXpPV04tZ0dYR3oxZFpFYUZxUm0wNHd3UHdQMTNtU1h6RzVTN0hTTkl5R2ZoNnBRejdnckJ3?oc=5",
+     "published": "2026-12-23T10:11:00Z"
+    }
+   ],
+   "published": "2026-12-23T10:11:00Z",
+   "price": {
+    "price": 141.44,
+    "chg_1d": 0.16,
+    "chg_1w": 14.42,
+    "chg_1m": -3.11
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "5640c46817d184d9",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "西亚危机考验马来西亚能源供应",
+   "analysis": "新闻提到西亚地区危机可能冲击马来西亚的能源供应，涉及国家电网运营商Tenaga Nasional的供电安全。该事件关系到公司在能源供应链的韧性和潜在需求波动。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内市场可能观望，股价波动有限，预计几天到几周内影响不大"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若危机持续，可能提升电力需求和可靠性投入，但对公司长期业绩影响仍取决于具体冲击程度"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Krisis Asia Barat uji daya tahan tenaga Malaysia",
+     "source": "Berita Harian",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTNYZEN4WjlPMWdqSkVDTFpzenR1T0d3aU9LZEhSMUhIV0hJVEJRdUViRWZWNl9wYlRsZ1JTY2RycTcxOEd3ZzN1Z3g0NTU0Ry1FTDVZcE1meWJtNkxjMnZhWmpzRkNOelVtZmFMMEdaaVdjT1VTMUJyTjdYSXJPVnE5RnREY1JuNzJncWxKVnZ6VWFsV3Jka1VidWdyU25acnRvUzFoUlZFWHJMcjVKRNIBsAFBVV95cUxOUTNYZEN4WjlPMWdqSkVDTFpzenR1T0d3aU9LZEhSMUhIV0hJVEJRdUViRWZWNl9wYlRsZ1JTY2RycTcxOEd3ZzN1Z3g0NTU0Ry1FTDVZcE1meWJtNkxjMnZhWmpzRkNOelVtZmFMMEdaaVdjT1VTMUJyTjdYSXJPVnE5RnREY1JuNzJncWxKVnZ6VWFsV3Jka1VidWdyU25acnRvUzFoUlZFWHJMcjVKRA?oc=5",
+     "published": "2026-12-23T03:25:03Z"
+    }
+   ],
+   "published": "2026-12-23T03:25:03Z",
+   "price": {
+    "price": 12.3,
+    "chg_1d": 0.99,
+    "chg_1w": 0.99,
+    "chg_1m": -1.13
+   },
+   "topic": "行业动态",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "a7d81f425634f73a",
@@ -10103,7 +10408,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 50,
+   "n": 47,
    "how": "RSS"
   },
   "Business Today": {
@@ -10113,7 +10418,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 99,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -10123,12 +10428,12 @@
   },
   "The Star": {
    "ok": true,
-   "n": 100,
+   "n": 99,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 91,
+   "n": 76,
    "how": "Google 新闻"
   },
   "NST": {
@@ -10137,8 +10442,9 @@
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": true,
-   "n": 24,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asinchew.com.my+when:2d&hl=zh-CN",
    "how": "Google 新闻"
   },
   "南洋商报": {
@@ -10153,7 +10459,7 @@
   },
   "中国报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   }
  },
