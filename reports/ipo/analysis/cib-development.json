@@ -1,0 +1,89 @@
+{
+ "name": "CIB Development",
+ "market": "ACE",
+ "ipo_price": null,
+ "enlarged_shares_m": null,
+ "market_cap_rm_m": null,
+ "public_issue_m": null,
+ "offer_for_sale_m": null,
+ "proceeds_rm_m": null,
+ "pe": null,
+ "pe_basis": null,
+ "fy": [
+  {
+   "year": "FYE2025",
+   "revenue_rm_m": null,
+   "pat_rm_m": null,
+   "gp_margin_pct": null
+  }
+ ],
+ "proceeds": [
+  {
+   "use": null,
+   "rm_m": null,
+   "pct": null,
+   "growth": null
+  }
+ ],
+ "dividend_policy": null,
+ "major_shareholders": null,
+ "moratorium": null,
+ "application_open": null,
+ "application_close": null,
+ "listing_date": null,
+ "business_zh": "CIB Development 是一家以游戏为主的公司，专注于游戏出版与发行，面向全球玩家提供数字娱乐产品。",
+ "model_zh": "通过开发、发行及运营游戏获取收入。",
+ "strengths_zh": [
+  "拥有游戏开发及发行经验",
+  "面向快速增长的数字娱乐市场",
+  "潜在的全球玩家基础"
+ ],
+ "risks_zh": [
+  "行业竞争激烈",
+  "技术迭代快速导致产品生命周期短",
+  "对单一业务模式的依赖",
+  "宏观经济波动可能影响消费支出"
+ ],
+ "red_flags_zh": [],
+ "summary_zh": "根据新闻（未读招股书），CIB Development 获得马来西亚证交所 ACE 市场上市批准，主营游戏出版业务。新闻未提供估值、募资规模或财务数据，难以判断估值是否合理，最大的疑问在于公司具体的财务表现和募资用途。",
+ "basis": "news",
+ "basis_zh": "新闻（没有找到招股书）",
+ "source": "Google 新闻",
+ "score": {
+  "items": [
+   {
+    "name": "估值（本益比）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "盈利成长（年复合）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "净利率（最新一年）",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "募资用在扩张的比例",
+    "score": null,
+    "value": "—"
+   },
+   {
+    "name": "旧股东套现比例（越低越好）",
+    "score": null,
+    "value": "—"
+   }
+  ],
+  "avg": null,
+  "level": null,
+  "pe": null,
+  "pat_cagr": null,
+  "margin": null,
+  "growth_pct": null,
+  "ofs_pct": null
+ },
+ "analyzed": "2026-12-23"
+}

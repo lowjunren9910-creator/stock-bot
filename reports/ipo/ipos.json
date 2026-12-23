@@ -92,15 +92,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 1.21,
-    "first_day_pct": 12.0,
-    "first_open_pct": -100.0,
-    "last": 1.21,
-    "since_ipo_pct": 12.0,
-    "high": 0.0,
+    "first_open": 1.2,
+    "first_close": 1.2,
+    "first_day_pct": 11.1,
+    "first_open_pct": 11.1,
+    "last": 1.2,
+    "since_ipo_pct": 11.1,
+    "high": 1.2,
     "days": 1,
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-23"
    }
   },
   "mydcd": {
@@ -233,8 +233,8 @@
     "last": 0.28,
     "since_ipo_pct": 0.0,
     "high": 0.295,
-    "days": 10,
-    "as_of": "2026-12-22"
+    "days": 11,
+    "as_of": "2026-12-23"
    }
   },
   "empg": {
@@ -348,15 +348,15 @@
    "listing_date": "2026-12-22",
    "ticker": "0488.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 0.22,
-    "first_day_pct": -21.4,
-    "first_open_pct": -100.0,
-    "last": 0.22,
-    "since_ipo_pct": -21.4,
-    "high": 0.0,
+    "first_open": 0.22,
+    "first_close": 0.215,
+    "first_day_pct": -23.2,
+    "first_open_pct": -21.4,
+    "last": 0.215,
+    "since_ipo_pct": -23.2,
+    "high": 0.22,
     "days": 1,
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-23"
    }
   },
   "unioleo": {
@@ -464,15 +464,15 @@
    "oversub_times": 1.16,
    "ticker": "0489.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 0.175,
-    "first_day_pct": -12.5,
-    "first_open_pct": -100.0,
-    "last": 0.175,
-    "since_ipo_pct": -12.5,
-    "high": 0.0,
+    "first_open": 0.175,
+    "first_close": 0.17,
+    "first_day_pct": -15.0,
+    "first_open_pct": -12.5,
+    "last": 0.17,
+    "since_ipo_pct": -15.0,
+    "high": 0.175,
     "days": 1,
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-23"
    }
   },
   "egh": {
@@ -607,15 +607,15 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.0,
+    "first_open": 0.55,
     "first_close": 0.55,
     "first_day_pct": 1.9,
-    "first_open_pct": -100.0,
+    "first_open_pct": 1.9,
     "last": 0.55,
     "since_ipo_pct": 1.9,
-    "high": 0.0,
+    "high": 0.56,
     "days": 1,
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-23"
    }
   },
   "mmis": {
@@ -764,8 +764,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，已公布募集订单簿金额为 RM287 百万。但公开资料未透露发行价、发行股数、募集资金用途及其他关键财务数据，导致对估值合理性和资金使用方向存在较大不确定性。",
-    "date": "2026-12-16",
+    "summary": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，募集约 2.87 亿马币用于扩张。但新闻未提供定价、发行股数、估值或财务数据等关键信息，导致对其估值合理性和业务前景缺乏明确判断。",
+    "date": "2026-12-23",
     "file": "analysis/rentak-segar.json",
     "basis": "news"
    },
@@ -795,6 +795,12 @@
    "stage": "招股中",
    "articles": [
     {
+     "title": "CIB Development gets Bursa nod for ACE Market IPO",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2FVX0g1NWdueldBOWJGVWZ6TDBMR0RySVBJUW1kYUlueHN3TGZjX0hBNWhXZU5Nc2lreUU1YnlWeUxRMW4zdkpmbGViM0ZXY1ZrTk9DTTNhSzBfTTN2bVJMVS1yUlZGR2RZXzdmRmFHT1VTS3JQMnF3ZXZEamtUTlNnaE9EdG1pM1hnb3p6VmZTekFzNGdEcUJlbFdvUmp4?oc=5",
+     "published": "2026-12-22T23:06:33Z"
+    },
+    {
      "title": "Bursa Malaysia approves CIB Development IPO ahead of ACE Market listing",
      "source": "Traders Union",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbGRrZEhEXy1uMnpnVnFicGpnVnJVdUhKY2hoRGtGR3lub0E3ZkhWVVZDcXJyZ2FaWHhvbFZIUzRuUzFpZW1RWVR0TkZEQzlrWER3a2loQXBtN2RGME1wUGp1cWd3bm1GS3kzNkh2Q1pORGxlN2tEcS1QWTdMV3BwZ2tJZ1JuR3k1ZGF3SQ?oc=5",
@@ -814,7 +820,16 @@
     }
    ],
    "market": "ACE",
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "analysis": {
+    "level": null,
+    "avg": null,
+    "summary": "根据新闻（未读招股书），CIB Development 获得马来西亚证交所 ACE 市场上市批准，主营游戏出版业务。新闻未提供估值、募资规模或财务数据，难以判断估值是否合理，最大的疑问在于公司具体的财务表现和募资用途。",
+    "date": "2026-12-23",
+    "file": "analysis/cib-development.json",
+    "basis": "news"
+   },
+   "business": "CIB Development 是一家以游戏为主的公司，专注于游戏出版与发行，面向全球玩家提供数字娱乐产品。"
   },
   "panda-eyes": {
    "name": "Panda Eyes",
@@ -852,5 +867,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-22 22:28 UTC"
+ "updated": "2026-12-23 02:56 UTC"
 }

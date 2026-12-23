@@ -6,11 +6,11 @@
  "market_cap_rm_m": null,
  "public_issue_m": null,
  "offer_for_sale_m": null,
- "proceeds_rm_m": 287,
+ "proceeds_rm_m": 287.0,
  "pe": null,
  "pe_basis": null,
- "fy": [],
- "proceeds": [],
+ "fy": null,
+ "proceeds": null,
  "dividend_policy": null,
  "major_shareholders": null,
  "moratorium": null,
@@ -19,10 +19,10 @@
  "listing_date": null,
  "business_zh": null,
  "model_zh": null,
- "strengths_zh": [],
- "risks_zh": [],
+ "strengths_zh": null,
+ "risks_zh": null,
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，已公布募集订单簿金额为 RM287 百万。但公开资料未透露发行价、发行股数、募集资金用途及其他关键财务数据，导致对估值合理性和资金使用方向存在较大不确定性。",
+ "summary_zh": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，募集约 2.87 亿马币用于扩张。但新闻未提供定价、发行股数、估值或财务数据等关键信息，导致对其估值合理性和业务前景缺乏明确判断。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -62,5 +62,5 @@
   "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-16"
+ "analyzed": "2026-12-23"
 }
