@@ -96,8 +96,8 @@
     "first_close": 1.18,
     "first_day_pct": 9.3,
     "first_open_pct": 6.5,
-    "last": 1.18,
-    "since_ipo_pct": 9.3,
+    "last": NaN,
+    "since_ipo_pct": NaN,
     "high": 1.34,
     "days": 17,
     "as_of": "2026-12-23"
@@ -121,8 +121,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），MyDCD 以每股 0.56 令吉发行 335 万股新股，目标募集资金 1.876 亿令吉，受到市场超额认购 36.46 倍的热烈响应，显示行业前景被看好。估值缺乏公开 PE 数据，需关注上市后股价表现和维护收入能否持续增长。最大疑问在于公司能否把项目收入转化为长期稳定的现金流。",
-    "date": "2026-12-17",
+    "summary": "根据新闻（未读招股书），MyDCD 以每股 0.56 马币发行 335 百万新股，筹得约 1.876 亿马币，认购倍数超过 36 倍，显示市场对其数据中心工程业务的兴趣。估值以行业平均水平看似合理，但首日股价跌破发行价，凸显市场对其盈利可持续性和项目执行风险的担忧。最大疑问在于公司能否在快速扩张的同时保持利润率和现金流的稳健。",
+    "date": "2026-12-24",
     "file": "analysis/mydcd.json",
     "basis": "news"
    },
@@ -230,8 +230,8 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.27,
-    "since_ipo_pct": -3.6,
+    "last": NaN,
+    "since_ipo_pct": NaN,
     "high": 0.295,
     "days": 11,
     "as_of": "2026-12-23"
@@ -366,6 +366,12 @@
    "stage": "已上市",
    "articles": [
     {
+     "title": "Unioleo Shares Open 12.5% Below IPO Price on Bursa Malaysia",
+     "source": "International Business Times",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HVS1CYVVyRlkyN1BZUFE5NkVrdm0zRWlmRXg1cHhmemVRMXNmQWZ3RGcyVTRLaHhpczd5TGY0ZzlwT2NEMHc0Q2RtVmllYXNjS2N6RlVyQnpWbHVES0NnVWtCcEpua0h2ck5Va3pn?oc=5",
+     "published": "2026-12-23T11:37:15Z"
+    },
+    {
      "title": "Tyre Recycler Unioleo Set for Dec. 22 ACE Market Debut to Fund Fourth Plant",
      "source": "International Business Times",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSFpFQnF5c0JiN3BYZXdFYUNVa1ZJd1Yzd2FqMm1ieVViSVpvSVRvX2V4NlN1T0VMMzg2S0lKaGJIRFRERm02NG1SYURkTEhCN3g0cW4yT2RVRmU3Z3RDSzJBekR1cUJMNUM5ZndhV0M?oc=5",
@@ -430,12 +436,6 @@
      "source": "KLSE Screener",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXUtZjBuTjcwYXJUNzV3bFB2TVpXeXVsUmc0QlFyNk55eTBJQ2xjTTlYNzAyMndIcndXM1dDclNSUTV4UnZramZIRHRFcTlBN2RiX1RoRFJpSVRObW93WnRzY3BjeUpDazBYTlktdHBpd3MyekFYLVJBTmV2MWtpak1JQVE5OEc5TlNmSGswYmlqcW8yT3FnU3g3NjBxdGNHc1REbg?oc=5",
      "published": "2026-12-11T10:42:13Z"
-    },
-    {
-     "title": "Tyre recycler Unioleo's IPO oversubscribed 1.16 times ahead of Dec 22 ACE Market listing",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qY1VJNDQ5aUY4X29PNlVhMG4xdmNzUnNlSFZOWVpLLUVQN01UWXlwUDBZTHVzTHdUVDdtU3RmWXlsYmlFdFhJSThBYTZUaWhq?oc=5",
-     "published": "2026-12-11T10:33:09Z"
     }
    ],
    "history": [
@@ -446,7 +446,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -867,5 +867,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-23 10:55 UTC"
+ "updated": "2026-12-23 18:13 UTC"
 }

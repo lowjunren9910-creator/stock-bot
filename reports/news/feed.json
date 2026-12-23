@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:55 UTC",
+ "updated": "2026-12-23 18:13 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,246 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "4df90823de8faa06",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "燃料成本上升压缩电力利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期能源采购合约可平滑成本波动"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "海湾地区油轮起火与海峡安全问题导致全球油供应紧张",
+   "analysis": "波斯湾海峡的安全事件导致原油供应受限，油价上行，提升马来西亚电力公司Tenaga Nasional的发电成本，短期内压缩利润空间。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "World : Iran Says 3 More Oil Tankers Catch Fire After Striking Sea Mines Near Strait Of Hormuz",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2651388",
+     "published": "2026-12-23T18:13:07Z"
+    },
+    {
+     "title": "World : Global Oil Market Remains In Short Supply, Problems With Strait Of Hormuz Persist - Novak",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2651372",
+     "published": "2026-12-23T18:13:07Z"
+    }
+   ],
+   "published": "2026-12-23T18:13:07Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "57f733c6a522f0ca",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "NVIDIA近期多方负面消息与业绩预期交织，短期股价承压",
+   "analysis": "多篇报道提到因美国国会投票、出口管制以及CEO Jensen Huang的公开道歉，引发市场对NVIDIA业绩和治理的担忧；但公司仍预期AI支出将保持强劲增长。该信息对投资者判断短期情绪与长期基本面至关重要。",
+   "short_term": {
+    "view": "利空",
+    "why": "负面舆情和分析师调低目标价可能在未来几天至几周继续压低股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "AI需求长期强劲，若公司能克服监管与治理风险，业绩仍有增长空间"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027?",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/",
+     "published": "2026-12-23T18:00:54Z"
+    },
+    {
+     "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates ‘Compelling Opportunity’",
+     "source": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQamUteWVQbUZMT0cyR0pYSTNGbzFXdk4xSjZZYmdyZXpnVnR1SUd5cFY5Slpvam5vSnFXTjhUMFpLb1JGcGRBN0ZEdFdNSVc0U1ZvaTBkMWhMMlBSalo0Y0s3ZmhSVDFVc0MyRzNVS3JBMnE4OFRpX1REblFsY3NCMnBZVnptUFFZWGtIdnNkU0UzanZuYmdrZFJnR21ZSC1ISjJMMk9tQmE1cmpUTndNOEJCejhGak11cFdaeV9KakI4VlNfX2g3V0wzTnlDWXRZelhRT2twM2hoZ01jVFhOd2RaTkJ4cE9hc1lJVnVoc3duV1NMU2ZEeGlhWEtjdjhYRUVr?oc=5",
+     "published": "2026-12-23T17:58:17Z"
+    },
+    {
+     "title": "Why Jensen Huang's apology tour doesn't matter",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
+     "published": "2026-12-23T17:57:03Z"
+    },
+    {
+     "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process",
+     "source": "NY Post",
+     "link": "https://nypost.com/2026/12/23/business/pwc-boss-downed-whiskey-with-jensen-huang-appeared-to-slur-speech-at-fireside-chat-report/",
+     "published": "2026-12-23T17:54:10Z"
+    },
+    {
+     "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2NhTUZEN1ZLTGtob3gyZDNoUTZzelJ6VFJiX3BOTFpiVm4zMEVOd3BqVThoQ0V0b1VVTTBuQkFTdUpnY0I3MjBkUEhTWTdHcHFUMWNmZGFuUk1sV19fbDFMTTlkVDN5clN0UzZkTnJxLWtzRGt0SjRFLWpMV1J1ZUdkc25CdGZsdDJlclVwbVh2SEFnZW5JRVJTVXR5NnBDM3J3RjR3?oc=5",
+     "published": "2026-12-23T17:40:21Z"
+    },
+    {
+     "title": "Chip stocks under pressure as export curbs weigh on equipment makers (NVDA)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1MzZ29KNjFxWGRpZXBzNk1OOXprRjNEQVR5M0RGSHdQcmQ1VHBfeEU1NVRQQm5OR0Z5UDVIcWtGVDMxUFVRWkNJckFfZDJKSENHMG5FR3JuVFJrTXY4cVNFV1NEUWJqNWM5aWd6SHdDUElfdWpaUERFSDdYS0g3OWNRblFIak5nZ0dPblkzbm1lSnRyRG5XNjdzSHE?oc=5",
+     "published": "2026-12-23T17:31:12Z"
+    },
+    {
+     "title": "What's Going On With NVIDIA Stock Wednesday?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHRRZzNvY1puQTEtSHAzUjVqQ0VfYWdJWTZHcmMyd0N6eC1McWpOVDQ0MzAyOElNNk9PbUxOaU5VSHotOFJrc1NQcjdGd25abDlFeXJEWC1Uc3VqOWNWakwxVldubi1UaVVKRmZ6MEVndU5nMnZBaE9rYlQxTXJSQndjeldDNUpBZlluTUkxaFpoY0laZWllMzZxU1EyQQ?oc=5",
+     "published": "2026-12-23T17:25:04Z"
+    },
+    {
+     "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1EzVjNIUUhFR0VXZ1ZYc2JkdnpGckE3NGl6SGRmNWNtVkpSRTZtZ00zZWhrbU9CZjlpdHctQlh0cEZaLW1mS203VzVndUFtbG9fdUhHQXA0X1l3SkRUMWtnQkVnWWdkSEJfQnRNMWZFN1NURm9yLV8yanJoVkNGdXRlZVFIZ0JYYzU1RUNXUHdwcVNROXRmU2R4S19CeWduZTd0bFo4dnhDeUJudmNIOTVzWE1SX0Fpdzg2UWpiZ192eExfQThNNkpHYmliUVM2RlROT1IxTTlMTDdmSFlSZ1VpQQ?oc=5",
+     "published": "2026-12-23T17:21:17Z"
+    }
+   ],
+   "published": "2026-12-23T18:00:54Z",
+   "price": {
+    "price": 139.005,
+    "chg_1d": -1.72,
+    "chg_1w": 16.6,
+    "chg_1m": 10.73
+   },
+   "topic": "管理层|监管",
+   "img": "https://s.yimg.com/lo/mysterio/api/34b2862a4c8f7ca47dab25dafffeb0af44e9fb69f09931497677ac925113d804/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F40924b78043de50acfb75b5fe4a84a3d.png",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/34b2862a4c8f7ca47dab25dafffeb0af44e9fb69f09931497677ac925113d804/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F40924b78043de50acfb75b5fe4a84a3d.png"
+  },
+  {
+   "type": "macro",
+   "id": "bb11981deb7e5735",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口受限削减美国对华的芯片销量"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "AI需求持续增长，长期订单仍有支撑"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国加强AI芯片出口管制，涉及NVIDIA芯片",
+   "analysis": "美国政府正考虑对AI芯片实施更严格的出口限制，可能导致对华出口受阻，短期内削减NVIDIA的海外收入，但长期需求仍保持强劲。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+     "source": "The Mighty 790 KFGO",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEZSZl9ESzlrQnp3VWlYNnBXRXRCVTdpeENab1RRTlZNLWFSY3VsOGNVNzAxNmlOMVQxLThpZXlXbmhqUG5JbHJSRGtRZk5XZGdjZTNWdUxoOTROZUFlSjdvaTJDSTl4UVE2V2VNTVVpaGQyd0UwLVZKOG9hcURaYklBTDlTdWJTWnlsNWVFYmhSWUUyQmVxbmJvTjBzVnZBcHR5OC1ZbTEzNDBHR1ptWkRkbVZvQ09Uemc?oc=5",
+     "published": "2026-12-23T17:56:40Z"
+    },
+    {
+     "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+     "published": "2026-12-23T17:51:13Z"
+    },
+    {
+     "title": "Trump: Tighter AI chip export controls on China will cause ‘trade war’ or ‘worse’",
+     "source": "MS NOW",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZVhscUJOM204aEhCVFp0cGlXNU1sUy1oTWpSTHA3bzMxdWoyQ2FzaFcxdGJfS0R6NjJkLUFEMHdxT2VCNndvYThSZmYtWnpZcEpxdVBDajhLYldPLWRKT0xmNA?oc=5",
+     "published": "2026-12-23T17:31:24Z"
+    },
+    {
+     "title": "Trump sours on chip export controls",
+     "source": "The Hill",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXRRamNRdldSbmVKQlFFbkZPaFJ5bVlxQUhVN1BfYzkwUkQ2dlBOM3RET1FBSEgxSkdqWUNUaG1LLUNPc2VMWk5vNkFwZ3JES2xHd2toSUhIZHZZMUJlT1psZklMalNITkxySjh1MmRaeHR1MVpxQy1WeDRnTVVDeW4xZEU4QTZoWTIyYXlMeTg1Z9IBmwFBVV95cUxQTlNyWmpVUkVRN0lBTzhpM1JCLWstb0ZKeU1yamxadjJLZ3ZWQzBfN3BsajlOazJ6RHNlSWhHTHlWV3lwbnlKcWI1WVlrdXpCa2hWeHY4dnFOZlk3TGxibTQxdEN2RTJaQmZZQmhPZExxa0VndEd3NWk4dlRKRHdqOFNhNXBOa2FuWTNud3FvOWxqMER1MDd6ZVhvQQ?oc=5",
+     "published": "2026-12-23T17:30:00Z"
+    },
+    {
+     "title": "Why New U.S. AI Chip Controls Will Be Almost Impossible to Enforce",
+     "source": "The Zimbabwe Mail",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1BKQlYxR25xVUtMSk15ZTBOdFp1RjRBd3REMDJfLW1WRUlEbEFLTlIxYUJCS1MtN2NfZ1lxcFJYeWRkTGsyQlRhM0Z2cHBlZFdSdFhGd1F2WDJjZ0tQeEpad1VtblQtMVE0NFg0Y3M1WkgzSGRhTWxQaHNzOFVzN1ozNVc5R2NlSThJeTN4RXRKVUlYRENLY2FSLVBzc2dDMUdTLWt0UFEtX3Y4?oc=5",
+     "published": "2026-12-23T17:10:46Z"
+    },
+    {
+     "title": "What We're Watching: China retaliates against US chip export controls, SpaceX catches rocket, & More",
+     "source": "GZERO Media",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamFxRjRrWFc0WUxYYmFWcWswWlhYSzR1VHJMMlAxOFE2NklTMXdWVzdUdFlONU5rMUE1R0p0RUdVVVRQTzgxZFJjUzM3UWxmNEVSbWpuNkpxRHBxblJDNjNpdVg3Sm5hRXBCVE1HS3d4NXpBLU9IUGx0bUIxMFhPcV9Sa1ZjTmpkSHdleVBSNDF6SXprZmRhUFh2dXNFWC1EM3BwQm1CbVA2TUpjYUswS3ZmM3F4YzEwTlNxYlo4MndaR2tsMUoyQ0xZdjRjUE1EYm9LVkRISzlCQ2xlU1ZDcDR6QjZPdWk1WnQ1eGFwWHdObjg?oc=5",
+     "published": "2026-12-23T17:09:19Z"
+    }
+   ],
+   "published": "2026-12-23T17:56:40Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "2c7f1b2303c863bf",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "利率上升削弱贷款需求并提升资金成本"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "利率趋稳后银行可通过利差获益"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "美联储将在1月首次加息，创21年新高",
+   "analysis": "美联储准备在1月上调基准利率，提升全球资金成本，提升马来西亚本地利率预期，抑制贷款需求并增加银行融资成本。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "The Fed Is Poised for Its First January Rate Hike in 21 Years",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXNsZTF5ZEZ2QVZrb05ZaGhLY2dFdVZTdVg3OUtzNXpsMUVyeXJacGxZdVJmZ1NRX3B2ZXVoYnVRdUduazlkN1paU3doNzdBVkZ5NmJCRk1mZ3RYQkMyd1NObjB2eS1mSmJPOHp5NGdmS2E3WXdPdWlnUmhNUHpoUGhMcjVkalVwSlRTZg?oc=5",
+     "published": "2026-12-23T17:41:00Z"
+    }
+   ],
+   "published": "2026-12-23T17:41:00Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "be5261712a4a5afd",
@@ -10408,7 +10648,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 47,
+   "n": 48,
    "how": "RSS"
   },
   "Business Today": {
@@ -10418,7 +10658,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 99,
+   "n": 97,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -10428,23 +10668,22 @@
   },
   "The Star": {
    "ok": true,
-   "n": 99,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 76,
+   "n": 78,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 87,
+   "n": 95,
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asinchew.com.my+when:2d&hl=zh-CN",
+   "ok": true,
+   "n": 16,
    "how": "Google 新闻"
   },
   "南洋商报": {
