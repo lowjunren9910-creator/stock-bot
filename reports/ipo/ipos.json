@@ -92,14 +92,14 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.15,
+    "first_open": 0.0,
     "first_close": 1.18,
     "first_day_pct": 9.3,
-    "first_open_pct": 6.5,
-    "last": NaN,
-    "since_ipo_pct": NaN,
-    "high": 1.34,
-    "days": 17,
+    "first_open_pct": -100.0,
+    "last": 1.18,
+    "since_ipo_pct": 9.3,
+    "high": 0.0,
+    "days": 1,
     "as_of": "2026-12-23"
    }
   },
@@ -230,8 +230,8 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": NaN,
-    "since_ipo_pct": NaN,
+    "last": 0.27,
+    "since_ipo_pct": -3.6,
     "high": 0.295,
     "days": 11,
     "as_of": "2026-12-23"
@@ -348,13 +348,13 @@
    "listing_date": "2026-12-22",
    "ticker": "0488.KL",
    "perf": {
-    "first_open": 0.22,
+    "first_open": 0.0,
     "first_close": 0.215,
     "first_day_pct": -23.2,
-    "first_open_pct": -21.4,
+    "first_open_pct": -100.0,
     "last": 0.215,
     "since_ipo_pct": -23.2,
-    "high": 0.22,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-23"
    }
@@ -464,13 +464,13 @@
    "oversub_times": 1.16,
    "ticker": "0489.KL",
    "perf": {
-    "first_open": 0.175,
+    "first_open": 0.0,
     "first_close": 0.17,
     "first_day_pct": -15.0,
-    "first_open_pct": -12.5,
+    "first_open_pct": -100.0,
     "last": 0.17,
     "since_ipo_pct": -15.0,
-    "high": 0.175,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-23"
    }
@@ -607,13 +607,13 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.55,
+    "first_open": 0.0,
     "first_close": 0.545,
     "first_day_pct": 0.9,
-    "first_open_pct": 1.9,
+    "first_open_pct": -100.0,
     "last": 0.545,
     "since_ipo_pct": 0.9,
-    "high": 0.56,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-23"
    }
@@ -867,5 +867,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-23 18:13 UTC"
+ "updated": "2026-12-23 23:31 UTC"
 }

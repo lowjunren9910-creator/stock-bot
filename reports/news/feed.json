@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 18:13 UTC",
+ "updated": "2026-12-23 23:31 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,242 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "c7bda2d83ccd6a4d",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制削减中国市场需求，订单可能下滑"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过市场多元化和技术领先维持长期增长"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国通过芯片出口限制法案，影响AI芯片供应链",
+   "analysis": "美国国会通过并投票通过多项芯片出口限制法案，限制高性能AI芯片向中国出口。此举将直接抑制NVIDIA在华的AI芯片销售，导致短期订单下降和股价波动；长期来看，若限制持续，可能促使公司加速多元化市场布局，影响增长预期。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "New US chip export control bill raises concerns",
+     "source": "China Daily",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwWndMdFJnVlpBY2lZcjloZnViQ2ZtZ2VOSUhDSTlNNkZvZ1dWNXhVeDBVUTNWYjl4Z0x2WllsZEpfTHQtaFgxTXB1WXRMa0dwd1ZVamJhcElGSEJNY2hWNENCWDlzOER5RGdzSEEtckREVjhHZUNfOUE3U3RCQQ?oc=5",
+     "published": "2026-12-23T23:28:20Z"
+    },
+    {
+     "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
+     "source": "upi",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUlKRFU4Q2d4RHZQaW1xV3ZHNWIzM3pwVkZBRUhrcHBBbllma1Y3ZktfdVZIZnJ6NkFGa2M1X0owUFFRMVZMX2NEVS1FaDNOdHh4bEUzRENzRU9UQl9wdzhUbFhaaEJMdHY5ZUhGMzJXV21TeC1WdGVKejFYcG9LdHdlSjlYZ0JuMnFqcVZmNE12ejdTeFJsY3NCeFdBVTjSAaQBQVVfeXFMTmdvUzZjSnZLaG1Ndnd3QmNNay1xNllaeEs2bXN0SGh1ZktaWFpfbkNPTXFQMWZCN3FYOGYzd2xINjZxRkV5cjdRREdhQW5oSmpGWERqXzlJX0lmU2NMZXFobXAxc0xDdTd0OC1xMUFiNVhseUFUb1MzZzJKa0RBZE84T3Nld19nMVp2TUhQM0VSOGE3eXR4SW8zV3BYam85UWcxUFQ?oc=5",
+     "published": "2026-12-23T22:50:57Z"
+    },
+    {
+     "title": "Exclusive: Republican senator pushes trade carveout designed to sway Trump on chip controls",
+     "source": "Semafor",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnhBN1pvUHZ4b2UtWWhSVng0dm00SzJfcTZTQjZxUFF1Sm0xWTdkckNSdDBSalcwelM4Nmp6S3pTY09neUJDci04djNaQ24xaEtYX0s4dU9mTjdqcndZMWhOUDdPN0VRWjZsaVFOX3lPRjM5dDl1RlNtVzkySVBkNUpoLUNiMk00N24wM0NHeE9qUDJ2LWVfa2RJaTJiRWxVQzh2ZGZ1MVZYTmI5YWMteDlYTl9SWDZhTDExSnBTbHQ?oc=5",
+     "published": "2026-12-23T22:33:00Z"
+    },
+    {
+     "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
+     "published": "2026-12-23T22:06:46Z"
+    },
+    {
+     "title": "Is the Juice Worth the Squeeze With Export Controls?",
+     "source": "Foreign Policy",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGFUU01xX1FvcDAyRXpXd0Y1VTRJOERscHBXdlNNR3VCWWdXTWtCUjUzLTlrb2xCdnVhbTdwWFdmZGhhMHBqNmxsanpDSzN3SlEzV2hsM0FJeXJ3N01fVU4zVDlxazhuUmhxNUMxWjZwd1huTDlZOXVINnhYY1VQMVU4bW0?oc=5",
+     "published": "2026-12-23T22:05:29Z"
+    },
+    {
+     "title": "Trump signals growing willingness to veto AI chip export controls to China",
+     "source": "Los Angeles Times",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
+     "published": "2026-12-23T22:03:28Z"
+    },
+    {
+     "title": "SemiAnalysis warns U.S. chip export controls could bring AI infrastructure development to a standstill",
+     "source": "WEEX",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVVFXM3NEQWM3MXB5b0VJX2xjdzdISDJRS29tNEx2cEFSN3dvNldyclc0TWpZdTJrV2FBOHg0VUN0WWNEaE9KSTQtdVpGNV8wMXFMUko1QVg2TlJsb3NLeDF0SWhqT2ZxeEU1NFlsV29TVlFIeHhGTFlQakZWQkZNY3RnVFdQbER5RkxDTnNsMzBlX2xQR3plNTB4eENXQ2pJWXRKTjE1MXVlWktTNFBDZC02LXNxS0FVVUFPeHhkY3JVd2ViaUFERHJpUk5OeDVHalpFWGtFbzlFZ2Z2TTVRR2pjdnVZVHhYWDh5bmtETQ?oc=5",
+     "published": "2026-12-23T21:52:13Z"
+    },
+    {
+     "title": "The U.S. and China have extended their trade truce while Trump considers chip export controls",
+     "source": "Oninvest",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWZoSm9XQl9rbklMMEhNZjdsMEtQNVhWMVNWQTNicjEwUVlwS0pqOF95UzhJOGZoVDYycnFxMkRsWFEydy1ub1dNc1ItenZTb3VYTHNUTlktcUtKTlF5Nzk5elM0cmdYeHM1cklSYXREQ1MzX0RxYzk0SFhuU2pEc0o0ejhhQ1g5bFNJMFFpdzdNV2xkWEtIQjBVQm9YZzJsRlNsTmFaSW54ODZEZm9yN1k3SlNQamp6MElQdWN5Z1JKdw?oc=5",
+     "published": "2026-12-23T21:51:40Z"
+    },
+    {
+     "title": "Trump undecided on AI chip export control bill passed by Congress",
+     "source": "Santa Clarita Valley Signal",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkdCUDVJcEJpTDlrVndoclNFRDBCSDZrY05MSEN0eDBsVjZYZG1hdDlZdTBXb2dLQ0RsVTZTSnJONUJEdkZzTkFrdmxzMG5wR251a29pREtXVnZfQVBhRFFILUVjZUNxZmlaM2k4Wktad2wzSU9NYTdCbEtzeTgwTUNweEx5b0Jvd0RXQ1hUZTJfLUdtZEMyYlpIcWQ?oc=5",
+     "published": "2026-12-23T19:58:34Z"
+    },
+    {
+     "title": "House Unanimously Passes Bipartisan Export Controls Package Including Congressman Krishnamoorthi’s Chip Security Act",
+     "source": "House.gov",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJrcUNTWnlkSTFXb01yQ2QzZFhtM3puV0FUd29IVHFnTFp0NlJIaUZxVFMyRnBXSFhTU3BCU2tKaVpKUG9SQkZqZnNJZHZXWHBaOUdUS0RxLVhTemJ0QU51VzVtZk1vX1I3Wl9kMG1DQ285dFpCLXNkYnBoamt5NGVMWTI1aDI4TWh1aS12eG4tRms0dGRlVWcydDV3Y1FPa2o5dVdISjJBaHhGWUpTc1FRbXNJTW5UOENOQUpGdU8?oc=5",
+     "published": "2026-12-23T19:00:37Z"
+    }
+   ],
+   "published": "2026-12-23T23:28:20Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "b4ba86ee3d370af5",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 5,
+   "headline_zh": "传闻Nvidia获SpaceX 2500亿美元芯片订单",
+   "analysis": "多家媒体报导称SpaceX与Nvidia洽谈一笔约2500亿美元的芯片采购，暗示需求将显著提升。若属实，将对收入和利润产生巨大正面冲击。",
+   "short_term": {
+    "view": "利好",
+    "why": "消息刺激短线买盘，股价可能在数天内进一步上扬"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "大额长期合约将提升Nvidia在高性能计算和航天领域的市场份额"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+     "published": "2026-12-23T23:10:10Z"
+    },
+    {
+     "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5",
+     "published": "2026-12-23T22:29:00Z"
+    },
+    {
+     "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODRNZk0xRmpuTERpM0lHeHN3My1MeG1YX0xJeW1KVTVQMEdjOEIxZDZKdjJfMGJxenduXzdvQjJDSy1nS2ZqZ0JXMHNnNFl1N0xfcFlzS0twZGNhMXJ1LUlQdnlMM1c3LXMzRzMyTG9aNlBteG9reENaMVk5SmRfSTlHT29UWno0VkxTVGlXX0VQMFp4QllNRkpjODE?oc=5",
+     "published": "2026-12-23T22:09:46Z"
+    }
+   ],
+   "published": "2026-12-23T23:10:10Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": -0.45,
+    "chg_1w": 18.11,
+    "chg_1m": 12.17
+   },
+   "topic": "合约订单",
+   "img": "https://s.yimg.com/lo/mysterio/api/dc20b28ad7a3da366e92eeec0e6c035743b922733a52b8dc842a0520eaf0d603/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fe80852147d223dba5ae4ea81f3de95fb.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/dc20b28ad7a3da366e92eeec0e6c035743b922733a52b8dc842a0520eaf0d603/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fe80852147d223dba5ae4ea81f3de95fb.jpg"
+  },
+  {
+   "id": "46631988401ad057",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "分析师对Nvidia 2027 前景分歧：估值与增长潜力",
+   "analysis": "两篇报告分别讨论了Nvidia 2027 年的估值争议以及是否值得买入，反映出市场对其后市的不同预期。",
+   "short_term": {
+    "view": "中性",
+    "why": "观点分歧可能导致股价震荡，短期影响有限"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "长线仍取决于AI芯片需求的实际增长"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia Stock Forecast: Why Wall Street Is Divided on NVDA in 2027",
+     "source": "CryptoRank",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0F4WTQxUWNKUnhaUDFwOWtqbUpMRHN0N3NwR3BrR0dQNGxWWHhQc2R4c3ZmdXQxQWJJbWN1bGFBQUE1aFlXZXpqTHBZWkFSQnJvNk1EMkZ5Y216VWYzR1RLSVl2cEdfQllmZkVPc0lWaGY1U0pyaVpuM2JqMDBCM1g0WDZvQjFzVlNjSEl5R2ZNTV9lQzJYV1R5UFJWU2JPa2JDYg?oc=5",
+     "published": "2026-12-23T22:29:49Z"
+    },
+    {
+     "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONWl3MDBzOXJHbjJTZ2tmS3FpT1V0NTFnbmtIalVGOXU3a18zX28tTXlHSl93SnZhM3U3SGxodTU5Z3BVbjl3SndCYzVyZ2lMVDEyQTBXN1FjQnJFck1SS1c4Zy1EU1NEaUFmXzEtUTQ1X0JxSUtRLUFZVnJoem9rc253SDJ1N2VkRFVMUkN1bW9ZRUNOQ1FQSlRfSjkzUmowRWRzOWVIR2Npa3V0dU96czBzX19fS2tsZlpES2RwWWxnTDlOMy1zcFQ5OW0teVlfbWxwVnFjZFlwbnJlTzI1UEZvMktiVGdyYTFhTXhocE92RjhjaGx3?oc=5",
+     "published": "2026-12-23T21:04:18Z"
+    }
+   ],
+   "published": "2026-12-23T22:29:49Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": -0.45,
+    "chg_1w": 18.11,
+    "chg_1m": 12.17
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "3e1be3f13c8b2051",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "美国股市因通胀回落与Nvidia复苏而走高",
+   "analysis": "宏观数据好转和Nvidia股价回升带动大盘上扬，显示市场情绪偏好科技股。",
+   "short_term": {
+    "view": "利好",
+    "why": "整体行情向好可能推高Nvidia短线表现"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "宏观因素对公司基本面影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+     "published": "2026-12-23T21:51:36Z"
+    },
+    {
+     "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
+     "source": "Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
+     "published": "2026-12-23T22:09:00Z"
+    }
+   ],
+   "published": "2026-12-23T22:09:00Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": -0.45,
+    "chg_1w": 18.11,
+    "chg_1m": 12.17
+   },
+   "topic": "行业动态",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "4df90823de8faa06",
@@ -10648,7 +10884,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 48,
+   "n": 46,
    "how": "RSS"
   },
   "Business Today": {
@@ -10673,12 +10909,12 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 78,
+   "n": 82,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 95,
+   "n": 91,
    "how": "Google 新闻"
   },
   "星洲日报": {
@@ -10687,8 +10923,9 @@
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": true,
-   "n": 3,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:enanyang.my+when:2d&hl=en-MY&gl=M",
    "how": "Google 新闻"
   },
   "东方日报": {
