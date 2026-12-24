@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 19:15 UTC",
+ "updated": "2026-12-24 23:47 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,273 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "2ea5ebb03127c1fb",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制将直接削减中国市场需求"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过布局其他地区和新产品抵消影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国将签署限制AI芯片向中国出口的法案",
+   "analysis": "美国总统特朗普宣布签署《AI芯片出口控制法》，对向中国出口先进AI芯片设限。该政策直接影响全球AI芯片供应链，削弱NVIDIA在华销售，短期可能导致订单下降和股价回调；长期若限制持续，可能推动公司加速多元化市场布局。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+     "source": "SiliconANGLE",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZk94eUdJeWJnemZXTi1ESmc3bjR6SUQydWVITW9ydUR3SVl0eHJFUTNQdWdSbDJpbTVvdlR0V1lhRnV0LWhSWi1sX1ZwWC1kaU1CM3JTbno2QVdVUmUtVGdONVZRY3RuMnhGVm5mUkhLTGdaVDQ2OEhaZ0c5amZwN3NYbHg0dFlHZEZTVktlT3N6OFRoMGt4UHptSV9hNEtob09ibGxBSVhwY1U?oc=5",
+     "published": "2026-12-24T23:42:00Z"
+    },
+    {
+     "title": "Trump says will not veto US chip export control bill",
+     "source": "Yahoo News Singapore",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xeVRJMm5ad3R6ZDh5czZIYm84bkdBTzZzMUdnYklnQTVSd0tsUjcyRGZHcUJqZjZJRVFzLV9KNFE0MGdRTVlGVU9BV1pTTnA4X1VSYlRYS3A1MDNHbE9aUzBuSjlwWkNOV2c4NEdTMzE?oc=5",
+     "published": "2026-12-24T23:17:49Z"
+    },
+    {
+     "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+     "published": "2026-12-24T22:59:38Z"
+    },
+    {
+     "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnp3MFZ6eGgyamFuYlpjWHlrM3RzME03WkNYcHFiQzFoNkMxYkRYSGw1VU9PbzhJSmxvaDgxdlU4Vm9rRWFNNmFhYnhkdnZqcUlHejdnOEhZN0lNVl9Bcnk2LXMtcEhRbnNhb2QwazQwdmhYZTJHRkdjNkxfRkt4VHYxUnZSZmlPS0FvS21BUEctakpteTRGU0pWNllJUHNzNkhyMDFSck5saGktbU9HNUQ0amZzNE9ZMklMWg?oc=5",
+     "published": "2026-12-24T22:48:19Z"
+    },
+    {
+     "title": "Trump Says He Will Sign AI Chip Export Bill: What It Means for Nvidia",
+     "source": "Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1JULXY5SndpRkFDYTJEdFZwNVVuVWpqUWRZZDFnYkVaOXlaZDdzalNWUFJ5N2ladGlBWkt5eE8zLWRidEdKQVlXSXd1bU9EMVU4OXFQUl8wblRJczdpRkpYcmxhQl9oamwyQ3dkRFhNMDJtclEzTFFPenNhcDV3ZFBTSGRHbmdzTHZRUlczTGZGWnRMbHhkb2lvX2s?oc=5",
+     "published": "2026-12-24T22:38:01Z"
+    },
+    {
+     "title": "Donald Trump set to impose export controls on AI chips to China",
+     "source": "Financial Times",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+     "published": "2026-12-24T22:09:34Z"
+    },
+    {
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "published": "2026-12-24T21:50:57Z"
+    },
+    {
+     "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures By Reuters",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHJFZTMzdXh3YktjZkF3aGRYeUJUdjgxSkNlUldldkJfeWtmVlB6Skx2cFd3U0RkX0d1bUlPQ0d5TUJJZW1KRWVZcGVCVjlEYnR2c0FXU3ZCelZZSUNjZm5rTDdCVHcycWttWjFJMkVFSnZBU2o3c0NpS0hPcE1oQmZ1cW14VTdIZGJGWTBsejNVSjJfcC1Sem1sb3BKYkhwSWQtQjM1bGpaLUF4ZHBVMW0wNkRjZXZwQTFJdEpzTQ?oc=5",
+     "published": "2026-12-24T21:33:45Z"
+    },
+    {
+     "title": "Trump tells NBC he will sign chip export control legislation",
+     "source": "Politico",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkoyT0FEcFh2M2xRY0ktSjRKNnZlcHhlSGZfcGNtYU5OQU1EUW5BZTBENVU2bGNGcXJ6dEJQbGJ1d05xM0RwaHpoRzBpcmFBcDRrZG8yZ3BYQWZRR01OcUdSZ01HZ1NrbTIwbVhCYVhlRVdOaVpIUlVtdDNIVU9ySmNiS0hDdHh5Zmt5bzh4RGlYQ2pqOGtBdmNwRnZ1MzNuLXpSNmNSTS1KRkctbnFN?oc=5",
+     "published": "2026-12-24T21:13:00Z"
+    },
+    {
+     "title": "Trump says he will sign US export-control law for AI chips",
+     "source": "www.dukagjini.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Xb1gwMjYxN0ZuSlVlQXloc3BjWXdoZUVxSm1RWUpwVndIbW05aTRsZnlmOUJjVG9wZ1B3UkhMNW9PX3ZKWmlwWWNoVlNVaGVzM2JUbTRQbGItdkUyQVV4WW5oRXJIN1BjdTNOYjI3a3UzNUNpVHFocDZlV1J6dw?oc=5",
+     "published": "2026-12-24T21:09:37Z"
+    }
+   ],
+   "published": "2026-12-24T23:42:00Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "3460c7aa5fe86dae",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "中性",
+      "why": "短期内项目落地需时"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "全球电力需求增长带来投资与收入提升"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "AI数据中心推动美国电力需求增长3%，引发电网投资浪潮",
+   "analysis": "AI算力需求激增导致数据中心电力消耗上升，推动美国电网大量投资扩容。作为马来西亚及多国电力供应商，Tenaga Nasional可能受益于全球电力需求整体上行及跨境电网合作机会，提升长期收入预期。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "AI Data Centers Push US Power Demand Growth to 3%, Triggering Grid Investment Wave",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5",
+     "published": "2026-12-24T23:25:00Z"
+    }
+   ],
+   "published": "2026-12-24T23:25:00Z",
+   "topic": "宏观",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "57ca78322bf225d6",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "SpaceX 计划斥资2500亿美元采购AI芯片，推动Nvidia股价上扬",
+   "analysis": "报道称SpaceX将投入约2500亿美元用于AI芯片采购，预计将大量采购Nvidia的GPU产品。此举表明AI算力需求进一步扩大，对Nvidia业绩构成直接利好。",
+   "short_term": {
+    "view": "利好",
+    "why": "消息公布后数天内可能刺激股价继续小幅上冲"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "长期来看，巨额订单将显著提升数据中心业务收入和利润增长"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNb1ZrRVdLR1paSXZZTXBpVjd1bUlOcEk1NUY1eGM5cVdtWVJqVmpSRUdLbnBwcWhQaUhES3l0NzJnV0cyS3p5ekl3S3NRS05GMFQydHJ1OUtkZUlNU2xJRktTalZGN3M3bzRJMTJRWHF3dU1RemE0SHpoVXdOV0NUbS1NV18tQ2cyWUN6R1Q4UXNYSThWeDJQeUl0b1R3Y01hTnFyc1FKaUxtdDFoN1NfSm03d1RuWGhCTkFDMW1oaXltRFI1VkxORUliMkFWUGRod1N6QTNxdGJ4Um9id01VTV85c3pIMnhnQ28wbU9UZWJFUFdCTGVHQzNZNElGRmhGTXRLWElHbUtHd2hpa19kd0lVU3dtWlAyVnFseQ?oc=5",
+     "published": "2026-12-24T22:55:22Z"
+    }
+   ],
+   "published": "2026-12-24T22:55:22Z",
+   "price": {
+    "price": 141.83,
+    "chg_1d": 0.72,
+    "chg_1w": 2.95,
+    "chg_1m": -8.72
+   },
+   "topic": "合约订单",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "06b0ac5ed861285e",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "贸易活跃提升融资业务量"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期影响取决于贸易关系走向"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "美中延长贸易停火六个月，市场情绪回暖",
+   "analysis": "美中贸易摩擦暂缓，提升跨境贸易与投资信心。对马来西亚银行业有利，因进出口融资需求及外汇交易活跃度提升，间接支持马来亚银行（1155.KL）业绩。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US and China extend trade truce by six months",
+     "source": "The Times",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWlSSThpeFlFSjJjblN2Z2c2alY4TXp2YUdQbERCWlF6Q0QxN08wR1ppOVNWbmhkeDZ3U3doVzdGLUE5b0ZuUmRKajh2cWVZNGRIWUlPU25HZWdwVl9rWndQT0Y3d3Y3anR0c1N4RDFEcHFGUXBicFQzbnpzQjU3TmJ3QkZqUVBIT2QyM3kyMjV2Q29WZ0VYbWdsXzNyY2wtYXBENDQ0bDFLWjMzN2c?oc=5",
+     "published": "2026-12-24T22:49:00Z"
+    },
+    {
+     "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+     "source": "FMT",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
+     "published": "2026-12-24T22:07:30Z"
+    },
+    {
+     "title": "Trump tells NBC he will sign chip export control legislation",
+     "source": "Politico",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkoyT0FEcFh2M2xRY0ktSjRKNnZlcHhlSGZfcGNtYU5OQU1EUW5BZTBENVU2bGNGcXJ6dEJQbGJ1d05xM0RwaHpoRzBpcmFBcDRrZG8yZ3BYQWZRR01OcUdSZ01HZ1NrbTIwbVhCYVhlRVdOaVpIUlVtdDNIVU9ySmNiS0hDdHh5Zmt5bzh4RGlYQ2pqOGtBdmNwRnZ1MzNuLXpSNmNSTS1KRkctbnFN?oc=5",
+     "published": "2026-12-24T21:13:00Z"
+    }
+   ],
+   "published": "2026-12-24T22:49:00Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "d505f23682507dd9",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Tigress 将Nvidia 目标价下调至360美元，仍高于现价152%",
+   "analysis": "分析机构Tigress 将Nvidia的目标价从更高水平下调至360美元，虽仍显著高于当前股价，但下调暗示短期增长预期有所收紧。",
+   "short_term": {
+    "view": "中性",
+    "why": "目标价下调可能在短期内对股价产生轻微压力，但仍高于现价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "长期估值仍偏高，基本面支撑仍然强劲"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXpKbVBvQkF3RHpGUFVGMmdnVmI2WTV5cnBJOTluTXVTN2N6V0xVM2cxZmlUa3Jlc1RPTkYxb2RTdWoxV1RyUG9CWDFGdXhXd0RxYzVJN3ZIWnVZbHBBcHc4al9KX1kwV2YyRW5Kd0taMFo1anVMbFhQbXo0VW1wMzB0Y3dyUlpnemtndzlDUXNuS2tuWGEwTmRVWVE2MWdUUG03MXpQSzNqOHBhUWUxdms2eVlPUWEzdHdteEpGSmctcEk?oc=5",
+     "published": "2026-12-24T19:18:20Z"
+    }
+   ],
+   "published": "2026-12-24T19:18:20Z",
+   "price": {
+    "price": 141.83,
+    "chg_1d": 0.72,
+    "chg_1w": 2.95,
+    "chg_1m": -8.72
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "211604567622ace3",
@@ -250,51 +517,6 @@
    "image": "https://s.yimg.com/lo/mysterio/api/6c32972011e469f8fa3fb4bc9d049778fbbbf8cd49688d0cd5b4d63822aff6de/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798137312798_0216.jpg_5318da5878d8dfa9c2547fd4ff2d820a463de83d0e35127a895adc743833cad0.jpg"
   },
   {
-   "id": "08797e5cde8dd48b",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "美国将签署AI芯片出口限制法案，影响Nvidia对华业务",
-   "analysis": "美国总统特朗普计划签署一项限制先进AI芯片出口的法案，可能削减Nvidia向中国的芯片出货。此举关系到公司在华市场收入和供应链布局。",
-   "short_term": {
-    "view": "利空",
-    "why": "投资者担心短期内订单下降，股价在数天至数周内可能下跌"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "公司可通过多元化市场和高端产品抵消单一地区影响，长期业绩影响有限"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-     "published": "2026-12-24T18:33:42Z"
-    },
-    {
-     "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-     "published": "2026-12-24T18:29:18Z"
-    }
-   ],
-   "published": "2026-12-24T18:33:42Z",
-   "price": {
-    "price": 141.83,
-    "chg_1d": 0.72,
-    "chg_1w": 2.95,
-    "chg_1m": -8.72
-   },
-   "topic": "监管法律",
-   "img": "https://s.yimg.com/lo/mysterio/api/284e9423c8827068ce604e80e28f17b28c6ac805d92a8773a47d9aef5dc1c58f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/284e9423c8827068ce604e80e28f17b28c6ac805d92a8773a47d9aef5dc1c58f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2"
-  },
-  {
    "id": "f5588299d295fa4b",
    "ticker": "NVDA",
    "name": "NVIDIA",
@@ -455,51 +677,6 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "46702abdf0e464a0",
-   "ticker": "1155.KL",
-   "name": "Maybank",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "Maybank数字银行遭受网络攻击导致服务中断",
-   "analysis": "Maybank 与 RHB 均报告数字银行平台出现中断，系因近期网络威胁升级导致的网络安全事件。此类中断会影响客户体验并可能引发监管关注，属于银行业务的关键风险点。",
-   "short_term": {
-    "view": "利空",
-    "why": "预计在未来数天至数周内，市场会对服务中断的负面情绪作出反应，股价可能出现短线下跌。"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "若公司能迅速修复并强化安全防护，长期业务影响有限，且有助提升安全形象。"
-   },
-   "confidence": "中",
-   "articles": [
-    {
-     "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
-     "source": "Free Malaysia Today",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnByRFBwSWZqZDgwdWtrOG9VeE1wU0s4M1ZETGR3dGo4ZGZyV2NoSTB3cUEzWUp1YkNiQXpVWmM5ckdsdlNRZWZOTkE5SExLUy13My1VdDRFcnBwdGtPb1Y0ZzkwZTk0aUhwNXRPeXY3LUpJeVFmTlR5bUh1aWtiWmpvQWRKc1lBaWpab0JoNnNVYXd5eEpydEpQMUtKeU5rMTY1ZWFjSE1UTlVsOUVpcEI3Z041WkgzSUphY2phU1ZWVmpTN1VOS041aHRXQlhFLWc?oc=5",
-     "published": "2026-12-24T14:31:00Z"
-    },
-    {
-     "title": "Yinson, Maybank, RHB Bank, ETA Group, MN Holdings, YTL Power, PRG, Capital A, Warisan TC, Handal Energy, Aquawalk, PTT Synergy, MClean",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISDBfam1Qa290NzVtSmxqV0p3d05qcWRQbHU1c1VKMG1EZDRtdEhTdG1za1ZxWGFVRkNrbWU1RDl6YWlJM2MtSWpxTWVESm1q?oc=5",
-     "published": "2026-12-24T14:29:30Z"
-    }
-   ],
-   "published": "2026-12-24T14:31:00Z",
-   "price": {
-    "price": 9.96,
-    "chg_1d": -0.4,
-    "chg_1w": 1.12,
-    "chg_1m": -1.78
-   },
-   "topic": "监管法律",
-   "img": null,
-   "sector": "Financial Services",
-   "photo_key": "bank",
-   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
   },
   {
    "id": "a3cb581daf58d673",
@@ -11639,7 +11816,7 @@
   },
   "FMT": {
    "ok": true,
-   "n": 40,
+   "n": 37,
    "how": "RSS"
   },
   "Business Today": {
@@ -11649,7 +11826,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 98,
+   "n": 97,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -11664,22 +11841,22 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 75,
+   "n": 77,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 89,
+   "n": 84,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 14,
+   "n": 18,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 1,
+   "n": 0,
    "how": "Google 新闻"
   },
   "东方日报": {
