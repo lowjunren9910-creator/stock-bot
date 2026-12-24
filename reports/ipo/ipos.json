@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.265,
-    "since_ipo_pct": -5.4,
+    "last": 0.27,
+    "since_ipo_pct": -3.6,
     "high": 0.295,
-    "days": 12,
-    "as_of": "2026-12-24"
+    "days": 11,
+    "as_of": "2026-12-23"
    }
   },
   "empg": {
@@ -348,13 +348,13 @@
    "listing_date": "2026-12-22",
    "ticker": "0488.KL",
    "perf": {
-    "first_open": 0.215,
+    "first_open": 0.0,
     "first_close": 0.22,
     "first_day_pct": -21.4,
-    "first_open_pct": -23.2,
+    "first_open_pct": -100.0,
     "last": 0.22,
     "since_ipo_pct": -21.4,
-    "high": 0.22,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-24"
    }
@@ -464,13 +464,13 @@
    "oversub_times": 1.16,
    "ticker": "0489.KL",
    "perf": {
-    "first_open": 0.17,
+    "first_open": 0.0,
     "first_close": 0.17,
     "first_day_pct": -15.0,
-    "first_open_pct": -15.0,
+    "first_open_pct": -100.0,
     "last": 0.17,
     "since_ipo_pct": -15.0,
-    "high": 0.17,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-24"
    }
@@ -873,5 +873,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-24 11:57 UTC"
+ "updated": "2026-12-24 19:15 UTC"
 }
