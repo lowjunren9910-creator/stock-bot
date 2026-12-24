@@ -92,15 +92,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 1.18,
-    "first_day_pct": 9.3,
-    "first_open_pct": -100.0,
-    "last": 1.18,
-    "since_ipo_pct": 9.3,
-    "high": 0.0,
+    "first_open": 1.18,
+    "first_close": 1.24,
+    "first_day_pct": 14.8,
+    "first_open_pct": 9.3,
+    "last": 1.24,
+    "since_ipo_pct": 14.8,
+    "high": 1.24,
     "days": 1,
-    "as_of": "2026-12-23"
+    "as_of": "2026-12-24"
    }
   },
   "mydcd": {
@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.27,
-    "since_ipo_pct": -3.6,
+    "last": 0.265,
+    "since_ipo_pct": -5.4,
     "high": 0.295,
-    "days": 11,
-    "as_of": "2026-12-23"
+    "days": 12,
+    "as_of": "2026-12-24"
    }
   },
   "empg": {
@@ -348,15 +348,15 @@
    "listing_date": "2026-12-22",
    "ticker": "0488.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 0.215,
-    "first_day_pct": -23.2,
-    "first_open_pct": -100.0,
-    "last": 0.215,
-    "since_ipo_pct": -23.2,
-    "high": 0.0,
+    "first_open": 0.215,
+    "first_close": 0.22,
+    "first_day_pct": -21.4,
+    "first_open_pct": -23.2,
+    "last": 0.22,
+    "since_ipo_pct": -21.4,
+    "high": 0.22,
     "days": 1,
-    "as_of": "2026-12-23"
+    "as_of": "2026-12-24"
    }
   },
   "unioleo": {
@@ -464,15 +464,15 @@
    "oversub_times": 1.16,
    "ticker": "0489.KL",
    "perf": {
-    "first_open": 0.0,
+    "first_open": 0.17,
     "first_close": 0.17,
     "first_day_pct": -15.0,
-    "first_open_pct": -100.0,
+    "first_open_pct": -15.0,
     "last": 0.17,
     "since_ipo_pct": -15.0,
-    "high": 0.0,
+    "high": 0.17,
     "days": 1,
-    "as_of": "2026-12-23"
+    "as_of": "2026-12-24"
    }
   },
   "egh": {
@@ -607,15 +607,15 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 0.545,
-    "first_day_pct": 0.9,
-    "first_open_pct": -100.0,
-    "last": 0.545,
-    "since_ipo_pct": 0.9,
-    "high": 0.0,
+    "first_open": 0.545,
+    "first_close": 0.55,
+    "first_day_pct": 1.9,
+    "first_open_pct": 0.9,
+    "last": 0.55,
+    "since_ipo_pct": 1.9,
+    "high": 0.55,
     "days": 1,
-    "as_of": "2026-12-23"
+    "as_of": "2026-12-24"
    }
   },
   "mmis": {
@@ -647,6 +647,12 @@
    "first_seen": "2026-12-08",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "Advance Technologies Asia’s ACE Market IPO fairly priced, TA Securities expects no upside",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzb2prQzBCclh0bURMMWJwRmdsR0RxX2xZck43bGtVQ3U4NXo1ZGVoVlBoVnEzNUctLXpEeDFKNnNVSXQ0aWRrcWswS3JDQzZT?oc=5",
+     "published": "2026-12-24T04:16:10Z"
+    },
     {
      "title": "Malaysia's Advance Technologies prices $5.69M ACE Market IPO",
      "source": "Dealroom",
@@ -700,7 +706,7 @@
    "ipo_price": 0.23,
    "shares_offered_m": 104.35,
    "proceeds_rm_m": 23.0,
-   "updated": "2026-12-08",
+   "updated": "2026-12-24",
    "listing_date": "2026-01-11",
    "ticker": null
   },
@@ -867,5 +873,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-23 23:31 UTC"
+ "updated": "2026-12-24 11:57 UTC"
 }

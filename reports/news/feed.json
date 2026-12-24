@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 23:31 UTC",
+ "updated": "2026-12-24 11:57 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,387 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "c6e0b15726834b32",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "油价上升推动发电成本传导，提高电价收入"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期能源需求受宏观经济增长决定，短期波动有限"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "伊朗油轮在霍尔木兹海峡遇矿爆，及美中贸易停火延长",
+   "analysis": "霍尔木兹海峡事件提升全球油价波动风险，能源需求上升有利于电力公司收入；美中贸易停火延长则降低地缘政治不确定性，提升区域能源需求。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "World : Iran Says 3 Oil Tankers Explode After Hitting Naval Mines In Strait Of Hormuz",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2651692",
+     "published": "2026-12-24T11:56:53Z"
+    },
+    {
+     "title": "US-China Trade Truce Extended Until July 2027",
+     "source": "jeevanutsahnews.in",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZlJuZ19nTjhuTTdJeXMzdTdHYnlHZWJZOWJEOHNKTExOSkRTcFlpb01vRkhaUWwyRWdobnhHUEZZUDZiSURfN3lqWXE2ckc3bm1rN3hrTmlQaG0zejFRVzlYZDliUTVrcGlGcDUySWU4QVJnbG13S2VZaElqVnNkbDg4emdSbVkxUFJBRFAwbGxtRFFWOUtrc1gzUi1WbWNiV1Awb1NR?oc=5",
+     "published": "2026-12-24T10:55:19Z"
+    }
+   ],
+   "published": "2026-12-24T11:56:53Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "7f13e164c9654440",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "好消息刺激NVDA股价",
+   "analysis": "该篇仅标注为“Good News For Nvidia Stock Investors”，未提供具体利好内容。可能是正面舆论或短期行情推波助澜。",
+   "short_term": {
+    "view": "利好",
+    "why": "正面新闻或评论往往在数天内提振股价，尤其在近期已涨幅较大时可能进一步吸筹。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若无实质业务或财务信息支撑，长期影响有限。"
+   },
+   "confidence": "低",
+   "articles": [
+    {
+     "title": "Good News For Nvidia Stock Investors",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWlkVklsS2R2QmlHVlFDYXduMF9vY3VQRnFYZDZ4MXVfV2o3aEt4dk0yQnRrWTFpcDU0b3JsV052eFB3TVU1ZVpMQ2s1S2ZSQTYwMW05TE82dngzZ3c4TElrVzE0QmdnckJ4UlJYT1hkY3NvMkxaUFBHTTVBVzRSRmhQbzBxOHlFVnlVTTd1eUVQTXllbW5FOWFqZmNTRnNOTW1yWEhWTC1zVzV1UHBlM1VvVlRHZXBsVTJ5M2w0VE5yaG1ZOEdKelBsZmZjSzFub3JqSGczQTQwSHhWY3ctMTZhTzZPQXFjWk9DcVZJUVRVWk05MmhHVXliUkZNWHROT1c0aF9tUnZBd1p2eUE?oc=5",
+     "published": "2026-12-24T11:53:32Z"
+    }
+   ],
+   "published": "2026-12-24T11:53:32Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": 4.36,
+    "chg_1w": 14.22,
+    "chg_1m": -14.69
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "ee5bd3adf7593443",
+   "ticker": "5347.KL",
+   "name": "Tenaga",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "MN Holdings JV获马来西亚国家电力公司价值1.61亿令吉的电力基建合同",
+   "analysis": "Tenaga Nasional 向 MN Holdings 合资公司授予价值约1.61亿令吉的电力基础设施项目。该合同提升了公司的施工收入和资产利用率。",
+   "short_term": {
+    "view": "利好",
+    "why": "合同确认后数天内有望提振股价，因收入前景改善"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的基建项目将提升长期现金流和资产回报率"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "MN Holdings JV bags RM161 mil in power infrastructure contracts from Tenaga",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SY3ZSNmNrTGY1X3R6OHBDaWEtbWZlV3Z6VHI3RWd4NlVQNy1ldVd1Zm5tQ2RCaGtieGh6MFMwY1JMcUVDR2NEWGhodUE4eVlP?oc=5",
+     "published": "2026-12-24T11:41:47Z"
+    }
+   ],
+   "published": "2026-12-24T11:41:47Z",
+   "price": {
+    "price": 12.38,
+    "chg_1d": 0.65,
+    "chg_1w": 1.81,
+    "chg_1m": -0.32
+   },
+   "topic": "合约订单",
+   "img": null,
+   "sector": "Utilities",
+   "photo_key": "datacenter",
+   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "367c7fe7e3acefb3",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制直接降低短期订单量"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "持续的管制可能削弱公司在全球AI芯片市场的竞争力"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国通过《出口管制现代化法》并对AI芯片实施更严监管",
+   "analysis": "该法案将对AI芯片的出口设定更严格的许可与安全要求，可能限制NVIDIA向中国等市场的高性能芯片出货，削弱其收入增长预期。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
+     "source": "Global Sanctions and Export Controls Blog",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
+     "published": "2026-12-24T11:40:07Z"
+    },
+    {
+     "title": "China urges US to halt chip export controls bill implementation",
+     "source": "Anadolu Ajansı",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVhXZENqbG1FSWFiMTNDcnJQY0o1MkZQZ3dVVUM1SUhzYkFCZWt0X0lCX21ia0g0NmktZGI2Q1lCdG5XS2J3MTN6azJORDAwLTRjTFFWVEc4NmdsNGZ6aWgyQnpQaWdwbHFGODBELWg4ai00U3pHREU5OTE0VF8zalh0ZXdzSXhmRjQwWDRWUmFaSmRDbEdqNXZuRmhmSUVmMXNxemJCOWY?oc=5",
+     "published": "2026-12-24T11:05:10Z"
+    }
+   ],
+   "published": "2026-12-24T11:40:07Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "88f6e39b4a2b995d",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "华尔街最大粉丝削减NVDA目标价",
+   "analysis": "Barron's 报道指出华尔街对 Nvidia 的最大看好者下调了股价目标，暗示市场对其估值或增长前景产生担忧。",
+   "short_term": {
+    "view": "利空",
+    "why": "目标价下调消息常在数日内导致卖压，短期股价或回调。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "除非后续业绩继续恶化，否则对一年以上的业务基本面影响有限。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+     "published": "2026-12-24T11:33:00Z"
+    }
+   ],
+   "published": "2026-12-24T11:33:00Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": 4.36,
+    "chg_1w": 14.22,
+    "chg_1m": -14.69
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "030c8939b0d752cc",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "CEO黄仁勋向员工道歉称‘让你们失望’",
+   "analysis": "Barchart 报道 Nvidia CEO 公开向员工致歉，可能反映内部运营或产品交付出现问题。",
+   "short_term": {
+    "view": "利空",
+    "why": "管理层公开道歉往往触发短期情绪性抛售，数天内股价受压。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能迅速整改，长期业务和盈利不会受到根本冲击。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia CEO Jensen Huang Delivers Stunning ‘I Let You Down’ Apology to Employees. How to Play NVDA Stock Here.",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdlgzN1VFYlUxU19PSVE5elVSTzZQNEJINXRJMWJreWxfZ3RraDdoQkRiSF9tdzBDRWExb3J5NXBrdUpoc3RWVURjMlpfVkpORGpJcHhFVEdPaHljVXVMUHk3aERsajVxNkpqQ1plLWM0eWhDeTdGVjEtZGNRZVFJNTZWMVB2UHVtZjNhSFRQV2hUTXBBeUxVcEh3SGtQeTkzR3ltZ1YxQXVabGpfdUljMUt6dDZUcWlCMlAxRnl6cG1WenJOR3NubUJIc0Ewdm9SQkFvTzRxeEdPVklkaV82M0cwTQ?oc=5",
+     "published": "2026-12-24T11:13:36Z"
+    }
+   ],
+   "published": "2026-12-24T11:13:36Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": 4.36,
+    "chg_1w": 14.22,
+    "chg_1m": -14.69
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "639c61ba409834ca",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "新加坡对NVDA客户Megaspeed提出指控，涉及中国芯片走私",
+   "analysis": "Stocktwits 报道新加坡当局对 Nvidia 客户 Megaspeed 提出指控，暗示 Nvidia 可能卷入出口管制调查及走私风险。",
+   "short_term": {
+    "view": "利空",
+    "why": "监管调查和潜在罚款在数周内会压制股价，投资者恐慌情绪上升。"
+   },
+   "long_term": {
+    "view": "利空",
+    "why": "若调查扩大或导致制裁，可能影响公司在亚洲市场的出货和供应链，长期业绩受损。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/singapore-to-reportedly-charge-nvidia-customer-megaspeed-as-alleged-china-chip-smuggling-scandal-widens/cNdkAXjRaJE",
+     "published": "2026-12-24T11:08:52Z"
+    }
+   ],
+   "published": "2026-12-24T11:08:52Z",
+   "price": {
+    "price": 140.81,
+    "chg_1d": 4.36,
+    "chg_1w": 14.22,
+    "chg_1m": -14.69
+   },
+   "topic": "监管法律",
+   "img": "https://s.yimg.com/lo/mysterio/api/2e953ea3c118889ad1752b92b8e020b9b541bf0a7b80759c64f16b31e2edeba8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fb53d7e3bd7fc71ec19ee4d93da53f8e5.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/2e953ea3c118889ad1752b92b8e020b9b541bf0a7b80759c64f16b31e2edeba8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fb53d7e3bd7fc71ec19ee4d93da53f8e5.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "21dc3171f7b3e181",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "利率上升提高了银行融资成本并压缩净息差"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "若利率维持高位，银行可通过利率敏感资产提升收益"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "美国联储会议纪要与通胀数据影响全球利率预期",
+   "analysis": "美联储会议纪要和通胀数据将指引美国利率走向，利率上升会提升美元收益率，导致新兴市场资金外流及本币贬值，进而增加马来西亚银行的外币负债成本。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Investors eye Fed minutes to close out volatile US stocks year",
+     "source": "KELO-AM",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21sY3ZBZlNiZl9BcG5DQkJyVHZFLXhBOTkwZHhvaEtzOWhzb1BjZ21WUjA0ZXlvMWZ2LXN0M25Ob2FMNW14TVZnQmhkNUZCOW1RM002X1hDNmlUaXJkOXdrMlZDZ3M4QjNHSlZUNTBtZTFtX3c3bDFmNGV1YlhndnFuVE52Ri1DMWxHYV8wWF9pRmdhVHc?oc=5",
+     "published": "2026-12-24T10:41:41Z"
+    },
+    {
+     "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen",
+     "source": "www.stonex.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVdMOUp6Wi1IVUNGTzhVTWJSLUd2RjFVc256T2haS0NKOURYb3dfYUZQN3NlM2c4bDdGSERjcjZYUzJob1ZYdGZDY2tSNjlWNVIzUFhVanVaNWFqMFFMYllwOXdrbm4tSGcweElHYXlmcC1kcVh1M3RCSG54Y0ZKZ0hwemhoaHM5QUswQXcxc0x5ek5UR2plWWFWekF5SUlmWmZJZlVERXF3c3E2TkQ2UGhR?oc=5",
+     "published": "2026-12-24T10:35:05Z"
+    }
+   ],
+   "published": "2026-12-24T10:41:41Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "522cbb53b09f45f7",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Maybank2u 网站因网络事件延长停机至12月26日早上8点",
+   "analysis": "Maybank 宣布将其线上银行平台 Maybank2u 的临时停机延长至12月26日早上8点，原因是近期的网络安全事件。该平台是其零售和中小企业客户的主要渠道，停机可能影响交易和客户体验。",
+   "short_term": {
+    "view": "利空",
+    "why": "网站停摆会在数天至数周内导致客户交易受阻，短期内可能压制股价表现"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若事件仅为技术故障且能快速恢复，对业务和盈利的长期影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Maybank lanjut tempoh gangguan laman web Maybank2u",
+     "source": "Utusan Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkpNcmVJYlNkQTRkNGVIQmVSVGZOMDNVWGRIR1NmTWRfZXl0Z1BPZnJQdF9URDRURWhUbjc4blBlamV0T0tCakFtY3gyamxFQXR4YnY1YWNzQzR1N2ZlMWZtdE5laEViNDhTT3U5SUZtNE5UR1JuVEwzT2ZTLWVFNE1DM0dPX0gtNTh5UkJGUDVhdlVmSXROTA?oc=5",
+     "published": "2026-12-24T05:20:00Z"
+    },
+    {
+     "title": "Maybank2u website to remain unavailable until 8am on Dec 26 as precaution amid ‘cyber incidents’",
+     "source": "Malay Mail",
+     "link": "https://www.malaymail.com/news/money/2026/12/24/maybank2u-website-to-remain-unavailable-until-8am-on-dec-26-as-precaution-amid-cyber-incidents/248308",
+     "published": "2026-12-24T04:41:00Z"
+    }
+   ],
+   "published": "2026-12-24T05:20:00Z",
+   "price": {
+    "price": 10.1,
+    "chg_1d": 1.41,
+    "chg_1w": 1.71,
+    "chg_1m": -0.59
+   },
+   "topic": "业务扩张",
+   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/24/381262.webp",
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/24/381262.webp"
+  },
   {
    "type": "macro",
    "id": "c7bda2d83ccd6a4d",
@@ -10879,12 +11260,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 11,
+   "n": 12,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 46,
+   "n": 39,
    "how": "RSS"
   },
   "Business Today": {
@@ -10894,7 +11275,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -10909,23 +11290,22 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 82,
+   "n": 77,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 91,
+   "n": 95,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 16,
+   "n": 15,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:enanyang.my+when:2d&hl=en-MY&gl=M",
+   "ok": true,
+   "n": 1,
    "how": "Google 新闻"
   },
   "东方日报": {

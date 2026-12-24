@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23 23:30 UTC",
+ "updated": "2026-12-24 11:56 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 11,
+   "n": 12,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 46,
+   "n": 39,
    "how": "RSS"
   },
   "Business Today": {
@@ -18,7 +18,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -33,23 +33,22 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 82,
+   "n": 77,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 91,
+   "n": 95,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 16,
+   "n": 15,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:enanyang.my+when:2d&hl=en-MY&gl=M",
+   "ok": true,
+   "n": 1,
    "how": "Google 新闻"
   },
   "东方日报": {
