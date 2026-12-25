@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24 23:47 UTC",
+ "updated": "2026-12-25 06:58 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 13,
+   "n": 14,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 37,
+   "n": 29,
    "how": "RSS"
   },
   "Business Today": {
@@ -38,12 +38,12 @@
   },
   "NST": {
    "ok": true,
-   "n": 84,
+   "n": 79,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 18,
+   "n": 16,
    "how": "Google 新闻"
   },
   "南洋商报": {
