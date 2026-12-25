@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 06:58 UTC",
+ "updated": "2026-12-25 15:11 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,224 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "3dfe5d01eb710208",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口管制削减对华销量，收入受挤压"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "美国本土需求与AI算力扩张可部分抵消影响"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国芯片出口限制引发中国强硬回应，可能波及NVIDIA",
+   "analysis": "美国拟对AI芯片实施出口管制，中国威胁报复，引发供应链不确定性。限制出口将直接影响NVIDIA的AI芯片出货，短期压制业绩；但若美国市场需求增强，长期有望保持增长。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+     "source": "Al Jazeera",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTl9lUVRXbS1hTmk4WVljb0xMZkFRWU1wbW5WcElxd3pfb0k0eGNQMmR0OE4wT21UQ29wVGpWdVBjRzVBY25pUDJwQTl5M2pxZjZkLXh4WnZ0aEtZQ19sa2F5S3hDOGRJZF93U01sbVJ2MXhxZUxkX1liTG1VaVNsRXZXbHVDU19BY0k5aXpObW9GNjJtajd2ODZiVXhBUE1xdFhHTm9Wd01aZ9IBrwFBVV95cUxNQmxvZGQ0VVhscHhuWmNDUmY3M294bWhGdVlFdngtbjdQN0tuM2RCQjJhRktTaHZtcnRQM3dfRzNJRGhQR1ZTcmVvdzkzWklNUFFWUmF2LVdCWEJhbEd2SjVIT0ZVVDRHVEFoWEtYUkN2ekp5dlFlS0tUd001VWlXaTJGVjN2Sm51RU5oQWJqbTFMR3dCZjBIQnhjclZBajdOQTdRY1VIRC1tUGtiM3M0?oc=5",
+     "published": "2026-12-25T15:02:45Z"
+    },
+    {
+     "title": "China Threatens Retaliation Over New US Chip Export Controls",
+     "source": "Nigeria Info FM",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2pnZnZ1SmVzVncwN1ZsOWs0eWhhWjV4UEt5VWFRRnFCVTA3YTEzS3VpRzdrdEs0emMzaTY5NDBiNTJ2MUdsb2x0dUdZNWh2SlVfaGFZTUdyT3JjSU54ZTloZHZKT1RjQzRBNkVyQTNBcWtzOWZ1OVhTVm5Sa3B0Z1htcTR5cXlmTXUwY21OdUxSZDNUX1gza3FyVmF3cmVlMTlGTg?oc=5",
+     "published": "2026-12-25T14:42:08Z"
+    },
+    {
+     "title": "China threatens retaliation over US bill restricting access to Nvidia AI chips",
+     "source": "The Jerusalem Post",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMzNzcHhTaWVlMVVQZi1xTXpzbXRKS3ZRVHdEcXZNaVZiX2lzMUlxbFdxY1llakk2M3FzTkJldlJjWHJTU1ZjMkhsWHZqWENlSEtCQW42NnBjS3Q3M1dJcGNNaWJ2ZkttdEVibQ?oc=5",
+     "published": "2026-12-25T14:38:31Z"
+    },
+    {
+     "title": "China Warns of Supply Chain Chaos as Trump Vows to Sign Chip Bill",
+     "source": "ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1d0MFdxYkFieEVvXzF4ZkxDUjIzcEV0cTN4LUIxN1hCeEN2ZFlITVYyRjh3cW42dTZ4Y2NLQ1B1c3BXbDlDUjkzQjNEbHl6T05BZmxyalpTWEZhMFM5eVQ3UVBKUGVGbmJlaE9XY3F2aWV2WWF5azJKZ3l6YkhMTEFIeHQ3X3BPNnF6UVB1azduMkR4ZVpRc0YxTXIyVnJUMU9jd1JpTHhsNnUxcUc0UmVXSG5mZ01HZUJLcWJabEFBWFA3?oc=5",
+     "published": "2026-12-25T14:36:00Z"
+    },
+    {
+     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "source": "The Edge",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QMWZGb1RBTW52WVpjc1FMNzhtYmVTY21MSUIzZVV4aFN3bE4xLUZxY01WVWd2RVBNT0VhVzFyYnZacHg2UmJrMW9HRmVoZzQz?oc=5",
+     "published": "2026-12-25T14:23:47Z"
+    },
+    {
+     "title": "China Warns Of Supply Chain Chaos If US Implements AI Chip Export Curbs",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2c2UEVtMFIwU2tucTI4WHlMRzJUUHoybWZseEJBN0IxYm1UYm84bngyUWw3RXZoRzBTOHhwZEtPajhHNU1DbWRScUtpMndnNFZveDNMVHd2WmNzSk42T19uVnZuVXBHQzV6Q205NV96aF81cTJJTDVVZmZ0aTlybmVBTlFmLWplLU9JYkZRbGV2UHAxRER3UWFvWVJ5cWZFUHBCcGFwdDJDSjlGTXk0NWpWaVZjVEE?oc=5",
+     "published": "2026-12-25T14:10:22Z"
+    },
+    {
+     "title": "China vows to retaliate against US chip export controls",
+     "source": "Winnipeg Sun",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQVlIa2RieU1Xb0w5VEV3ZERJX3NzeFlURXRleTl0b3ZDVXEwNFQ2bEFCTW5sWXI5cG1DcFI1WFBDZlBiRWdrLWVYSUg5bFctOXFlR2puOWpRQTRCd2NLOHhSZ1ZVM2NhSUhsYWtMaXRVU3lOckRlQVJKQ1pwcnFFRVZzSE5FcWdySzZvcnFMMVp4YnltM3VSUDV4S1VZLWlJUHVwWGVkeEZERkNRWW02VEs2QVFiQ0RocjBDTGlJcEpPbG9mSWRHVXg0Nk1DSFZpb3lxUlpjbmtPWlQ0?oc=5",
+     "published": "2026-12-25T14:10:11Z"
+    },
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+     "published": "2026-12-25T14:01:20Z"
+    },
+    {
+     "title": "Trade tensions rise as China threatens countermeasures over Trump’s sweeping US AI chip bill",
+     "source": "The Independent",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0tEcEs5dk94VTh0WWhLTGNYUVVVT2xpSkFxMDdmb1loVVdJWTFOVWExbXhENkc4SzFWT0hkYlZiOURIZndrRHhZWl9sUzhjaTVYaExyb0V4OXpZMUhFN2FnYTZjVTFwWWhCVWp1bnVxLVdCZVd4RDNvQTVlQkdEUFE1ckxyUXdBVEJBVkp3?oc=5",
+     "published": "2026-12-25T14:01:00Z"
+    },
+    {
+     "title": "China warns of global supply chain chaos if Trump implements chip export control bill",
+     "source": "South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0VkUUJIRUJVSThTOGl6XzlqOEs1bloyZTVIWGVOcnNERW5fZXdwNHZiT1hIRDhYSDZEQlg4aXFHVFMyRFBRZnJoSFMzblhRSWxaQ0RXYWZUV2hua3QzTjJWUmhweHVjUmQ5aFdRTl9yNFVfZnBabFljbHZIOWZPOVhRT1BBY2txbnFhWERGdE54eXV6UGtWckg0MUNxMTh3Si1nMkJ6WWNRc29JSVIzUF96VU92YXhTTFBQd1FCWDMxdXAybS0ydmFYU05sY1R6Vk1GX0tRRnPSAdgBQVVfeXFMTV9rcXNlNkltcWdyNS1TdVRGU0JQZWZrVEw1RVZydy0wc0VGV3RxVzh1UFNxUDlDT2sxbV9JdUF4eFZ0YTVCVEZLNnFtQy0wVW1Hdm9GUjlKTmpudEJ6VTFpMWdEeGRkRVU1MTZjSlFMV3RkQXdxcDlLQ2FrVUdvRnkta1dUOHhvbFRmNEdqYWNFc3JHa2MxUUEzNGpibDRtNWxCZTczdUdmeHF0dk05Z0JuRTFac1RoZ24tamsydDhYNlB0RUp4TWZDVzE4NzdUcHpfakxhRkZ6?oc=5",
+     "published": "2026-12-25T13:30:10Z"
+    }
+   ],
+   "published": "2026-12-25T15:02:45Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "0803dce5f9c8919d",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "SpaceX 计划在 2027 年采购约 2500 亿美元的 Nvidia AI 芯片",
+   "analysis": "多家媒体报道 SpaceX 将在明年购买价值约 2500 亿美元的 Nvidia 人工智能芯片，涉及巨额订单。此举显示 AI 数据中心需求强劲，也可能对 Nvidia 短期收入产生显著拉动。",
+   "short_term": {
+    "view": "利好",
+    "why": "订单规模大，预计在数周内提升股价，因市场会将巨额订单计入业绩预期。"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若订单兑现，将显著扩大 Nvidia 在 AI 加速器市场的份额，提升长期营收和利润。"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVWI2UWliejQ5Q0hOVzBPY1c1S0RvMnUyVHIydjJRWXV5LWs0TlFBMk5XVS1OSW1Ka3ItSFBENnUxSzltTU9vWGtyWlowamFMZkJPckpCNHdlR0h2ZjlaeHZMWVE0UFpMRzd0OS1VWWxURHQwT1NHR3JhcHp6djVVQmxsVW9BM2ZCQVYtcWpsWkM4TEt5VjkyQUxsRWQ2aW1FS04tay1Md0MtZ2J1NVJFVzA1OFZER19ucWpicGE5M01DMmk4MTJPeGFNMk9yT3k5LTE0N0JrelFEWUUtYVNyTjhMS3JPNVBVcFkxaTJNQmJyOXUxdHhqTy1fSE1hRm1iZ2tJcHkxZDMybVV0YkhIYWRic3FfaTVSREI1NG9KUVkxTnhlUVJ3dlN2VHYzQQ?oc=5",
+     "published": "2026-12-25T14:32:49Z"
+    },
+    {
+     "title": "SpaceX’s GPU “Payback Period Is So Short” Its Chips Pay for Themselves in a Year, per Travis Kalanick. What’s the Catch?",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/spacexs-gpu-payback-period-is-so-short-its-chips-pay-for-themselves-in-a-year-per-travis-kalanick-whats-the-catch?ref=yahoofinance&tlnk=yf-261225-j657q5vg",
+     "published": "2026-12-25T13:37:09Z"
+    }
+   ],
+   "published": "2026-12-25T14:32:49Z",
+   "price": {
+    "price": 141.83,
+    "chg_1d": 0.72,
+    "chg_1w": 2.95,
+    "chg_1m": -8.72
+   },
+   "topic": "合约订单",
+   "img": "https://s.yimg.com/lo/mysterio/api/7459feed2b06d13cf06d759e9ac4e1682b924893047de590efde4d9e22d2743c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F5dadb02c29b81d3dcef4d702d239a0fd",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/7459feed2b06d13cf06d759e9ac4e1682b924893047de590efde4d9e22d2743c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F5dadb02c29b81d3dcef4d702d239a0fd"
+  },
+  {
+   "id": "d56aa8e3979136e0",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Nvidia 2026 财季业绩预警：最差季度或逼近",
+   "analysis": "报道指出 Nvidia 本季度收入增速放缓，盈利预期下降，可能出现自 2022 年以来最差的财季表现，暗示收入增长放缓和估值压缩。",
+   "short_term": {
+    "view": "利空",
+    "why": "财报季临近，预期不佳可能在数天至数周内压低股价。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能够在后续季度恢复增长，长期影响可被抵消。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
+     "published": "2026-12-25T13:52:18Z"
+    }
+   ],
+   "published": "2026-12-25T13:52:18Z",
+   "price": {
+    "price": 141.83,
+    "chg_1d": 0.72,
+    "chg_1w": 2.95,
+    "chg_1m": -8.72
+   },
+   "topic": "业绩",
+   "img": "https://s.yimg.com/lo/mysterio/api/d78b5513805978152ed75b23c7005ed9dc9e240e80839987078c7ddc376e0a30/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F88b81b0965b1b4854401fc4229449821.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/d78b5513805978152ed75b23c7005ed9dc9e240e80839987078c7ddc376e0a30/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F88b81b0965b1b4854401fc4229449821.jpg"
+  },
+  {
+   "id": "6c8acdb6a6562366",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Nvidia 董事在 2026 年抛售 13.9 亿美元股票",
+   "analysis": "公司董事在 2026 年出售了价值约 13.9 亿美元的 Nvidia 股票，抛售价位低于当前市场价，市场解读为可能的负面信号。",
+   "short_term": {
+    "view": "利空",
+    "why": "短期内可能触发投资者情绪波动，导致股价在数天内下跌。"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司基本面仍保持增长，长期影响有限。"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
+     "published": "2026-12-25T13:18:36Z"
+    }
+   ],
+   "published": "2026-12-25T13:18:36Z",
+   "price": {
+    "price": 141.83,
+    "chg_1d": 0.72,
+    "chg_1w": 2.95,
+    "chg_1m": -8.72
+   },
+   "topic": "管理层",
+   "img": "https://s.yimg.com/lo/mysterio/api/d78b5513805978152ed75b23c7005ed9dc9e240e80839987078c7ddc376e0a30/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F88b81b0965b1b4854401fc4229449821.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/d78b5513805978152ed75b23c7005ed9dc9e240e80839987078c7ddc376e0a30/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F88b81b0965b1b4854401fc4229449821.jpg"
+  },
   {
    "id": "dc38dd9a7e514c57",
    "ticker": "NVDA",
@@ -12088,12 +12306,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 14,
+   "n": 15,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 29,
+   "n": 27,
    "how": "RSS"
   },
   "Business Today": {
@@ -12118,17 +12336,17 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 77,
+   "n": 69,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 79,
+   "n": 58,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 16,
+   "n": 11,
    "how": "Google 新闻"
   },
   "南洋商报": {
