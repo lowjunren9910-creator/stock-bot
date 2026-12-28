@@ -2,13 +2,17 @@
  "market": "bursa",
  "market_name": "🇲🇾 大马股市 Bursa",
  "currency": "MYR",
- "date": "2026-12-24",
- "generated_at": "2026-12-24 17:16 +08",
- "tracked": 264,
- "universe_size": 268,
- "new_today": [],
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28 17:16 +08",
+ "tracked": 263,
+ "universe_size": 267,
+ "new_today": [
+  "1724.KL",
+  "7087.KL"
+ ],
  "recent": [
   "7113.KL",
+  "7087.KL",
   "0259.KL",
   "5248.KL",
   "6963.KL",
@@ -21,6 +25,7 @@
   "5184.KL",
   "5335.KL",
   "6399.KL",
+  "1724.KL",
   "0023.KL",
   "0056.KL",
   "0168.KL",
@@ -65,9 +70,7 @@
   "7010.KL",
   "7103.KL",
   "7161.KL",
-  "7179.KL",
-  "8869.KL",
-  "9792.KL"
+  "7179.KL"
  ],
  "items": {
   "0099.KL": {
@@ -4828,55 +4831,6 @@
    ],
    "ticker": "1651.KL",
    "name": "MRCB",
-   "currency": "MYR",
-   "watch": false,
-   "found": "2026-12-22"
-  },
-  "1996.KL": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": "2025-09-30",
-   "revenue": 239096000.0,
-   "net": null,
-   "eps": 0.0159,
-   "rev_yoy": 12.1,
-   "net_yoy": null,
-   "rev_qoq": -8.1,
-   "net_qoq": null,
-   "net_margin": null,
-   "net_margin_yoy": 46.3,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     213207000.0,
-     211263000.0,
-     182095000.0,
-     260137000.0,
-     239096000.0
-    ],
-    "net": [
-     98710000.0,
-     -28993000.0,
-     5070000.0,
-     -9708000.0,
-     null
-    ]
-   },
-   "score": 2,
-   "verdict": "稳健",
-   "icon": "👍",
-   "reasons": [
-    "营收按年 +12.1%"
-   ],
-   "ticker": "1996.KL",
-   "name": "Kretam",
    "currency": "MYR",
    "watch": false,
    "found": "2026-12-22"
@@ -12972,104 +12926,6 @@
    "watch": false,
    "found": null
   },
-  "8052.KL": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": "2025-09-30",
-   "revenue": 22096000.0,
-   "net": null,
-   "eps": 0.0025,
-   "rev_yoy": -55.9,
-   "net_yoy": null,
-   "rev_qoq": -28.6,
-   "net_qoq": null,
-   "net_margin": null,
-   "net_margin_yoy": null,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     50140000.0,
-     46247000.0,
-     31719000.0,
-     30952000.0,
-     22096000.0
-    ],
-    "net": [
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   },
-   "score": -2,
-   "verdict": "偏弱",
-   "icon": "👎",
-   "reasons": [
-    "营收按年 -55.9%"
-   ],
-   "ticker": "8052.KL",
-   "name": "Cgb",
-   "currency": "MYR",
-   "watch": false,
-   "found": "2026-12-18"
-  },
-  "9687.KL": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": "2025-09-30",
-   "revenue": 92084000.0,
-   "net": null,
-   "eps": 0.0144,
-   "rev_yoy": -68.4,
-   "net_yoy": null,
-   "rev_qoq": -67.7,
-   "net_qoq": null,
-   "net_margin": null,
-   "net_margin_yoy": 19.6,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     291055000.0,
-     514278000.0,
-     99190000.0,
-     285112000.0,
-     92084000.0
-    ],
-    "net": [
-     56958000.0,
-     61884000.0,
-     10396000.0,
-     29361000.0,
-     null
-    ]
-   },
-   "score": -2,
-   "verdict": "偏弱",
-   "icon": "👎",
-   "reasons": [
-    "营收按年 -68.4%"
-   ],
-   "ticker": "9687.KL",
-   "name": "Ideal",
-   "currency": "MYR",
-   "watch": false,
-   "found": "2026-12-18"
-  },
   "5665.KL": {
    "period": "2026-09-30",
    "prev_period": "2026-06-30",
@@ -13118,6 +12974,106 @@
    "currency": "MYR",
    "watch": false,
    "found": "2026-12-23"
+  },
+  "1724.KL": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 298197000.0,
+   "net": null,
+   "eps": 0.0372,
+   "rev_yoy": 23.0,
+   "net_yoy": null,
+   "rev_qoq": 7.7,
+   "net_qoq": null,
+   "net_margin": null,
+   "net_margin_yoy": 10.3,
+   "gross_margin": null,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     242526000.0,
+     257956000.0,
+     152200000.0,
+     276974000.0,
+     298197000.0
+    ],
+    "net": [
+     25019000.0,
+     57595000.0,
+     14397000.0,
+     29018000.0,
+     null
+    ]
+   },
+   "score": 2,
+   "verdict": "稳健",
+   "icon": "👍",
+   "reasons": [
+    "营收按年 +23.0%"
+   ],
+   "ticker": "1724.KL",
+   "name": "Paramon",
+   "currency": "MYR",
+   "watch": false,
+   "found": "2026-12-28",
+   "ai": "本季营业收入 2.982亿元，同比增长 23.0%，环比提升 7.7%。值得关注的是每股收益提升至 0.0372 元，净利率环比增长 10.3%。下一季需重点观察净利润能否继续恢复至可比水平。"
+  },
+  "7087.KL": {
+   "period": "2026-10-31",
+   "prev_period": "2026-07-31",
+   "yoy_period": "2025-10-31",
+   "revenue": 276196000.0,
+   "net": null,
+   "eps": 0.0455,
+   "rev_yoy": -20.4,
+   "net_yoy": null,
+   "rev_qoq": -13.3,
+   "net_qoq": null,
+   "net_margin": null,
+   "net_margin_yoy": 9.3,
+   "gross_margin": null,
+   "trend": {
+    "periods": [
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "revenue": [
+     347043000.0,
+     376349000.0,
+     301813000.0,
+     318636000.0,
+     276196000.0
+    ],
+    "net": [
+     32251000.0,
+     30740000.0,
+     22950000.0,
+     29374000.0,
+     null
+    ]
+   },
+   "score": -2,
+   "verdict": "偏弱",
+   "icon": "👎",
+   "reasons": [
+    "营收按年 -20.4%"
+   ],
+   "ticker": "7087.KL",
+   "name": "Magni",
+   "currency": "MYR",
+   "watch": false,
+   "found": "2026-12-28",
+   "ai": "本季公司实现收入276.196百万马币，同比下降20.4%，环比下降13.3%。每股收益0.0455马币，净利率环比提升9.3个百分点，是本季最显著的正向变化。下季需关注收入能否止跌以及净利润数据是否恢复。"
   }
  },
  "note": "数据来自 Yahoo Finance 季度损益表。「发现日期」是本系统第一次看到这份季报的日子，通常比公司公布晚 1–5 天。"
