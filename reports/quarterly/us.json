@@ -2,9 +2,9 @@
  "market": "us",
  "market_name": "🇺🇸 美股",
  "currency": "USD",
- "date": "2026-12-24",
- "generated_at": "2026-12-24 16:31 EST",
- "tracked": 172,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28 16:31 EST",
+ "tracked": 171,
  "universe_size": 177,
  "new_today": [],
  "recent": [
@@ -3667,38 +3667,38 @@
   },
   "EOG": {
    "period": "2026-09-30",
-   "prev_period": "2026-06-30",
+   "prev_period": "2026-03-31",
    "yoy_period": "2025-09-30",
    "revenue": 8181000000.0,
    "net": 2781000000.0,
    "eps": 5.33,
    "rev_yoy": 42.7,
    "net_yoy": 89.1,
-   "rev_qoq": -3.7,
-   "net_qoq": 2.1,
+   "rev_qoq": 21.1,
+   "net_qoq": 40.5,
    "net_margin": 34.0,
    "net_margin_yoy": 25.7,
    "gross_margin": 69.7,
    "trend": {
     "periods": [
+     "2025-06-30",
      "2025-09-30",
      "2025-12-31",
      "2026-03-31",
-     "2026-06-30",
      "2026-09-30"
     ],
     "revenue": [
+     5355000000.0,
      5732000000.0,
      5653000000.0,
      6758000000.0,
-     8494000000.0,
      8181000000.0
     ],
     "net": [
+     1345000000.0,
      1471000000.0,
      701000000.0,
      1980000000.0,
-     2724000000.0,
      2781000000.0
     ]
    },
@@ -8627,56 +8627,6 @@
    ],
    "ticker": "WDC",
    "name": "Western Digital",
-   "currency": "USD",
-   "watch": false,
-   "found": null
-  },
-  "BKNG": {
-   "period": "2026-09-30",
-   "prev_period": "2026-06-30",
-   "yoy_period": "2025-09-30",
-   "revenue": 8893000000.0,
-   "net": 2717000000.0,
-   "eps": 3.61,
-   "rev_yoy": -1.3,
-   "net_yoy": -1.1,
-   "rev_qoq": 21.0,
-   "net_qoq": 39.3,
-   "net_margin": 30.6,
-   "net_margin_yoy": 30.5,
-   "gross_margin": null,
-   "trend": {
-    "periods": [
-     "2025-09-30",
-     "2025-12-31",
-     "2026-03-31",
-     "2026-06-30",
-     "2026-09-30"
-    ],
-    "revenue": [
-     9008000000.0,
-     6349000000.0,
-     5532000000.0,
-     7352000000.0,
-     8893000000.0
-    ],
-    "net": [
-     2748000000.0,
-     1428000000.0,
-     1083000000.0,
-     1950000000.0,
-     2717000000.0
-    ]
-   },
-   "score": -2,
-   "verdict": "偏弱",
-   "icon": "👎",
-   "reasons": [
-    "营收按年 -1.3%",
-    "净利按年 -1.1%"
-   ],
-   "ticker": "BKNG",
-   "name": "Booking Holdings Inc. Common St",
    "currency": "USD",
    "watch": false,
    "found": null
