@@ -92,14 +92,14 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.15,
-    "first_close": 1.18,
-    "first_day_pct": 9.3,
-    "first_open_pct": 6.5,
-    "last": 1.22,
-    "since_ipo_pct": 13.0,
-    "high": 1.34,
-    "days": 20,
+    "first_open": 1.22,
+    "first_close": 1.21,
+    "first_day_pct": 12.0,
+    "first_open_pct": 13.0,
+    "last": 1.21,
+    "since_ipo_pct": 12.0,
+    "high": 1.24,
+    "days": 1,
     "as_of": "2026-12-29"
    }
   },
@@ -230,8 +230,8 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": 0.255,
-    "since_ipo_pct": -8.9,
+    "last": 0.265,
+    "since_ipo_pct": -5.4,
     "high": 0.295,
     "days": 14,
     "as_of": "2026-12-29"
@@ -243,6 +243,18 @@
    "first_seen": "2026-11-23",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "EMPG and Unioleo target raising RM54.05 million through IPOs",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXV2U1EwV0thRzJoeTlrRjZRTUJSWlAtWTJHNlVvYnNDYjlTNjBNbUUyNzdzRXBSb2U3YklhdzIzMGw0R1IxWkJOWVpjVmVtSmJFN3l0Und5MXVUekM4NUdjS041Wk01N1c0SmgyeXJtTmRBSFlOendvVEhHaXJDdTdyalBOd1AxdXBB?oc=5",
+     "published": "2026-12-29T06:11:42Z"
+    },
+    {
+     "title": "IPO Watch: EMPG, Unioleo set to cap Malaysia’s 2026 IPO calendar",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BT3Rnb2ZMV2MzU3VGWWhyLXBYeWNUN05aRXVDUW5KUzhGdWlhOHVUaXNvQWxjSnU0ek8yaDRXZFpJR0RiRW1ubWpEQjU4ZGFS?oc=5",
+     "published": "2026-12-29T06:00:00Z"
+    },
     {
      "title": "EMPG Group Berhad debuts on Bursa ACE Market at RM0.28 per share",
      "source": "scanx.trade",
@@ -302,18 +314,6 @@
      "source": "KLSE Screener",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3ozRmxvb2l1eVJSV2FySzlGRXRvUDdNY1BYYVZUSWhmcU9sQVVaYXhwQUd3VGRTc2t0eEx5Ui1iUmlzTjQ0bjQ2eUNoMEZIaWVrSW9NWUcwRHZBM09pUnhDUkdVUVBudG94dnpYMFhxS0JfZWFmLXJUN0xycl9vd2hMN0llU0tqMEN4Z2xoYmxRR2F3NVRoZVpFRnZUUHRIWlRoNmgyNA?oc=5",
      "published": "2026-12-21T01:52:14Z"
-    },
-    {
-     "title": "[UPDATED] EMPG Group shares fall 12.5pct after flat market debut",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHVXeU50NlBhX0VRcW5wNzVQYW5sYkFpZDNnM1lmbUhFWlc0eGZfMWppUjhtMnVhMkV5V3gtd3JfRjY0Ui1TV3B2U1YwVE10S3RITGg3a0NQb21zN3VxUzYyRTAzODNDcU9iNmlobHZXYjRYZEFUQjFRQ3ZWbXZOUXdaNXRlb1E1M1ZFX0djRHpyZ25YaWdrQnlVQmNGWlIzcUtoN18wNEdseU5ETlp1TUN3?oc=5",
-     "published": "2026-12-21T01:52:14Z"
-    },
-    {
-     "title": "Apparel retailer EMPG opens flat, then slips in ACE Market debut",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GbmdBYmltcFBvUTV3Slk2aFdiTGxwWDBEU09LVmxpNUZRWkw5S1lZbTBmeFl2VndWYlJwRGZLMW5nSGxsLXVNVFdaXzhZTDVn?oc=5",
-     "published": "2026-12-21T01:18:31Z"
     }
    ],
    "history": [
@@ -332,7 +332,7 @@
    ],
    "ipo_price": 0.28,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-23",
+   "updated": "2026-12-29",
    "analysis": {
     "level": null,
     "avg": null,
@@ -352,8 +352,8 @@
     "first_close": 0.22,
     "first_day_pct": -21.4,
     "first_open_pct": -17.9,
-    "last": 0.21,
-    "since_ipo_pct": -25.0,
+    "last": 0.22,
+    "since_ipo_pct": -21.4,
     "high": 0.23,
     "days": 5,
     "as_of": "2026-12-29"
@@ -365,6 +365,18 @@
    "first_seen": "2026-12-02",
    "stage": "已上市",
    "articles": [
+    {
+     "title": "EMPG and Unioleo target raising RM54.05 million through IPOs",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXV2U1EwV0thRzJoeTlrRjZRTUJSWlAtWTJHNlVvYnNDYjlTNjBNbUUyNzdzRXBSb2U3YklhdzIzMGw0R1IxWkJOWVpjVmVtSmJFN3l0Und5MXVUekM4NUdjS041Wk01N1c0SmgyeXJtTmRBSFlOendvVEhHaXJDdTdyalBOd1AxdXBB?oc=5",
+     "published": "2026-12-29T06:11:42Z"
+    },
+    {
+     "title": "IPO Watch: EMPG, Unioleo set to cap Malaysia’s 2026 IPO calendar",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BT3Rnb2ZMV2MzU3VGWWhyLXBYeWNUN05aRXVDUW5KUzhGdWlhOHVUaXNvQWxjSnU0ek8yaDRXZFpJR0RiRW1ubWpEQjU4ZGFS?oc=5",
+     "published": "2026-12-29T06:00:00Z"
+    },
     {
      "title": "Unioleo Shares Open 12.5% Below IPO Price on Bursa Malaysia",
      "source": "International Business Times",
@@ -424,18 +436,6 @@
      "source": "Dealroom",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0tIUUVZR2RuODJqZ2N2NVhoOFgxQ1ZHSmg5WjF5cXpCR0VpeE9LcUtsSk55WFRfUGl0ejgtTmw5TWo5Zk1iZGV2cW1TdjV2SGhxM1lZM19HQjdrU01xdFRCUjVOZnZId0hTb3h6azhjQzcwU0dlMU1BWGFmRzktZ3VsdnpfbXFFa3ByNktJUzQxaS1zSXpSamVGcFFNZw?oc=5",
      "published": "2026-12-11T12:57:31Z"
-    },
-    {
-     "title": "Unioleo IPO oversubscribed 1.16 times ahead of ACE Market listing",
-     "source": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWNHM0tsTEd5UGozbmxzdGxmRTZfRk1qdC1ERXlLUVluV1NCajI5VC1IY3g1emI4UXJWWXB1RF9uTmZ1dEd6MnF4VFRmTjZqenZFQmRhc0lFN2NsRllEbHBoUUJQYlhvYkVLM0VuSDVSVzFRaUVuaDZpQVBKV2NZOFRabVVrQU5DUVhpZ3JEQWZuMHRESi10OGQ3M29DNkRV?oc=5",
-     "published": "2026-12-11T10:42:37Z"
-    },
-    {
-     "title": "ACE Market-bound Unioleo’s IPO subscribed 1.16 times",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXUtZjBuTjcwYXJUNzV3bFB2TVpXeXVsUmc0QlFyNk55eTBJQ2xjTTlYNzAyMndIcndXM1dDclNSUTV4UnZramZIRHRFcTlBN2RiX1RoRFJpSVRObW93WnRzY3BjeUpDazBYTlktdHBpd3MyekFYLVJBTmV2MWtpak1JQVE5OEc5TlNmSGswYmlqcW8yT3FnU3g3NjBxdGNHc1REbg?oc=5",
-     "published": "2026-12-11T10:42:13Z"
     }
    ],
    "history": [
@@ -446,7 +446,7 @@
    ],
    "ipo_price": 0.2,
    "issuing_house": "Malaysian Issuing House",
-   "updated": "2026-12-24",
+   "updated": "2026-12-29",
    "market": "ACE",
    "shares_offered_m": 100.0,
    "proceeds_rm_m": 20.0,
@@ -873,5 +873,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-29 04:57 UTC"
+ "updated": "2026-12-29 13:58 UTC"
 }
