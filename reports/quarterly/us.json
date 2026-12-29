@@ -2,9 +2,9 @@
  "market": "us",
  "market_name": "🇺🇸 美股",
  "currency": "USD",
- "date": "2026-12-28",
- "generated_at": "2026-12-28 16:31 EST",
- "tracked": 171,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29 16:31 EST",
+ "tracked": 172,
  "universe_size": 177,
  "new_today": [],
  "recent": [
@@ -8727,6 +8727,57 @@
    ],
    "ticker": "WFC-PL",
    "name": "Wells Fargo & Company 7.50% Non",
+   "currency": "USD",
+   "watch": false,
+   "found": null
+  },
+  "CME": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 1737300000.0,
+   "net": 1036900000.0,
+   "eps": 2.89,
+   "rev_yoy": 13.0,
+   "net_yoy": 15.6,
+   "rev_qoq": 1.8,
+   "net_qoq": -0.5,
+   "net_margin": 59.7,
+   "net_margin_yoy": 58.3,
+   "gross_margin": 86.5,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     1537600000.0,
+     1648700000.0,
+     1880100000.0,
+     1706200000.0,
+     1737300000.0
+    ],
+    "net": [
+     896600000.0,
+     1168000000.0,
+     1168000000.0,
+     1041800000.0,
+     1036900000.0
+    ]
+   },
+   "score": 4,
+   "verdict": "亮眼",
+   "icon": "🌟",
+   "reasons": [
+    "营收按年 +13.0%",
+    "净利按年 +15.6%",
+    "净利率升到 59.7%（去年 58.3%）"
+   ],
+   "ticker": "CME",
+   "name": "CME Group",
    "currency": "USD",
    "watch": false,
    "found": null
