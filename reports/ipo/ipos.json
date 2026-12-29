@@ -16,10 +16,10 @@
    "issuing_house": "Malaysian Issuing House",
    "updated": "2026-11-26",
    "analysis": {
-    "level": null,
-    "avg": null,
-    "summary": "根据新闻（未读招股书），Yes Group 以 0.18 马币每股定价在 ACE 市场成功上市，募集约 16.54 百万马币，市值约 24.8 百万马币。公司卖点在于高认购倍数和计划的欧洲及英国扩张，但估值是否合理仍取决于其能否有效执行跨境业务，最大疑问是国际扩张的执行风险及对旅游需求的依赖。",
-    "date": "2026-12-23",
+    "level": "中等",
+    "avg": 3.0,
+    "summary": "根据新闻（未读招股书），Yes Group以0.18马币发行价在ACE市场上市，募集资金约16.54百万马币，估值约24.8百万马币。公司定位为旅游服务平台，聚焦区域扩张及增值服务，估值相对合理，但缺乏详细财务数据，投资者需关注其盈利能力和成长路径的实际落地情况。",
+    "date": "2026-12-30",
     "file": "analysis/yes-management.json",
     "basis": "news"
    },
@@ -50,10 +50,10 @@
    "issuing_house": "Malaysian Issuing House",
    "updated": "2026-12-15",
    "analysis": {
-    "level": null,
-    "avg": null,
-    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 通过96 sen IPO 发行，目标募集 RM2.1 亿，估值约 RM5 亿，成为马来西亚史上最大 REIT IPO。其卖点在于稳健租金收入和强大资产基础，但缺乏具体财务细节和运营风险披露，估值合理性仍存疑。",
-    "date": "2026-12-23",
+    "level": "弱",
+    "avg": 1.0,
+    "summary": "根据新闻（未读招股书），IOIPG Malaysia REIT 以 0.96 令吉的发行价完成了马来西亚有史以来最大规模的 REIT IPO，募集资金约 2.1 亿元，估值约 5 亿元，提供约 6.6% 的收益率。估值与同业相比相对合理，但缺乏对募集资金具体用途和潜在风险的披露，仍需关注后市表现。",
+    "date": "2026-12-30",
     "file": "analysis/ioipg-malaysia-real-estate-investment-trust.json",
     "basis": "news"
    },
@@ -92,13 +92,13 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 1.22,
+    "first_open": 0.0,
     "first_close": 1.21,
     "first_day_pct": 12.0,
-    "first_open_pct": 13.0,
+    "first_open_pct": -100.0,
     "last": 1.21,
     "since_ipo_pct": 12.0,
-    "high": 1.24,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-29"
    }
@@ -607,13 +607,13 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.54,
+    "first_open": 0.0,
     "first_close": 0.55,
     "first_day_pct": 1.9,
-    "first_open_pct": 0.0,
+    "first_open_pct": -100.0,
     "last": 0.55,
     "since_ipo_pct": 1.9,
-    "high": 0.55,
+    "high": 0.0,
     "days": 1,
     "as_of": "2026-12-29"
    }
@@ -873,5 +873,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-29 13:58 UTC"
+ "updated": "2026-12-29 21:34 UTC"
 }

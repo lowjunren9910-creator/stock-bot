@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:58 UTC",
+ "updated": "2026-12-29 21:33 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,373 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "357a4b8ea83ea947",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "市场对 Nvidia 的多重看法与情绪波动",
+   "analysis": "多篇媒体和分析师文章围绕 Nvidia 股价估值、管理层可能变动及 AI 产业风险发表观点，反映出市场对公司短期前景的担忧与不确定性。",
+   "short_term": {
+    "view": "利空",
+    "why": "负面情绪和收益预期下调可能在未来几天至数周继续压制股价"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司基本面未出现实质性变化，长期业绩仍取决于 AI 需求和技术领先性"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Equities end lower as AI worries, rising yields stir caution",
+     "source": "Reuters",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
+     "published": "2026-12-29T21:23:01Z"
+    },
+    {
+     "title": "Google’s reported hack raises risk in the AI race",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/googles-reported-hack-raises-risk-in-the-ai-race-211749766.html",
+     "published": "2026-12-29T21:12:47Z"
+    },
+    {
+     "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc",
+     "published": "2026-12-29T21:07:13Z"
+    },
+    {
+     "title": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHRFV0FFOE44SjdldUhyWllvQ3FVRGludDNVdmlZLXo4Q2p0RDN5Rzdkb0Mzb0NGS0o5bUtzSnlvNUVVMXkwSlg0QWVnM1FsV2UyV2cwX2dWaURnYU5SNm5yN0VqZ3pLUGs3anZnMENhVFRkRkM3TDBxeG85Uk91MktFa1JWUUNDWTB5RDBEMEdkS3dwSlBtQnpfakxsb3F5Ylp0cXhZRXZ0RTNCR1lXb3FkaV95R0FxcWc?oc=5",
+     "published": "2026-12-29T21:03:51Z"
+    },
+    {
+     "title": "Nvidia Trades at 15 Times Earnings as Wall Street Debates a 2027 Comeback",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaN1gxdnhHaVFQX1hpNnplOFlSMDVFV1JhOGd3dHVUVlRPOW5DSVhHLXVZNDhhdXhjZlg5UFQ5THZvWHNNeWtwWU1wekJsRUNDRHZoYzA1X1JDbF9DMERQN19JazVmREc3S1NNUkhCeXpZSzF0Q1E?oc=5",
+     "published": "2026-12-29T20:55:00Z"
+    },
+    {
+     "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSlJCR3pQc3dsZWE1cGhEOHE1V1N4QzNfU21Mb0tHZk9MV1YyYndXMDUtaENXOXlpbXJ2RUhlcEdXak1XcEpINy11Rkh1dzVuTzlFTE9Qc3BZa3lIN3F6LWFoY1NEVVY1RTVKTkNFMjV6OHNYenlvQzFYZlJrMUhHR05FVGhKTEcyNTBrRE83MndVMEdXSFZiVmxHdVZSWEJBcTRSVHQtVmpXTEd0RGoyRzZLcENtNkJXYmhSSWwzSk05NktYXy1pRlFVeC00WmlnazBEcTVvdm1majFGU3BfNlA4Qk10QW4wdW1KUjdkaVQ4UQ?oc=5",
+     "published": "2026-12-29T20:38:54Z"
+    },
+    {
+     "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+     "source": "TheStreet",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRKTkV3VTdLcDB4WUg0ZDA3eGtaQXh6aTdhTUJxMTRlX2xhNWVvZ2lYZFN6dzlXYlpYRlBadFF4VGxzZlhDdm9nUDBJSGlMYkxXLXE1YWc2QldLU1VsRmZrbTFUUU1yMThOVF9YUjBmZlhuaWZtTFl1SDE4ZTNYb1NkT3ZTNk1UTU5XMEJJOFFfVldzUDc0bkZXWllXOVU?oc=5",
+     "published": "2026-12-29T20:07:00Z"
+    },
+    {
+     "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkd5M1c1Mmo2enJwSGI3SWVqQWFTdkFpWUVrV0J6RkNVR0NUVzgtSUVPRThDUnZ3dzVyLVlVTS1qZnpyRmt5ZG1kdTVDdElMMmVnckRmWjgzb0U3TW5iRnFlN0pvaUhpVEp2LXNPTExJMHEzSll0dEVmdWdyQzAwUG9QRGVPYnpDRzZXRWRVZDZCODV6NG5wMzFMUVBUc1ZlSWRv?oc=5",
+     "published": "2026-12-29T19:59:00Z"
+    },
+    {
+     "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVR6M2QyTVljOVRvMkZxMWdCSnRvdXJQYmdBWm05UTM1SzJHeTJQdWYzS2dJUUdqYmVTWUpiQTNTd01nTWlQWllaMlN1d2FLdmhJbHJ0bjhpdmg5R2daZGVDVTIwdzFkVHJ1VTlVSVZvR2Jad3ROa1N0ZVJxbGdkc0k4MHlMN01QbURfOU9VUDdmVU8xMG1kQ0RBeHVVUHk4OGRJZWFlRQ?oc=5",
+     "published": "2026-12-29T19:55:44Z"
+    },
+    {
+     "title": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027.",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWVoT0VEOWMwemh5YkFXcXpfMDJaajdVTkI3TS1wMDdfR3ZqTkJrSHZ3c0MyU1VNay0xQjliTU1UakZxZXp1aWIxdWtjRFFUVXdYX2tCS0Fwa1pILXBpU0dKTmNGeGNSUGJ3bkVTSDhUaEtlbHE2a2VmdkZxdTd3QUlVbmJpZXktWTVvSDEzc0FOcHpZNkk1QW5EcnFkZnJHbEtVdjc2RXRld3dQbjA1UjR1TnRNQlJ2TEZoRWl4OA?oc=5",
+     "published": "2026-12-29T19:55:08Z"
+    },
+    {
+     "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpqQUJ6THR0QWg2bEdwMkE3NWd0Snp6ZDRQVUxyWXkxMVBfQXgzUHpZUU9Pdjk4SHA0RzlSbzUwMnFoODFfQ3NBVUhlcVNNQThMdlRXWnViYVp2LXczQkVLUENQY3VNaVJhUnZwZUtWWjRkcWVWLUJhdi1rNlBtcHhuY1BZNjF6RlY3T0NlMjhudGdqYkVST1laV01SNm5PT2hzcFYydw?oc=5",
+     "published": "2026-12-29T19:12:39Z"
+    },
+    {
+     "title": "NVDA Dec 2026 140.000 put (NVDA261228P00140000) stock price, news, quote and history",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qUlU3dG9rZmd2eHFaS0x3SDhyN0I4YWlyTUl6OTkwcTBwVy1jZzhiV0REVEg4WENLdkQtZTZTUElwbzh6WG5rc1hOX0ZscmtmSm1vcGJIRnBUMmVaNTFiUnRfMzFDUQ?oc=5",
+     "published": "2026-12-29T19:06:04Z"
+    }
+   ],
+   "published": "2026-12-29T21:23:01Z",
+   "price": {
+    "price": 140.11,
+    "chg_1d": -1.23,
+    "chg_1w": -0.94,
+    "chg_1m": -6.9
+   },
+   "topic": "行业动态",
+   "img": "https://s.yimg.com/lo/mysterio/api/e6f6cfa1185b09e75362ebae1c0636bbb49da603d6ac9743d7b926c3416fb669/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F4f408b688902c9042245544325cd0a2d.jpg_up.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/e6f6cfa1185b09e75362ebae1c0636bbb49da603d6ac9743d7b926c3416fb669/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F4f408b688902c9042245544325cd0a2d.jpg_up.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "0954c4ab590d108f",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利空",
+      "why": "原材料成本上升压缩利润"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "公司可通过期货对冲"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "棕榈油期货因大连油脂价升而上涨",
+   "analysis": "大连油脂价格走强推高棕榈油期货，提升原材料价格。PPB集团作为全球谷物及农产品投资持有公司，其业务直接受棕榈油价格波动影响。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Malaysian palm oil futures up on firmer Dalian olein, soyoil",
+     "source": "Business Recorder",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbFh0VHJfVHdETDFxbi1aRUFlU1oyNG9aZnlBUkIzc2NwZ2QzMWNBWDNoRkVpUGtheHpWN1ZKNkViMy14VTkwUTJuZHBkdUhmdUhwSUxQWUE2YThZNGtPeHRWU1R4VTBjNXdsR2hfQVdpMGVDNFhZTnowaVZNcl9mczRucG1rSnhLMmd0bDBSUU91bkdZMGhrT0d1bklTWFpl0gFWQVVfeXFMTjhhNGFTUm5qdnY5TjlUNVkzWXh5OUVLTjlhaGFHQjJHbVZGYnQ1aW8xV1A1NE55MktmYTRyeEZUUTB6WmlNZXlXb0pVSnRPaEJKV0lZWmc?oc=5",
+     "published": "2026-12-29T21:16:41Z"
+    }
+   ],
+   "published": "2026-12-29T21:16:41Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a017549f23ff8d13",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "利率上升压缩净息差"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "银行可通过调价传导成本"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本升高增加运营费用"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期电价调价可抵消成本"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国通胀和利率报告提升借贷成本",
+   "analysis": "美国公布2027年首个CPI及联邦储备利率走向，显示通胀仍高且利率维持在7%以上，提升全球借贷成本。马来亚银行的净息差受美元利率影响，电力公司Tenaga Nasional的融资成本上升。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "US Home Prices Fall in Real Terms for a 17th Month as Mortgage Rates Stay Above 7%",
+     "source": "CEO Magazyn",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YU2tqbVNNZnI2TmE3Wk03M1BuTE9pYUozdUNwdS13UkpTdWR3cV9jYzM4cmczbmtBdGZXTXo0X05aMmFqRXQ1Zk5pdEZfUVlOWjhRMlJYbFJqZjBXXzJ0MlBIQmJkRVYzUVhKc21wdW4?oc=5",
+     "published": "2026-12-29T19:40:23Z"
+    },
+    {
+     "title": "The First US CPI Report of 2027 Covers December 2026",
+     "source": "StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QSEdfTUlITHEzNkgtT0hGdmxxajRXUE9UYTctSGw1NFFtQjJpT2JLc2RmNWRGb01heVFaQ2VWTXE0UzdFZmVrOXlob2pUTzB3cjVIRS1LcmFLRXJCLXRDYVA4dlM2WTkyVnc?oc=5",
+     "published": "2026-12-29T20:06:15Z"
+    },
+    {
+     "title": "The Federal Reserve’s 2027 test: inflation, interest rates and jobs",
+     "source": "dukagjini.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVNiUFBib05zbmQ1UGE1NU9yYTlBNVlrTkRaNkJaYm4wUWtoRFV1NUpHUTVYSVpuc1NsQVlXRk5yQV9zVzJsQW44X3VablZiZ2h2YmhRa2szcUJjOUlCaHpPZmRtcU9ZRWVVVUFZQmVNT3NBM19MUmJ3Wk5LQkRtSTEyek91bU0?oc=5",
+     "published": "2026-12-29T21:13:25Z"
+    }
+   ],
+   "published": "2026-12-29T21:13:25Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a385cae9a609fad4",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "外币负债成本下降"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "汇率波动常态化"
+     }
+    },
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "进口原料成本下降"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "成本结构可随汇率调整"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚林吉特兑美元回升",
+   "analysis": "林吉特对美元汇率回升降低进口成本，提升本地企业利润空间。对以原料进口为主的PPB集团和受汇率影响的马来亚银行均有正面影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US 10-Year Treasury Yield Highest in Nearly a Month",
+     "source": "Newsmax",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1lFLVJvQ3prRGVHVTlCbS1kNkdnLWNMejBLWjJtbmFRbjNqS2xyS1JDSmNBbUxRRlpqYjR5THVvcjY4MWhFdHlhT1duRU8tVGxuZFhOMFBiNFQ3WkdrYy1ibUhTQmJJSTFpdU82SjhSeWM3VENVZ01JcFlQVXJuOTNVYnNOaExWaEtCcVlFTXpkOFJvb0FucV82NDlxa1QydjJsNjJxVHZOODQ?oc=5",
+     "published": "2026-12-29T20:27:44Z"
+    }
+   ],
+   "published": "2026-12-29T20:27:44Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "d7f961d997ecb296",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "出口限制削减中国市场收入"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "持续的监管环境抑制增长潜力"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美国对华芯片出口管制加剧，Nvidia面临限制",
+   "analysis": "美国新出台限制向中国出口高性能芯片的法律，使Nvidia的部分收入受阻，短期业绩面临压力。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia lower with export control risk as US law limits chip access to China",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDB1TjhXQjhsMHhPWkh3RW1aNUFFazV6bjNOVzJlbVQ0V1doMjNjQ1hiTHFFWldsVno0QU9lalhkUFB0TEt4NFZZRzJUeUVQdXNNU2JNR2l6OFZpaUlNdGZzWDV3OFJwUXhmMTJqc05xai0yaWNubzRLTEs4WGpoSm53?oc=5",
+     "published": "2026-12-29T19:54:37Z"
+    }
+   ],
+   "published": "2026-12-29T19:54:37Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "a017549f23ff8d13",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "贷款利率上行压缩息差"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "息差可随市场调整"
+     }
+    },
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本提升"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期电价可反映成本"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "美国10年期国债收益率升至近月高点",
+   "analysis": "美国10年期国债收益率攀升，提升全球无风险基准利率，进而推高亚洲地区贷款利率，影响银行净息差及公用事业融资成本。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "US Home Prices Fall in Real Terms for a 17th Month as Mortgage Rates Stay Above 7%",
+     "source": "CEO Magazyn",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YU2tqbVNNZnI2TmE3Wk03M1BuTE9pYUozdUNwdS13UkpTdWR3cV9jYzM4cmczbmtBdGZXTXo0X05aMmFqRXQ1Zk5pdEZfUVlOWjhRMlJYbFJqZjBXXzJ0MlBIQmJkRVYzUVhKc21wdW4?oc=5",
+     "published": "2026-12-29T19:40:23Z"
+    },
+    {
+     "title": "US Home Prices Fall in Real Terms for a 17th Month as Mortgage Rates Stay Above 7%",
+     "source": "CEO Magazyn",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YU2tqbVNNZnI2TmE3Wk03M1BuTE9pYUozdUNwdS13UkpTdWR3cV9jYzM4cmczbmtBdGZXTXo0X05aMmFqRXQ1Zk5pdEZfUVlOWjhRMlJYbFJqZjBXXzJ0MlBIQmJkRVYzUVhKc21wdW4?oc=5",
+     "published": "2026-12-29T19:40:23Z"
+    }
+   ],
+   "published": "2026-12-29T19:40:23Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "442c787059b915be",
@@ -135,45 +502,6 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "ce889ea384a0411d",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "us",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "Nvidia 成为 AI 产业的“共同签署人”，承担逾千亿美元合作伙伴债务",
-   "analysis": "Nvidia 已为合作伙伴的债务提供担保，累计约 1180 亿美元，其中 1050 亿美元关联 OpenAI 数据中心租赁，显示其在 AI 生态链中的金融杠杆作用。",
-   "short_term": {
-    "view": "利空",
-    "why": "巨额担保可能引发市场担忧，短期内股价或受压几天至几周"
-   },
-   "long_term": {
-    "view": "中性",
-    "why": "若合作伙伴业务增长，担保收益可转为长期现金流；若违约风险上升，则为负面影响"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Nvidia Has “Become the Co-Signer for the AI Boom.” Its Holders Now Carry Its Customers’ Debts",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/nvidia-has-become-the-co-signer-for-the-ai-boom-its-holders-now-carry-its-customers-debts?ref=yahoofinance&tlnk=yf-261229-m47jgffj",
-     "published": "2026-12-29T13:32:46Z"
-    }
-   ],
-   "published": "2026-12-29T13:32:46Z",
-   "price": {
-    "price": 141.85,
-    "chg_1d": 0.01,
-    "chg_1w": 0.45,
-    "chg_1m": -4.99
-   },
-   "topic": "业务扩张",
-   "img": "https://s.yimg.com/lo/mysterio/api/8674e556b1a924d752c6d71feb51bb54017c6714f735b1336f2063151ce49e61/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fe9466df9c08aa66c502e66ad5a7c42aa",
-   "sector": "Technology",
-   "photo_key": "ai",
-   "image": "https://s.yimg.com/lo/mysterio/api/8674e556b1a924d752c6d71feb51bb54017c6714f735b1336f2063151ce49e61/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fe9466df9c08aa66c502e66ad5a7c42aa"
   },
   {
    "id": "a4b7aae8f04f19f5",
@@ -13898,7 +14226,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 99,
+   "n": 98,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -13913,7 +14241,7 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 80,
+   "n": 81,
    "how": "Google 新闻"
   },
   "NST": {
@@ -13923,17 +14251,17 @@
   },
   "星洲日报": {
    "ok": true,
-   "n": 6,
+   "n": 11,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 0,
+   "n": 1,
    "how": "Google 新闻"
   },
   "东方日报": {
    "ok": true,
-   "n": 1,
+   "n": 0,
    "how": "Google 新闻"
   },
   "中国报": {

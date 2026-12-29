@@ -1,30 +1,16 @@
 {
- "name": "Ioipg Malaysia Real Estate Investment Trust",
+ "name": "IOIPG Malaysia Real Estate Investment Trust",
  "market": "Main",
  "ipo_price": 0.96,
- "enlarged_shares_m": null,
+ "enlarged_shares_m": 5.21,
  "market_cap_rm_m": 5.0,
- "public_issue_m": null,
- "offer_for_sale_m": null,
+ "public_issue_m": 2.19,
+ "offer_for_sale_m": 3.02,
  "proceeds_rm_m": 2.1,
  "pe": null,
  "pe_basis": null,
- "fy": [
-  {
-   "year": "FYE2025",
-   "revenue_rm_m": null,
-   "pat_rm_m": null,
-   "gp_margin_pct": null
-  }
- ],
- "proceeds": [
-  {
-   "use": "未知",
-   "rm_m": null,
-   "pct": null,
-   "growth": false
-  }
- ],
+ "fy": [],
+ "proceeds": [],
  "dividend_policy": null,
  "major_shareholders": null,
  "moratorium": null,
@@ -32,22 +18,16 @@
  "application_close": null,
  "listing_date": "2026-11-25",
  "business_zh": "IOIPG Malaysia REIT 以 IOI Properties 的商业物业资产为基础，主要通过租金收入为投资者提供稳定回报，客户主要为企业租户。",
- "model_zh": "租金收入型商业物业 REIT。",
+ "model_zh": "通过持有并出租商业物业获取租金收益。",
  "strengths_zh": [
-  "背靠 IOI Properties 强大资产组合",
-  "高租金收入稳定性",
-  "资产价值约 RM7.66 亿",
-  "上市规模为马来西亚最大 REIT IPO"
+  "马来西亚最大规模的 REIT 首次公开募股",
+  "提供约 6.6% 的收益率",
+  "拥有 IOI Properties 的优质商业资产",
+  "稳定的企业租户基础"
  ],
- "risks_zh": [
-  "商业租赁市场波动",
-  "物业空置率上升风险",
-  "租金收益与市场利率关系紧密",
-  "监管政策变动可能影响 REIT 运营",
-  "潜在租户集中度风险"
- ],
+ "risks_zh": [],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），IOIPG Malaysia REIT 通过96 sen IPO 发行，目标募集 RM2.1 亿，估值约 RM5 亿，成为马来西亚史上最大 REIT IPO。其卖点在于稳健租金收入和强大资产基础，但缺乏具体财务细节和运营风险披露，估值合理性仍存疑。",
+ "summary_zh": "根据新闻（未读招股书），IOIPG Malaysia REIT 以 0.96 令吉的发行价完成了马来西亚有史以来最大规模的 REIT IPO，募集资金约 2.1 亿元，估值约 5 亿元，提供约 6.6% 的收益率。估值与同业相比相对合理，但缺乏对募集资金具体用途和潜在风险的披露，仍需关注后市表现。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -75,17 +55,17 @@
    },
    {
     "name": "旧股东套现比例（越低越好）",
-    "score": null,
-    "value": "—"
+    "score": 1,
+    "value": "58%"
    }
   ],
-  "avg": null,
-  "level": null,
+  "avg": 1.0,
+  "level": "弱",
   "pe": null,
   "pat_cagr": null,
   "margin": null,
   "growth_pct": null,
-  "ofs_pct": null
+  "ofs_pct": 58.0
  },
- "analyzed": "2026-12-23"
+ "analyzed": "2026-12-30"
 }
