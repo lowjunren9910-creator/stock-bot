@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:59 UTC",
+ "updated": "2026-12-29 04:57 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,418 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "e479f1c3a1ddd48d",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "水库容量高降低了停电风险，提升短期盈利预期"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "长期水资源保障有助于稳定发电成本和收益"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "彭亨水库容量近90%，足以支撑2027年旱季供电",
+   "analysis": "马来西亚主要水库蓄水率提升至90%，确保发电站的水力供给充足，降低了电力短缺风险。对电力公司 Tenaga Nasional 的发电成本与供电稳定性形成正面支撑。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "General : Capacity Of Penang Dams Near 90 Pct, Sufficient Supply To Face 2027 Dry Season",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2652897",
+     "published": "2026-12-29T04:57:16Z"
+    }
+   ],
+   "published": "2026-12-29T04:57:16Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "d482c676e481828c",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "中性",
+      "why": "短期内市场反应有限，需待价格实际变化"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "若预测显示价格上行，粮食及农业务收入将提升"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚棕榈油行业前景2027展望发布，全球专家将讨论市场前景与价格",
+   "analysis": "棕榈油价格与需求前景的官方预测将直接影响原料成本和收入预期。PPB Group 作为全球粮食及农业业务持有者，其业务与棕榈油市场高度相关。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Business : MPOB To Unveil 2027 Palm Oil Industry Outlook, Global Experts To Discuss Market Prospects, Prices",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2652864",
+     "published": "2026-12-29T04:57:16Z"
+    }
+   ],
+   "published": "2026-12-29T04:57:16Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "aef45d2c93cc8acc",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "融资成本可能下降，信用环境改善"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续的高评级支持长期资金获取"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "MARC确认FGV 30亿令吉苏库克AAA评级，称其得到FELDA支持",
+   "analysis": "马来西亚主权债券评级维持AAA提升市场对本地金融机构的信用认知，降低银行间借贷成本，对马来亚银行等本土银行的融资环境有正面影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "MARC Affirms AAA Ratings On FGV’s RM3 Billion Sukuk, Cites FELDA Support",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/29/marc-affirms-aaa-ratings-on-fgvs-rm3-billion-sukuk-cites-felda-support/?utm_source=rss&utm_medium=rss&utm_campaign=marc-affirms-aaa-ratings-on-fgvs-rm3-billion-sukuk-cites-felda-support",
+     "published": "2026-12-29T04:56:57Z"
+    }
+   ],
+   "published": "2026-12-29T04:56:57Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "199d6b6fb4401c05",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本上升，净息差可能收窄"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "利率传导完整后，银行可通过重新定价贷款恢复收益"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美联储加息将美国经济推向新货币政策路径",
+   "analysis": "美联储加息提升全球基准利率，导致资本流向美国并推高美元利率，对新兴市场银行的融资成本和汇率产生压力。马来亚银行的外币负债与贷款利率会受到影响。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Federal Reserve Rate Hikes Put the US Economy on a New Monetary Policy Path",
+     "source": "kalkine.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkdZX29oaGd3eUpwSHJWMnYweVZSd1BFdi1PZDZtNGlDV1NsS21IeHIyZm45bW9ENVBCaUNWTVVYVmhSRWxuRGdNblJVYjJnTERfYUUxNW8wV05vRnVUUGd1bkgzdVdYY2t1SUNUcnVFdFhRR0syVEVRc0pmbU4zYWZDQVNwOFhFenVCd1ZlSzI4WEZsMEJ5RmRYa19wX1dfTDlWRHFPRG82Mmg5VHltaGZnUUpLZFk?oc=5",
+     "published": "2026-12-29T04:44:00Z"
+    }
+   ],
+   "published": "2026-12-29T04:44:00Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "020aa25b7c385c88",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利好",
+      "why": "新增大额合约提升短期收入"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "合约规模对整体业绩影响有限"
+     }
+    }
+   ],
+   "importance": 2,
+   "headline_zh": "股市快讯：MN Holdings因获得马来西亚电力公司TNB 7733万令吉合约股价上涨0.85%",
+   "analysis": "TNB（Tenaga Nasional）签订大额合约显示其业务需求旺盛，间接表明电力公司收入前景良好，对其自身业绩形成支撑。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Stock Today: MN Holdings Gains 0.85% After Securing RM77.33 Million TNB Contract",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/29/stock-today-mn-holdings-gains-0-85-after-securing-rm77-33-million-tnb-contract/?utm_source=rss&utm_medium=rss&utm_campaign=stock-today-mn-holdings-gains-0-85-after-securing-rm77-33-million-tnb-contract",
+     "published": "2026-12-29T04:24:19Z"
+    }
+   ],
+   "published": "2026-12-29T04:24:19Z",
+   "topic": "宏观",
+   "photo_key": "power",
+   "image": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "376091c116885d5c",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "Nvidia 租赁方案或提升估值",
+   "analysis": "媒体报道 Nvidia 推出租赁计划，可能帮助公司在芯片监管限制下维持或提升估值。此类新业务模式对公司现金流和利润率有潜在正面影响。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内需观察市场对该计划的接受度，股价波动可能有限"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "若租赁业务成功，可为公司开辟新的收入来源，提升长期盈利能力"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA)",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
+     "published": "2026-12-29T04:21:12Z"
+    }
+   ],
+   "published": "2026-12-29T04:21:12Z",
+   "price": {
+    "price": 141.85,
+    "chg_1d": 0.01,
+    "chg_1w": 0.45,
+    "chg_1m": -4.99
+   },
+   "topic": "业务扩张",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "8038e4e223ccae90",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 1,
+   "headline_zh": "CEO 黄仁勋捐赠约1.3亿美元股票",
+   "analysis": "Nvidia CEO 黄仁勋向慈善机构捐赠约 933,000 股，价值约 1.3 亿美元，属于个人慈善行为，对公司运营无直接影响。",
+   "short_term": {
+    "view": "中性",
+    "why": "捐赠行为短期不会改变股价走势"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "对公司业务和盈利无实质影响"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia CEO Jensen Huang donates shares worth about $126 million to charity",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdHF4Z01WQk56S1kwTll5MHpXa3U3b3owbFBSYVJ3RzRWRHhPeXJzbnMzM3hfa18zdnFGcEZrQ0pXT3Y4ekVQNmIxUlQyWl9lZWNKLURfTlNDVWhrVWFUZHVmQzcwX1VLSy1YTmdFOE9NR19hSW9wRkxacGN0RElwcURkeUk5anRySFFkdGt5S09tNUpZdEpKQzhCMlhCYVM1UjladGo5RHk1MEoxRzM0NkswSnN6UEczVVZlU2RKY01qeGxiQXR6YWJZc2pLVFg5LUQwUTFfYnJNTVnSAeABQVVfeXFMTTIteTNpQnRlMHdZUDFvRU1xZ09kSUpObjI2WFgtZmhyYzl5b2hUVnpOcTZVckVqYVN6MUxHaGRQR21xdkptcHNJaFhqYWR6QzdpWE1uank0bFlaUEI2WG5ENTMtRGxjUGhhZVQ5LTFaY1BOVTJ3aUljaUNmbk1Ralo4V2ExOVVpQ1hMdld5Yk0tQlBkVVZiTFIwaXdsUTh3WFlacEJEMF92bFpwczhxTDZvakwxSlB3SDVzeXZ3c1BkQ21Jek9GRGI2ZU9rRkpPVFlEZjZPbUF6SlNBUTc5UVI?oc=5",
+     "published": "2026-12-29T03:55:42Z"
+    },
+    {
+     "title": "Jensen Huang Donates 933,000 Nvidia Shares for No Consideration, Valued at About $132 Million",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHX0J5am1jWEZNdXRSTFJwX2E1bHB1RnVjVUhIQjgwQjBDRUJYTUw2eHhlRGxPOFYzR0NybDFOYWtQVDVSUFFDdWh3QzhxOFRpcmJ5dC1aeGVZV1IweWMzV0JzYUdMaEVtRV9hWW5YVXB6SllEY2c?oc=5",
+     "published": "2026-12-29T01:25:00Z"
+    }
+   ],
+   "published": "2026-12-29T03:55:42Z",
+   "price": {
+    "price": 141.85,
+    "chg_1d": 0.01,
+    "chg_1w": 0.45,
+    "chg_1m": -4.99
+   },
+   "topic": "管理层",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "5f12727cd254a3f7",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "Nvidia 2026 年跌超 20%，标普涨 8%",
+   "analysis": "报道显示 Nvidia 2026 年股价累计下跌超过 20%，而标普指数上涨 8%，提示公司表现相对大盘疲弱，可能受行业周期或竞争压力影响。",
+   "short_term": {
+    "view": "利空",
+    "why": "近期跌幅可能继续压力，投资者情绪仍偏弱"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "长期看仍取决于 AI 芯片需求和公司创新能力"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWFuSllxcW9mWXVwM05McTZoLW1GRVR2OTBpT1ktcGE3aWIwRmlrbXQzd0N0SlAtYl96ek9xQ0xscVFsVW1YQ1JNVjNVNzNiek1FM0FUOXotRnZMLWtYTHJZVHZaM3VaNjlHMFYxeWhvWVkwQlphdzNrRW9qakJxTjdDLWkyMXNZX2dfS3oyWm9xMDg?oc=5",
+     "published": "2026-12-29T03:50:00Z"
+    }
+   ],
+   "published": "2026-12-29T03:50:00Z",
+   "price": {
+    "price": 141.85,
+    "chg_1d": 0.01,
+    "chg_1w": 0.45,
+    "chg_1m": -4.99
+   },
+   "topic": "业绩",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "06f1c08858a5ba89",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 1,
+   "headline_zh": "Nvidia 股价 12 月 28 日持平 141.85 美元",
+   "analysis": "当天收盘价与前一交易日持平，反映市场暂无明显买卖动力。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内缺乏明显催化剂，股价预计维持区间震荡"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "对公司基本面无影响"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28)",
+     "source": "Gotrade",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQU52c0JqT1RwTnhGUTBEMHJ6aDc3c2ZfaklzdzFQaGNIWFppNFBGX01OS0E5RWlLQUh5aDI0eGRGNEZiTFF5d1A2QmJvTUlGTDZTTVhiVkdKMU1peUpKQWpWbWlnYlJwdDBrYlF4NWhoZnNyeVJQRFpUazdudGMzOA?oc=5",
+     "published": "2026-12-29T03:00:00Z"
+    }
+   ],
+   "published": "2026-12-29T03:00:00Z",
+   "price": {
+    "price": 141.85,
+    "chg_1d": 0.01,
+    "chg_1w": 0.45,
+    "chg_1m": -4.99
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "63779c082e08e2fd",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "Maybank 股价小幅上扬，获推荐为交易标的",
+   "analysis": "两则新闻分别报道了Maybank 在早盘上涨四仙以及被列入交易策略推荐名单，显示市场对其短线表现持积极态度。",
+   "short_term": {
+    "view": "利好",
+    "why": "股价可能在未来几天至一周受到短线买盘推动，继续小幅上扬"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "目前没有新业务或业绩信息，长期表现仍取决于整体银行业基本面"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Stock Today: Maybank Gains Four Sen In Early Trading",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNk9UZWVvc0RFSTB1ZExfQzEtbmhGaXg3NnRuS21BZzIzd2hYYk82ajVVYkZCS0dDbFdKbExRWkFrSE5XaE5GNjl5dG9SVFNIOGtnaEtaaDBpZ2NqZS0zTGJBQ0hGTklDVnRhbk5OU1o0M1MycC1vZE1yN0hGdHY3QkE2YzNKaF9RSk9sazAzWS05YmtpbEExNW1TcjU?oc=5",
+     "published": "2026-12-29T02:58:30Z"
+    },
+    {
+     "title": "Trading ideas: SD Guthrie, SP Setia, Tan Chong, Hektar REIT, Nexgram, Maybank, Yong Tai, Skygate, MN, LAC Med, Dialog, Datasonic, PLB, OGX, EGH, Tangerine, Iconic, Techna-X",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxONDAyNE5pbDJkQWFrMWdhWW5yY0dPZ21mTE5EYjZiNUZLRDBrVDIyN0pmaGp4N3FsN0ExY0VvdGEzQVZJZTRCOVJhNGNJdlBqYUZGR3Mta0VEUm9RcmFaY25EeXZjS0NGYmg2YWFqQnc1YWpHU0Y3MklpeThIelM1MFlqdXFXRms4V2wxZjZ0Vkw2Wi1NSEYxd09TX2RzQ3hmcW1Wa2pVUm95cE1XeDI4QjJ5WDRkT0JmX0Z1NlFkOHo1R0hnZEdsSW1kREFHajdRR1JuQWF3XzZoRDJvbjltU1VicmY4Z1hSd19ZcVRMUFd1SjdnRGIzVlBpaUxjdmlZbkcyTFpRZDFKZ0lqbXV5S0NtOHFYMDJHZ1BpM1JNd2JIZFJuZ1plaXRYNUQ?oc=5",
+     "published": "2026-12-29T00:34:32Z"
+    }
+   ],
+   "published": "2026-12-29T02:58:30Z",
+   "price": {
+    "price": 10.14,
+    "chg_1d": 0.2,
+    "chg_1w": 2.94,
+    "chg_1m": -1.93
+   },
+   "topic": "其他",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "id": "a816472a893153fb",
    "ticker": "1155.KL",
@@ -12990,12 +13402,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 9,
+   "n": 13,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 30,
+   "n": 35,
    "how": "RSS"
   },
   "Business Today": {
@@ -13005,7 +13417,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 93,
+   "n": 99,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -13015,17 +13427,17 @@
   },
   "The Star": {
    "ok": true,
-   "n": 85,
+   "n": 100,
    "how": "Google 新闻"
   },
   "The Edge": {
    "ok": true,
-   "n": 67,
+   "n": 74,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 50,
+   "n": 60,
    "how": "Google 新闻"
   },
   "星洲日报": {
