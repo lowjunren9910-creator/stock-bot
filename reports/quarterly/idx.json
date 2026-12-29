@@ -2,13 +2,11 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-28",
- "generated_at": "2026-12-28 16:31 WIB",
- "tracked": 105,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29 16:31 WIB",
+ "tracked": 106,
  "universe_size": 109,
- "new_today": [
-  "DSSA.JK"
- ],
+ "new_today": [],
  "recent": [
   "DSSA.JK",
   "ARCI.JK",
@@ -5331,6 +5329,56 @@
    "currency": "IDR",
    "watch": false,
    "found": "2026-12-23"
+  },
+  "BSSR.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 186185204.0,
+   "net": 48711945.0,
+   "eps": 0.0186,
+   "rev_yoy": -1.3,
+   "net_yoy": null,
+   "rev_qoq": -3.7,
+   "net_qoq": 29.8,
+   "net_margin": 26.2,
+   "net_margin_yoy": null,
+   "gross_margin": 45.4,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     188609032.0,
+     188781145.0,
+     167700226.0,
+     193366454.0,
+     186185204.0
+    ],
+    "net": [
+     null,
+     22406938.0,
+     25495050.0,
+     37519741.0,
+     48711945.0
+    ]
+   },
+   "score": 0,
+   "verdict": "一般",
+   "icon": "😐",
+   "reasons": [
+    "营收按年 -1.3%",
+    "净利按季 +29.8%"
+   ],
+   "ticker": "BSSR.JK",
+   "name": "Baramulti Suksessarana",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
   }
  },
  "note": "数据来自 Yahoo Finance 季度损益表。「发现日期」是本系统第一次看到这份季报的日子，通常比公司公布晚 1–5 天。"
