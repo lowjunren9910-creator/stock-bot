@@ -2,9 +2,9 @@
  "market": "idx",
  "market_name": "🇮🇩 印尼股市 IDX",
  "currency": "IDR",
- "date": "2026-12-29",
- "generated_at": "2026-12-29 16:31 WIB",
- "tracked": 106,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30 16:31 WIB",
+ "tracked": 108,
  "universe_size": 109,
  "new_today": [],
  "recent": [
@@ -5376,6 +5376,106 @@
    ],
    "ticker": "BSSR.JK",
    "name": "Baramulti Suksessarana",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "AUTO.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": "2025-09-30",
+   "revenue": 6169151000000.0,
+   "net": 648460000000.0,
+   "eps": 134.0,
+   "rev_yoy": 18.1,
+   "net_yoy": null,
+   "rev_qoq": 10.2,
+   "net_qoq": 9.4,
+   "net_margin": 10.5,
+   "net_margin_yoy": null,
+   "gross_margin": 15.6,
+   "trend": {
+    "periods": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     5223966000000.0,
+     5099474000000.0,
+     5256848000000.0,
+     5595855000000.0,
+     6169151000000.0
+    ],
+    "net": [
+     null,
+     636455000000.0,
+     558949000000.0,
+     592486000000.0,
+     648460000000.0
+    ]
+   },
+   "score": 2,
+   "verdict": "稳健",
+   "icon": "👍",
+   "reasons": [
+    "营收按年 +18.1%",
+    "净利按季 +9.4%"
+   ],
+   "ticker": "AUTO.JK",
+   "name": "Astra Otoparts",
+   "currency": "IDR",
+   "watch": false,
+   "found": null
+  },
+  "BSWD.JK": {
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "yoy_period": null,
+   "revenue": 71573763712.0,
+   "net": 18079649847.0,
+   "eps": 4.9,
+   "rev_yoy": null,
+   "net_yoy": null,
+   "rev_qoq": -4.6,
+   "net_qoq": -37.0,
+   "net_margin": 25.3,
+   "net_margin_yoy": null,
+   "gross_margin": null,
+   "trend": {
+    "periods": [
+     "2025-06-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": [
+     76290536725.0,
+     74966790194.0,
+     69864689166.0,
+     75008999743.0,
+     71573763712.0
+    ],
+    "net": [
+     20137045718.0,
+     38100093040.0,
+     25882843817.0,
+     28720216225.0,
+     18079649847.0
+    ]
+   },
+   "score": -1,
+   "verdict": "偏弱",
+   "icon": "👎",
+   "reasons": [
+    "营收按季 -4.6%",
+    "净利按季 -37.0%"
+   ],
+   "ticker": "BSWD.JK",
+   "name": "Bank Of India Indonesia",
    "currency": "IDR",
    "watch": false,
    "found": null
