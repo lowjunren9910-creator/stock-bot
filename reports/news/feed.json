@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 21:33 UTC",
+ "updated": "2026-12-30 02:14 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,291 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "500680d63344f940",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "AWS 将从 1 月起上调 Nvidia B200 芯片租赁费 10%",
+   "analysis": "亚马逊云服务计划提升 Nvidia B200 芯片的租金，受 AI 需求旺盛驱动。租金上调可能提升 Nvidia 的租赁收入。",
+   "short_term": {
+    "view": "利好",
+    "why": "租金提升在数周内可能提振股价"
+   },
+   "long_term": {
+    "view": "利好",
+    "why": "持续的高需求和更高租金有助于提升长期盈利"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
+     "published": "2026-12-30T02:05:34Z"
+    }
+   ],
+   "published": "2026-12-30T02:05:34Z",
+   "price": {
+    "price": 141.85,
+    "chg_1d": 0.01,
+    "chg_1w": 0.45,
+    "chg_1m": -4.99
+   },
+   "topic": "业务扩张",
+   "img": "https://s.yimg.com/lo/mysterio/api/521084b0b70a1807bb459ed58c81229e7beb06d4d4ee93964cbd10211982bcbe/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4b9a2f7d1d36e772d612fa5eb162ad26",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/521084b0b70a1807bb459ed58c81229e7beb06d4d4ee93964cbd10211982bcbe/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4b9a2f7d1d36e772d612fa5eb162ad26"
+  },
+  {
+   "type": "macro",
+   "id": "947f1a79b3ee9124",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "利率上行提升融资成本，压低银行股价"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "若利率维持高位，银行净息差可能提升"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "亚洲市场因美联储会议纪要前瞻下跌，影响地区银行情绪",
+   "analysis": "美联储会议纪要将透露美国利率走向，市场对利率上调预期升高导致亚洲股市下跌，压制金融板块表现。利率上行增加银行融资成本，抑制贷款需求。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+     "source": "NST",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWk93eW5Ud1pHRjNpZjdOWmpDekFwZUtmaTFxSzNqQTQtdWN5ZW1QRXpPQXF2OVNxMUdBWDVBZUpNUXFQZndIRDhkLS1DY1B4NW15eEt4NUdQOXhTVDRhM2RHdEJrdURzWXpSeGdNdnhnXzdGUl83M0lxLUVqOGoxblJTYXQzU0F3TkxNNlFQS2NBYWJQT2d0MVRPOXIyVFFDc1F2ckt3amZvMXJ5T2fSAbMBQVVfeXFMT0NwaUNHVjRMVW90SDBUMW9HcnF1SkpDUERTMFItSF9RT25qcVBhZGV5VFNFMndEMDVqeEduZ2I2UFBNamhicHRqS2tiQlVXWTJyZUt2OERnYWs3dWtVOHNNS05zTmx5MXd3UnEwLVNuS2ZQMVFweEJZUG5WeGRoOWlYb214NXF6NWxZbndONjBVSERPMGlhZzJzalhnRWZjOUdjemVscndqb3BXRXhtOUlibHc?oc=5",
+     "published": "2026-12-30T02:04:33Z"
+    },
+    {
+     "title": "Asian Markets Slip Ahead Of Fed Minutes",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/30/asian-markets-slip-ahead-of-fed-minutes/?utm_source=rss&utm_medium=rss&utm_campaign=asian-markets-slip-ahead-of-fed-minutes",
+     "published": "2026-12-30T02:04:27Z"
+    },
+    {
+     "title": "Bursa Malaysia slips in early trade as Wall Street losses dampen sentiment",
+     "source": "Malay Mail",
+     "link": "https://www.malaymail.com/news/money/2026/12/30/bursa-malaysia-slips-in-early-trade-as-wall-street-losses-dampen-sentiment/248910",
+     "published": "2026-12-30T01:59:00Z"
+    },
+    {
+     "title": "KLCI Falls 2.18 Points As Asian Markets Retreat",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/30/klci-falls-2-18-points-as-asian-markets-retreat/?utm_source=rss&utm_medium=rss&utm_campaign=klci-falls-2-18-points-as-asian-markets-retreat",
+     "published": "2026-12-30T01:46:22Z"
+    },
+    {
+     "title": "Bursa Malaysia opens lower after five-day winning streak",
+     "source": "NST",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamNQc2FNTDJmWjlKRWpvTm9sakJlek1odmtDMnN1WjNsNmRkZUxRdlJBQUNLY05hMDVGWDFsQ21nc0lSQ2RHM1Z5aEhfVWYtTDRNVTg0R2ZrME13QUlvWkJfUVlJa2xEczltZktiMEs3VVAydmFfZ2FIdW96b0lubG4zRm9uYUp2aU4taFExUmo2ZkMxRWJLX2RiRHVfVjNEdHBtSVl4UWtSUng1VkxWYnlXeDTSAboBQVVfeXFMTlprTU96WUpVQ21GR0dycVVsdVJjRGFoalhJQUtieUo1aVZRZlo2bTAzRWJtaEg2SGJVSFRjNnNQT0hYaDdPbURVakJDcTFCamVvdFcyY3Y2cXdYVW45VDV5dFoybjJhS1B2WmdEekFJUlBCMnRlVjl0NGM0eTNjYWdBMXNpckw3QU9nc3ptemRqVjhzLWV6MjRpYWJXempDa2lpRGNXSzRCSEd1XzM5WEczWVRqazlja25n?oc=5",
+     "published": "2026-12-30T01:54:41Z"
+    }
+   ],
+   "published": "2026-12-30T02:04:33Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "07f485672c7592e2",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "4065.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "4065.KL",
+     "name": "PPB",
+     "short_term": {
+      "view": "利好",
+      "why": "原料自给率高，油价上涨提升毛利"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "长期油价高位支撑农业业务收益"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "棕榈油期货价格连涨，创历史新高",
+   "analysis": "棕榈油（CPO）期货价格大幅上扬，提升原料成本但也利好拥有自有棕榈种植和加工业务的公司，提升利润空间。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "CPO Futures Extend Winning Streak, Gains RM19 To RM4,773",
+     "source": "Business Today",
+     "link": "https://www.businesstoday.com.my/2026/12/30/cpo-futures-extend-winning-streak-gains-rm19-to-rm4773/?utm_source=rss&utm_medium=rss&utm_campaign=cpo-futures-extend-winning-streak-gains-rm19-to-rm4773",
+     "published": "2026-12-30T02:03:52Z"
+    }
+   ],
+   "published": "2026-12-30T02:03:52Z",
+   "topic": "宏观",
+   "photo_key": "plantation",
+   "image": "https://images.unsplash.com/photo-1628713287929-80bdbfb3689d?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "75e7653ff9af4a45",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "中性",
+      "why": "油价下降降低发电成本，币值贬值提升进口燃料成本"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续低油价有助降低运营成本"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "油价下跌及美元走强加剧马来西亚币值压力",
+   "analysis": "油价下跌降低能源公司成本，但美元走强导致林吉特贬值，提升进口燃料成本。对电力公司而言，成本结构受汇率与油价双重影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+     "source": "NST",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOblY4Sng4R1F5VDlsQW1fMWJKb25WU2RjMjZ3c3ZMNzF2ZzlIa2FLN1FDQy1MOV94YVRId1BlY2RtSldkVGwzTFpVQzFKY1paV291V3BtZ1lZbXpwZEo3RTVPS1NSeUZQV0o5b2o0Zks0T3ZSajRFaW9fU005VnpoNmYzN0hHUXlwclVPeDhGTEN2Z3A0TG9QaWdIMDFHOVBUbzBuaU9VNWpYSDRpUFQ0Tml5bDTSAboBQVVfeXFMTi1SNTVKTjgxVWZhNHhGdzUwZGpPTEpQVUdOREIwU05FekFlS256eUQzSFhRSklybGRaWWxhLXZsVlB5NnZmdnRnRUxVUkZiV3BPQWVCS1NpcXZTMm53TUROYWF5ODVzRk5UOU5hU0JSeXFFV3NlWk9ITUxNZGZ1WXhvZzNlWkRpTGxUMERnUGlOM2hlNmhUYy05enZjeUJQMjRmVmRCM3hRZVZtX0Z0cTZmZFpyZ1BXNjJn?oc=5",
+     "published": "2026-12-30T01:59:09Z"
+    },
+    {
+     "title": "Middle East tensions keep oil markets on edge as surging dollar puts ringgit under pressure",
+     "source": "The Vibes",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa3pWZmFheG9GVXdVU3ZIUlFReHJvMFhwRExDVFktbU9jT3I3OGRfVW94WUtJSTFFOHdTUDZkdUhQSHVJR0dyVFg2LWtNNm9TN0FCYjR3SlEtUTUyWGxYRU1DU2pVWWNTekZlNUxCZHFBM1JZcUdaVEVaNk9JUjZQYk1WdG5mdHFvcWxFcExfTElpdlRsZGN4bDQwMWYzUnpoU0lEdTE0Z2xNdDhWX0dpYlhjcV9sQ3haUVlWT0U0ZHlxdlZVVUI0bF9hdFhjTk5PSHdBRzd0YS0?oc=5",
+     "published": "2026-12-30T01:30:00Z"
+    },
+    {
+     "title": "Geopolitical Tensions, Treasury Yields Put Pressure On Ringgit",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOF9QZ1R3UUNjT25CQ1l0V0hjSGxXN3JIOENERk1rS2hkMmhQVFZqZTBoV21GV2VMWjVSOHY0WVUzRjI5NFJmb2RKM0F6Z2RYUzJEMy1saHRHUnc0clB2ZklkcUc1WEtFem43MlhBdWlic2pGRy1iaFp6aUUxWGoyS0s1S1gzXzIwYW5kS205U1c4MjFwUXhtcDBtMHhteFM5bF9VR2ZVdHg5dw?oc=5",
+     "published": "2026-12-30T01:27:32Z"
+    }
+   ],
+   "published": "2026-12-30T01:59:09Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "2969e6e1992c0135",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 2,
+   "headline_zh": "多方预测 2027 年 Nvidia 股价潜在走势",
+   "analysis": "多家机构和媒体发布对 Nvidia 2027 年股价的预测与评论，包含上涨预期、评级重估以及风险警示。属于市场情绪类信息。",
+   "short_term": {
+    "view": "中性",
+    "why": "短期内多数为观点，股价波动有限"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若预测成真，长期可能带来正面影响，但仍取决于实际业绩"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+     "published": "2026-12-30T01:32:01Z"
+    },
+    {
+     "title": "NVDA Dec 2026 127.000 call (NVDA261230C00127000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Wa0lvd1pwamRhX1Mydk5hcU53YjBJYVZvTm9PYTd0LXY4djZudjFPWklka0NIQmZ2akRKTjZxSU1xeWRtUVowTXhMRHgwM1RjWEFNQldleUZfZThkNkYtbWdramlNZw?oc=5",
+     "published": "2026-12-30T01:27:09Z"
+    },
+    {
+     "title": "Nvidia Stock Forecast 2027: Can NVDA Return to $250?",
+     "source": "Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmFmMkNRcGI4b3RZNV93ZkdSWVF1ZTM0d0tlbkhQaV9mTkhOckFWTHdhRktpYm1qZ0NpQUtMb0ZtOXhkR2Y4aTExNng2MjNIc2tkNnNqVzFmNG5JQTVfVlhCSE5pSDI5VzZ0cE5JOS1hZ1p6cExTWU5EWThrZTdlRWZSSQ?oc=5",
+     "published": "2026-12-30T01:18:45Z"
+    },
+    {
+     "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+     "source": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNY3BpMVN4SHNLZ0NDUnl1WS11UTEzcmNwTXBneFdmajdkWk9SM1lNeTVBZTRZQ3lUUWc2d3YyVkdEYUtvZ2dlM0xRVEYtQXNNYTNFVlFiMGk3ekdVR2VteThCVDQ5bE1rRGdWS3RnY2NKd2hDcnhjM3Q0Q29VTGlZOVB5dUpudjJMWi1ZaVdBSHRyNTJfb0hpN0JtSnMxMEhQMHJuNlBBT3dKaVFqUk9kc2lNbnY1YnNwWkhWU3AyXzB6TXNrZXNIbGNYdWhmekpaUTNHbXpRUkhQcnZsVTdzd0g3ZUNoTG1CVDFNQmlMTWFQQlJPLW1ZQWpqMnhzaHQxNTUxa1V1MjBCMnNRSkRBRW9JT05vVnZoYVBMSUVrVDlzVnE4SVpPVXdzWnMxUQ?oc=5",
+     "published": "2026-12-29T23:46:13Z"
+    },
+    {
+     "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODZuMHRpVUhDNVJQOGU0OGZibU9VOS1QWFV2RWRiMGZ5aGNCRHVPQkJTQXdMcXM2c3U0aTg2NFY3VnJSbVBDVnJ5ZGMyLTFXM2ZaMEV2SFkzQWZHN2phOUdWRkJsNHZXTU1uaWZtbXYzNlNkWWE5M2E1S0o3ZHMwSF9HSmxxbDdyZnRrQWw3UHNiTUs2UXhQeFNVUQ?oc=5",
+     "published": "2026-12-29T21:39:00Z"
+    },
+    {
+     "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2JWeWU2WURTWktrZTU5TUp0b280WTM0Z093aTBoeTFHUUxSdDV3SlhtOENlSVVTbHNQd2pWNjdSdzlOemE0MjFxZ1lWbVcxYUpqVzdmeXhoV1dsLW44NTFPOExqZWc3SVk4QXc3SHVycW1TLWlZdGNFWlQ3NmpJSC1ZZzA2VmVEek5rMWdfNU9PeVdKUXUtZnhEN0pLLUNDeWwxRGJKWWVZTG9XaVUybTM0Yw?oc=5",
+     "published": "2026-12-29T21:37:05Z"
+    },
+    {
+     "title": "Nvidia Stock May Have Bottomed, But I’m Still Not Buying It Here",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaENxeUctbmM0VC1ncDJxLXpPbFZMd21PZGZWTXNITllOV2hWV0U3VjE3YUJUVWNSc0laaWpLSVg3RmxqaF9VTlBRRXlYNWhaeXpXeEdQUmJFcDBSVDlrd2hBMExQOWppRVU0OHIydjI0Nmt5MndjRmpoNWNhVVE3QXFnb3NKU21fODhhZEY3M1g1SDFlSkdPNl9qV3Y0QmlhT3lEYW9VQUFVZw?oc=5",
+     "published": "2026-12-29T21:33:35Z"
+    },
+    {
+     "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0xnVlB1YlljOGRSOEhFOVgtSTZPSjhxNUpHekY5ZkdBdml4bFljVzNiZWdOMzlKS01hbGNhWHAyWTFMdzRBNFVteW5EQXR3TWs5M0xxckg3SUE1cTdIaTRsZFcxOU1JWlpBQTdMdUZ5YTdFeWVEb1UxSzc5dFRTMzQ0MmRhcWZjdEpZY0xfMGR1UnlBbUx3cUVrb1I3bGhGdElWSWR0MHllcnJpVEFhNFowNXBiRUUyT1NKZWFQQWRvakE?oc=5",
+     "published": "2026-12-29T21:33:04Z"
+    },
+    {
+     "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtvVEFsZkN0ZExQeHZ5VlU5N1VWS1RGSElfeDVaWVF3SVk4dFBva0J1NVZrckdycEM3NDNTV20zRW4yUm9RdVREVUpnZmUwV3F5c0FxWVpBaXVyMGItS3RIazlUM0J6aUxaWndhamxEQnV1WUlucEFHY3pncC1ra3Bxb1ItNkQwNE9DUFJBX1ZJNkhY?oc=5",
+     "published": "2026-12-29T18:56:51Z"
+    }
+   ],
+   "published": "2026-12-30T01:32:01Z",
+   "price": {
+    "price": 141.85,
+    "chg_1d": 0.01,
+    "chg_1w": 0.45,
+    "chg_1m": -4.99
+   },
+   "topic": "行业动态",
+   "img": "https://s.yimg.com/lo/mysterio/api/96f2b7f939e2318efcfa2fd04cb894f2715d5602077f5821f68e60a7ad442424/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4269ce1af3417a6726780796ca7e70ef.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/96f2b7f939e2318efcfa2fd04cb894f2715d5602077f5821f68e60a7ad442424/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4269ce1af3417a6726780796ca7e70ef.jpg"
+  },
   {
    "id": "357a4b8ea83ea947",
    "ticker": "NVDA",
@@ -14241,22 +14526,22 @@
   },
   "The Edge": {
    "ok": true,
-   "n": 81,
+   "n": 85,
    "how": "Google 新闻"
   },
   "NST": {
    "ok": true,
-   "n": 76,
+   "n": 71,
    "how": "Google 新闻"
   },
   "星洲日报": {
    "ok": true,
-   "n": 11,
+   "n": 10,
    "how": "Google 新闻"
   },
   "南洋商报": {
    "ok": true,
-   "n": 1,
+   "n": 2,
    "how": "Google 新闻"
   },
   "东方日报": {

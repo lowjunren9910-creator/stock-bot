@@ -92,15 +92,15 @@
    "listing_date": "2026-12-01",
    "ticker": "5358.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 1.21,
-    "first_day_pct": 12.0,
-    "first_open_pct": -100.0,
+    "first_open": 1.15,
+    "first_close": 1.18,
+    "first_day_pct": 9.3,
+    "first_open_pct": 6.5,
     "last": 1.21,
     "since_ipo_pct": 12.0,
-    "high": 0.0,
-    "days": 1,
-    "as_of": "2026-12-29"
+    "high": 1.34,
+    "days": 21,
+    "as_of": "2026-12-30"
    }
   },
   "mydcd": {
@@ -233,8 +233,8 @@
     "last": 0.265,
     "since_ipo_pct": -5.4,
     "high": 0.295,
-    "days": 14,
-    "as_of": "2026-12-29"
+    "days": 15,
+    "as_of": "2026-12-30"
    }
   },
   "empg": {
@@ -352,11 +352,11 @@
     "first_close": 0.22,
     "first_day_pct": -21.4,
     "first_open_pct": -17.9,
-    "last": 0.22,
-    "since_ipo_pct": -21.4,
+    "last": 0.225,
+    "since_ipo_pct": -19.6,
     "high": 0.23,
-    "days": 5,
-    "as_of": "2026-12-29"
+    "days": 6,
+    "as_of": "2026-12-30"
    }
   },
   "unioleo": {
@@ -471,8 +471,8 @@
     "last": 0.135,
     "since_ipo_pct": -32.5,
     "high": 0.185,
-    "days": 5,
-    "as_of": "2026-12-29"
+    "days": 6,
+    "as_of": "2026-12-30"
    }
   },
   "egh": {
@@ -607,15 +607,15 @@
    "sector": "零售",
    "ticker": "5360.KL",
    "perf": {
-    "first_open": 0.0,
-    "first_close": 0.55,
-    "first_day_pct": 1.9,
-    "first_open_pct": -100.0,
-    "last": 0.55,
-    "since_ipo_pct": 1.9,
-    "high": 0.0,
+    "first_open": 0.55,
+    "first_close": 0.545,
+    "first_day_pct": 0.9,
+    "first_open_pct": 1.9,
+    "last": 0.545,
+    "since_ipo_pct": 0.9,
+    "high": 0.555,
     "days": 1,
-    "as_of": "2026-12-29"
+    "as_of": "2026-12-30"
    }
   },
   "mmis": {
@@ -770,8 +770,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，募集约 2.87 亿马币用于扩张。但新闻未提供定价、发行股数、估值或财务数据等关键信息，导致对其估值合理性和业务前景缺乏明确判断。",
-    "date": "2026-12-23",
+    "summary": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，募集约 2.87 亿马币用于扩张，但具体定价、股本规模、估值及其他关键信息均未在新闻中披露，估值合理性和资金使用细节仍存疑。",
+    "date": "2026-12-30",
     "file": "analysis/rentak-segar.json",
     "basis": "news"
    },
@@ -830,8 +830,8 @@
    "analysis": {
     "level": null,
     "avg": null,
-    "summary": "根据新闻（未读招股书），CIB Development 获得马来西亚证交所 ACE 市场上市批准，主营游戏出版业务。新闻未提供估值、募资规模或财务数据，难以判断估值是否合理，最大的疑问在于公司具体的财务表现和募资用途。",
-    "date": "2026-12-23",
+    "summary": "根据新闻（未读招股书），CIB Development 获得马来西亚证交所 ACE 市场上市批准，主营游戏出版与发行。由于缺乏具体财务和发行细节，难以评估其估值是否合理，主要疑问在于发行价格、募资规模及股东结构。",
+    "date": "2026-12-30",
     "file": "analysis/cib-development.json",
     "basis": "news"
    },
@@ -873,5 +873,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-29 21:34 UTC"
+ "updated": "2026-12-30 02:15 UTC"
 }

@@ -9,8 +9,22 @@
  "proceeds_rm_m": 287.0,
  "pe": null,
  "pe_basis": null,
- "fy": null,
- "proceeds": null,
+ "fy": [
+  {
+   "year": "FYE2025",
+   "revenue_rm_m": null,
+   "pat_rm_m": null,
+   "gp_margin_pct": null
+  }
+ ],
+ "proceeds": [
+  {
+   "use": "扩张",
+   "rm_m": null,
+   "pct": null,
+   "growth": true
+  }
+ ],
  "dividend_policy": null,
  "major_shareholders": null,
  "moratorium": null,
@@ -19,10 +33,10 @@
  "listing_date": null,
  "business_zh": null,
  "model_zh": null,
- "strengths_zh": null,
- "risks_zh": null,
+ "strengths_zh": [],
+ "risks_zh": [],
  "red_flags_zh": [],
- "summary_zh": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，募集约 2.87 亿马币用于扩张。但新闻未提供定价、发行股数、估值或财务数据等关键信息，导致对其估值合理性和业务前景缺乏明确判断。",
+ "summary_zh": "根据新闻（未读招股书），Rentak Segar 计划在 ACE 市场上市，募集约 2.87 亿马币用于扩张，但具体定价、股本规模、估值及其他关键信息均未在新闻中披露，估值合理性和资金使用细节仍存疑。",
  "basis": "news",
  "basis_zh": "新闻（没有找到招股书）",
  "source": "Google 新闻",
@@ -62,5 +76,5 @@
   "growth_pct": null,
   "ofs_pct": null
  },
- "analyzed": "2026-12-23"
+ "analyzed": "2026-12-30"
 }
