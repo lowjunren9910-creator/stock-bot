@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 09:53 UTC",
+ "updated": "2026-12-30 18:02 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,188 @@
  ],
  "followed": [],
  "events": [
+  {
+   "id": "de145bebd223da24",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "Broadcom 为 Oracle 数据中心项目融资，或给 Nvidia 带来竞争与信用压力",
+   "analysis": "Broadcom 与 Oracle 达成为 OpenAI 数据中心项目提供融资的协议，同时有报道指出 Nvidia 的违约保险费率大幅上升，市场担忧其债务成本上升。此类资本层面的竞争与信用风险可能影响 Nvidia 的利润空间。",
+   "short_term": {
+    "view": "利空",
+    "why": "融资合作可能削弱 Nvidia 在 AI 芯片市场的议价能力，股价在数天至数周内可能受压"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若 Nvidia 能维持技术领先并通过订阅模式提升收入，长期业务仍可保持增长"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-oracle-chip-financing-deal-171117014.html",
+     "published": "2026-12-30T17:11:17Z"
+    },
+    {
+     "title": "Nvidia Default Insurance Triples: What Bondholders Fear - NVIDIA (NASDAQ:NVDA)",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEZMdFMzZmJSMGZ2M3hhWk1vd1d0ZjhZcUF2TTF1YWd1bXFCV1F3RDFjLTlFMVVpNmRmYzhGY2pWbGpLRko1RDRvSEhjTk82cFZaSGJhd3FtUEN0MnowaVk5T2loV01BLUljN0lidTF0MDVIMEd5NGlJRnBmNWFCWFRxNENCY1BOZ2JIR09NNUg1S0w5bHJOdENDTnhlZ1dOdTVzM3VreXJ1aThFUkJ5c2hB?oc=5",
+     "published": "2026-12-30T15:00:10Z"
+    },
+    {
+     "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock.",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZmI0cDlpN09BZnF1SF9iYWVvekN1dGdjV3ptVWV2QVVfc0pfYk5WQVBSNEhSLUNLLUJfY3FHcTcwci0zM09aSF9JVDVXSmNhbWE3VUtpVUp4b3ZiOWdxcFZVSHZMVGNfQkNNY1IxV0VJczlUekY0UU1Pd2FjNFJRcVZyNjJRZ0FiZWdPV0NlWk4tQ3d1QVY5WHU0OVhxczlwME5ZSW1GOXNPNWRGRjRqY3JBamJlSDdSdzFwTUxJLXhHMWJHdGJ4V3FoUF9KWWpib1VMenlHQnI0LUpneWVaNHRESVZmUFBETGg5aE5tb0M4ZkUwQ3kzbFZMNUg5S0JYM2pfX2k3YU5ERk43cWxLVU53?oc=5",
+     "published": "2026-12-30T16:36:57Z"
+    }
+   ],
+   "published": "2026-12-30T17:11:17Z",
+   "price": {
+    "price": 136.75,
+    "chg_1d": -2.4,
+    "chg_1w": 1.35,
+    "chg_1m": -10.36
+   },
+   "topic": "业务扩张",
+   "img": "https://s.yimg.com/lo/mysterio/api/e22d86ed6f1069c5fcc515c4148bf96d1821aadc19922b812a303b2f68d81a68/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmt_newswires_premium_news_706%2F8089928ca6b9e47bf5194b056a3ddd0f.jpg_up.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/e22d86ed6f1069c5fcc515c4148bf96d1821aadc19922b812a303b2f68d81a68/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmt_newswires_premium_news_706%2F8089928ca6b9e47bf5194b056a3ddd0f.jpg_up.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "e2fec59e3632b2ce",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "加息提升融资成本，可能抑制贷款需求"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "若利率上升导致净息差扩大，长期收益可抵消短期压力"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美联储加息预期及会议纪要发布",
+   "analysis": "美联储可能在2027年继续加息，导致全球利率上升和美元走强，提升融资成本并压缩新兴市场资本流入，对马来亚银行等地区银行的净息差和贷款需求产生影响。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Fed Minutes Could Reveal Why Officials Expect 2 or 3 More Rate Hikes in 2027",
+     "source": "Big News Network.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU90b2U2cl84VEtRQThhbVZndS1tc2FqekNiVjBwUmRqaUpyMWpjODJzUTB2NU9FbnFYUlNSRXBYTWk5VTZNLU9MenREZW81SjRXTV9NckwxdWFKNGh1ZW5wNGhrU2JjSFFDbUExaUs2SVBtdGVmN25fb0hINXBKMno5RGZVSlZELV9pbGlBYkRBLU5FVXpCUWhPcGVsemtScmE4SVhVNFpGM0tmUDRrc1pOS0R5YXNWOFg2NFVRVQ?oc=5",
+     "published": "2026-12-30T17:02:00Z"
+    },
+    {
+     "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+     "source": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+     "published": "2026-12-30T16:41:00Z"
+    },
+    {
+     "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+     "published": "2026-12-30T16:13:43Z"
+    },
+    {
+     "title": "Fed Rate Hikes Could Backfire in 2027: 5 ETFs to Watch as the Dollar Rally Faces a Test",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSm1jRUhjTHoxVVE5VU85QTRDcUt1cDhZbjdTdW1sQWs5U2J1ZDFRTXZONGVxbm1qdk1DN0VsM0NDc2loNC12OHk3cUc1RHkzOVR6WkFKR19MejJDaE5mc0t1ZTlGN3ZVbFp0THBRV0VUa2xXQUlneGZ3M3NOMElFTHZRanl0c21sREk2cnVBT3JXLW5EOGJld3NtOXZrNlZSLWd6RjNrOHJSSjRia3UyM1I0U3NKXzQwZkNfa2o3Q1Q2TFhhcXA4R19LMGFheUkzX0NUSm9mOS1fS0E?oc=5",
+     "published": "2026-12-30T16:20:41Z"
+    },
+    {
+     "title": "Fed to publish details of its latest meeting as markets look for signals on the future of interest rates",
+     "source": "WEEX",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmdYZm10aHQzV2VyZ1h1Ql9YYTd3SnByLTg1UjdYSFgwUVhDNHliZTNKS0FTbE91dnA3YnFxUWFwMWZOWDRxSHJvWXJncG16dHNZU0Ytc3JvX2d6SDh3NjhvZXEtTFZwTDVmN0U3MTZOWVdYRV84T00xUWFpYU8zeF85eEFvcDE3N29ZOUktOGo1aE1LVms1aW1oOGhpRUhlX0loSXJlT1FaeGRjbjdWRllVMjZmaWdEOTByS1dlRGpBZDhEY3RFZ1hKeU9YZ01zYTNrNzIxUGtBeFdXQ2k1S1Nwa2NheThHaTJuVVM0ejRzdzdP?oc=5",
+     "published": "2026-12-30T15:10:36Z"
+    }
+   ],
+   "published": "2026-12-30T17:02:00Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "ee6d421157b1b0da",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL",
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "电力需求激增可能导致成本上升和供应紧张"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "可再生能源投资增加可提升公司长期竞争力"
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利好",
+      "why": "AI算力需求提升直接驱动GPU销量"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续的AI算力增长将巩固其市场领导地位"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "AI数据中心需求激增冲击电力与水资源，燃料价格波动强化可再生能源论点",
+   "analysis": "AI数据中心快速扩张推高电力和水资源需求，提升电力企业的负荷与成本；同时燃料价格波动提升可再生能源的相对竞争力，对电力供应商和AI芯片厂商产生双向影响。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "DATA CENTRES: AI data centre boom hits a power and water wall",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNjhTUGgxUExzaDFQN3Jtb1d4OHBPb1lVYVZOU1pNbThxV0dKZnFVbjNsRW1WVWx0bVFoZHFZYV9sa3BYdDlRdGpJSXhZV3hG?oc=5",
+     "published": "2026-12-30T16:00:08Z"
+    },
+    {
+     "title": "ENERGY: Fuel price volatility strengthens business case for renewables",
+     "source": "The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15S0EwMHR0V1RDR01HMUFKQjAwX2lrMFl2VDBkS3hlT2VpQVJaRU41WmZEb2ZyQS1FZl9RWHJSdVVUenUwSDBPV2tWdnEtbWhE?oc=5",
+     "published": "2026-12-30T16:00:07Z"
+    },
+    {
+     "title": "COVER STORY: Climate and energy shocks expose gaps in economic resilience",
+     "source": "KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcFJuZUZZd1Q5aXMtNVJrOHl4bE1yV2pBdVJ2YWFqc3QwYmF2TlE0QmhCV18xUGNUenNTQ3ZuUTNhZ3hMcE1TWHExVER5UlVveEVtTlNwSGhaS0pQOEcyUjhTSS1xd1JndndmS0pnQXBHTDdncVBLUXZxVGdsbjRpUjNrbWZzWWtDU1I3dTlUZ1VJYzhsODJEQ0h2MExfbGRlZWFhclpCeV9GRUthS2E0MUZOMGV5Q2lSVzUzWk5qRQ?oc=5",
+     "published": "2026-12-30T16:00:06Z"
+    }
+   ],
+   "published": "2026-12-30T16:00:08Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "type": "macro",
    "id": "ce380e15fdb10217",
@@ -14733,12 +14915,12 @@
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 14,
+   "n": 19,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 40,
+   "n": 41,
    "how": "RSS"
   },
   "Business Today": {
@@ -14762,34 +14944,38 @@
    "how": "Google 新闻"
   },
   "The Edge": {
-   "ok": true,
-   "n": 85,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atheedgemalaysia.com+when:2d&hl=",
    "how": "Google 新闻"
   },
   "NST": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anst.com.my/business+when:2d&hl=",
+   "ok": true,
+   "n": 100,
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": true,
-   "n": 12,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=en-MY&g",
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": true,
+   "ok": false,
    "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-TW&gl",
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": true,
+   "ok": false,
    "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=e",
    "how": "Google 新闻"
   },
   "中国报": {
-   "ok": true,
-   "n": 1,
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=en-M",
    "how": "Google 新闻"
   }
  },
