@@ -2,8 +2,8 @@
  "market": "us",
  "market_name": "🇺🇸 美股",
  "currency": "USD",
- "date": "2026-12-29",
- "generated_at": "2026-12-29 16:31 EST",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30 16:31 EST",
  "tracked": 172,
  "universe_size": 177,
  "new_today": [],
@@ -837,7 +837,7 @@
    "rev_yoy": 6.6,
    "net_yoy": 10.2,
    "rev_qoq": 19.9,
-   "net_qoq": 44.0,
+   "net_qoq": null,
    "net_margin": 17.0,
    "net_margin_yoy": 16.5,
    "gross_margin": 53.6,
@@ -860,7 +860,7 @@
      1407000000.0,
      1169000000.0,
      1536000000.0,
-     1077000000.0,
+     null,
      1551000000.0
     ]
    },
