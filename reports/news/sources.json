@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30 18:01 UTC",
+ "updated": "2026-12-31 15:44 UTC",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 19,
+   "n": 20,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 41,
+   "n": 44,
    "how": "RSS"
   },
   "Business Today": {
@@ -18,7 +18,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -32,9 +32,8 @@
    "how": "Google 新闻"
   },
   "The Edge": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atheedgemalaysia.com+when:2d&hl=",
+   "ok": true,
+   "n": 81,
    "how": "Google 新闻"
   },
   "NST": {
@@ -43,27 +42,23 @@
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=en-MY&g",
+   "ok": true,
+   "n": 13,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-TW&gl",
+   "ok": true,
+   "n": 2,
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=e",
    "how": "Google 新闻"
   },
   "中国报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=en-M",
+   "ok": true,
+   "n": 1,
    "how": "Google 新闻"
   }
  }

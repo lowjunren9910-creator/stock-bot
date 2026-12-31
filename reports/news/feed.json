@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 18:02 UTC",
+ "updated": "2026-12-31 15:44 UTC",
  "companies": [
   {
    "ticker": "1155.KL",
@@ -43,6 +43,297 @@
  ],
  "followed": [],
  "events": [
+  {
+   "type": "macro",
+   "id": "cf1e16da4ebf3233",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利空",
+      "why": "保险业务保费增长受限"
+     },
+     "long_term": {
+      "view": "中性",
+      "why": "长期影响有限，银行可调整产品结构"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "马来西亚央行限制年度医疗保险保费涨幅",
+   "analysis": "BNM对医疗保险保费涨幅设上限，抑制保险公司保费收入增速，对提供保险产品的银行业务形成压力。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Business : BNM Caps Annual Medical Insurance Premium Hike At Three-Year Average Claims Inflation",
+     "source": "Bernama",
+     "link": "http://www.bernama.com/en/news.php?id=2653768",
+     "published": "2026-12-31T15:44:35Z"
+    }
+   ],
+   "published": "2026-12-31T15:44:35Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "e3ac87a715333ff5",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "market": "us",
+   "relevant": true,
+   "importance": 3,
+   "headline_zh": "NVIDIA 股价跌近 27%，分析师与媒体普遍持负面/谨慎观点",
+   "analysis": "多篇媒体与分析师文章围绕 NVIDIA 2026 年股价下跌 27% 及其背后的原因展开，提到 Megaspeed 芯片疑虑、业绩报告延迟以及对 AI 需求的担忧，整体呈现负面或谨慎的市场情绪。",
+   "short_term": {
+    "view": "利空",
+    "why": "短期内负面情绪可能继续压制股价，预计未来几天至几周仍有跌幅压力"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司能够解决芯片争议并恢复业绩增长，长期基本面仍支撑，但需观察新产品和AI需求的实际落地"
+   },
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Is Nvidia Stock a Buy Below $145?",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IV1Axa2FhajBCRnZWOHVlaTdOaGZnU1hObFpWYkZ3dlQzY2RmYXdBcDRjYmFBc3drSWVFWkdzS0gxZlpKbmJZeWpyN2RNVUZRYlJXazdoLUVhRmN2WFJuNGNza0dpaW5hVWk0N3U3VXZrWHlVMTNOWWNCUG1ZMzg?oc=5",
+     "published": "2026-12-31T15:30:02Z"
+    },
+    {
+     "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSlBtVTdKOGlsblV3dHBxUF9SYnJETzFhOVdkR3R4Q3VPMmxNSHhDQUlNNm1oRGdPM09qYUdpVExtR1R3Um9XbVdfRlU5dC1OYnlVQzg1UENobkZRUVpheWRUOEk2YlpJakZuUVBJcVlTZUdQbWQwTHk3aFgxYVR3MDB6cWRBNXgwRWJIZUlfZGRwanN6c1pXampUU3Jlc1dJa0FXREJsdFhBSXBTSV8yVkZtaF81OEN4MkpYQ0RhNEZsRDZfWTJBcHFWTUJnWktIcDh5bU40STZXUHNtOHhXbkotWjJSSVQ5bExJQXB5YWJOanoweVVGVEUwRzJxZGZwNVZQMlBXV1NHS0FhWF9LNk9ka0dMdVhmSFA4aVZoNm5uM3AtZmhtRGs5M00weEk?oc=5",
+     "published": "2026-12-31T15:13:40Z"
+    },
+    {
+     "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027",
+     "source": "Bloomberg",
+     "link": "https://finance.yahoo.com/video/dan-ives-sees-markets-mispricing-145901524.html",
+     "published": "2026-12-31T14:59:01Z"
+    },
+    {
+     "title": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027.",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlh6RlZpLVk5SUg2Q1U5bjJ4WnJsS2hkRENuY0d1c0F5Wm5ycnJiTVphcl9uNVVKbzd3SWtraGdJMTRBV3hHY01fOUx2UEI3R2F4SzNZRmpUUzdvSTRHNlktVE9tbm5RYjZsbW9uLTNUV0xUN0NrLVVzV2ZjUGVGUjlB?oc=5",
+     "published": "2026-12-31T14:58:00Z"
+    },
+    {
+     "title": "Your ‘Safe’ NRG Stock Now Falls With Nvidia",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2hPb0RMYllrRFdVT3VPZ1pwdzFxNHJuYmJRMjh3YnprYzFhQnlwb1AyNk92SG9FS1pLOWFSNUlfY1JpN3JDdk1yLVFMamFOWXF3RkhndzF6Q2JRdnVEV21RbVpqN2lnbjZNSjlVQ19uWU84LTZTcmZvR1U0Qi1IRTlZYlFkNXg0MnFPR1ZnY2lRc0p5YTFVSjluRUk2ODZieGJ3?oc=5",
+     "published": "2026-12-31T14:45:40Z"
+    },
+    {
+     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
+     "published": "2026-12-31T15:02:57Z"
+    }
+   ],
+   "published": "2026-12-31T15:30:02Z",
+   "price": {
+    "price": 135.245,
+    "chg_1d": -1.04,
+    "chg_1w": -3.95,
+    "chg_1m": -13.68
+   },
+   "topic": "业绩|监管法",
+   "img": "https://s.yimg.com/lo/mysterio/api/6d45ecb72f2366b056dce376b6d8b8ed8b37ff37f0eebbfadd6f607901ce5795/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_markets_video_2%2Feda675d8d39c1ff28425cb7f85bf85f8.jpg",
+   "sector": "Technology",
+   "photo_key": "ai",
+   "image": "https://s.yimg.com/lo/mysterio/api/6d45ecb72f2366b056dce376b6d8b8ed8b37ff37f0eebbfadd6f607901ce5795/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_markets_video_2%2Feda675d8d39c1ff28425cb7f85bf85f8.jpg"
+  },
+  {
+   "type": "macro",
+   "id": "ca7007162721d56a",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利好",
+      "why": "AI芯片需求提升带动订单增长"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续的算力需求支撑业绩增长"
+     }
+    }
+   ],
+   "importance": 3,
+   "headline_zh": "数据中心项目货运需求峰值",
+   "analysis": "全球数据中心扩建加速，带动对高性能计算芯片的需求上升。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Data center demand for project cargo peaking",
+     "source": "Journal of Commerce",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUm5qeDZiZW9IN1Qwd0lWLVdUX0hnVURKVWFOWkp1OFVaWExMWjg4NFhOYWMwbHlndzVmMThfenc4bGpsc29tNVZpUnoxNXF4U0tkaXk5b1VGOU43Q2xwYWhyX2NJOWxVSDlBV3NoWGFaRWVNMG1EdWZaR3BCdHI1b2dpWmlZd1U?oc=5",
+     "published": "2026-12-31T15:07:00Z"
+    }
+   ],
+   "published": "2026-12-31T15:07:00Z",
+   "topic": "宏观",
+   "photo_key": "semis",
+   "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "5ef61822b4525f36",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "1155.KL",
+    "NVDA"
+   ],
+   "affected": [
+    {
+     "ticker": "1155.KL",
+     "name": "Maybank",
+     "short_term": {
+      "view": "利好",
+      "why": "利率上升提升银行净息差"
+     },
+     "long_term": {
+      "view": "利好",
+      "why": "持续高利率有助维持较高的利差收益"
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "short_term": {
+      "view": "利空",
+      "why": "融资成本上升压低估值"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "高利率抑制科技投资需求"
+     }
+    }
+   ],
+   "importance": 5,
+   "headline_zh": "美联储会议纪要暗示将进一步加息",
+   "analysis": "美国联储可能继续上调基准利率，提升全球资金成本。对银行业提升净息差有利，但对高成长科技公司增加融资成本。",
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls",
+     "source": "the deep dive",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalhnNWwzN3RxSkotdFFlX3Zpb0dGZ25MQ0dpa2tNLXJtdHJpcGZUQWk4R0UyLTVOSHRDdm10cV82aTJrTlR1WUlCMmJhN1ZpZ2lBMDNITXRKQ0VTbXNNUVo3YnF0NGRTdkN1WEt4NkFaWkhIWHRRY0hSbG1pTncyR1NFRndNVURKWkRxMWZYMU1HNV96OUhTdm92dGFSck9C?oc=5",
+     "published": "2026-12-31T14:40:34Z"
+    }
+   ],
+   "published": "2026-12-31T14:40:34Z",
+   "topic": "宏观",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "type": "macro",
+   "id": "67a2eadfe665ba92",
+   "ticker": null,
+   "name": "宏观",
+   "market": null,
+   "relevant": true,
+   "tickers": [
+    "5347.KL"
+   ],
+   "affected": [
+    {
+     "ticker": "5347.KL",
+     "name": "Tenaga",
+     "short_term": {
+      "view": "利空",
+      "why": "电力成本上升侵蚀利润"
+     },
+     "long_term": {
+      "view": "利空",
+      "why": "长期高油价增加运营支出"
+     }
+    }
+   ],
+   "importance": 4,
+   "headline_zh": "油价持续高位",
+   "analysis": "原油价格居高不下，提升发电企业燃料成本，压缩利润空间。",
+   "confidence": "中",
+   "articles": [
+    {
+     "title": "Current price of oil as of December 31, 2026",
+     "source": "Fortune",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5",
+     "published": "2026-12-31T14:32:10Z"
+    }
+   ],
+   "published": "2026-12-31T14:32:10Z",
+   "topic": "宏观",
+   "photo_key": "oilgas",
+   "image": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+   "id": "129935b5195a06f3",
+   "ticker": "1155.KL",
+   "name": "Maybank",
+   "market": "bursa",
+   "relevant": true,
+   "importance": 4,
+   "headline_zh": "马来亚银行遭网络攻击",
+   "analysis": "马来亚银行（Maybank）在新加坡分行被黑客利用身份认证漏洞进行网络攻击，属于近期多家大型企业被攻击的案例之一。网络安全事件可能导致系统中断、客户信息泄露或临时服务受限。",
+   "short_term": {
+    "view": "利空",
+    "why": "攻击消息发布后数天至数周内可能引发股价回调，因市场担忧运营风险和潜在费用"
+   },
+   "long_term": {
+    "view": "中性",
+    "why": "若公司快速修复并加强安全措施，长期业务和盈利影响有限"
+   },
+   "confidence": "高",
+   "articles": [
+    {
+     "title": "Cyberattacks hit Google, Samsung, Singapore Pools, Malayan Banking and Electrolux",
+     "source": "NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFNRSEh0R2Jrc05yRzE0cFM1OGhESUpKRjZHVXB5RGhQVTVZMDhvNGVSV3lnQk5Xc0w1cHhiemFjOEpCM0JCWXhPOWtFZlpfZndfc3FnZzZZUzJfMmJUNHVSNjZIV01OZWx0MUdzMm05M0Rjd09NWkxmblJsQkppSWhKamRjYWFXUUJOS2ZLYWVYRG02ZHhrZmdzSEtFY2xEMzl5YlowV1BrRlhqT2wySTF2d2cxNWJ6OEJQLWIwS29lRHM?oc=5",
+     "published": "2026-12-31T03:58:32Z"
+    },
+    {
+     "title": "Maybank Singapore's cyberattack exploited authentication gaps",
+     "source": "The Edge",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GbUJpaURNMjk1TS1yOXdOcXNmLU94Z3BwZ3g2dVBoN21zaXFaMzRNcTc2RXotQ0xjWEFfMTY3TTZrQU4xUmlTMVNucUhQNFdO?oc=5",
+     "published": "2026-12-30T16:40:10Z"
+    }
+   ],
+   "published": "2026-12-31T03:58:32Z",
+   "price": {
+    "price": 10.46,
+    "chg_1d": 1.95,
+    "chg_1w": 5.02,
+    "chg_1m": 0.97
+   },
+   "topic": "监管法律",
+   "img": null,
+   "sector": "Financial Services",
+   "photo_key": "bank",
+   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
+  },
   {
    "id": "de145bebd223da24",
    "ticker": "NVDA",
@@ -14768,159 +15059,18 @@
    "sector": "Technology",
    "photo_key": "ai",
    "image": "https://s.yimg.com/lo/mysterio/api/6ac8d64cf54b045d64cc6fc4641762d8b7a28eea715e7c7b9a7370d308257d91/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F11348ed6-4e38-453d-94e7-55ba64644313"
-  },
-  {
-   "id": "22fc2bea2ab4bae0",
-   "ticker": "5347.KL",
-   "name": "Tenaga",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "Tenaga Nasional长期增长前景或保持不变",
-   "analysis": "该报道提到Tenaga Nasional的长期增长前景仍然稳健，暗示公司业务基本面未受近期波动影响。",
-   "short_term": {
-    "view": "中性",
-    "why": "短期内市场可能已消化该信息，股价波动有限"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "维持增长预期有助于提升投资者对未来盈利的信心"
-   },
-   "confidence": "低",
-   "articles": [
-    {
-     "title": "Tenaga Nasional's Longer-Term Growth Outlook Could Remain Intact -- Market Talk",
-     "source": "Moomoo",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUtHSlN0elAxVkJaN0o5b0tMS09fM0Fwck5mWTNNbWNYVDZza0FRcmVVOGUydGVNYVpod1FfSVp5R3lJMGNFV2pOUEJwbXlBeXZsRlBMNkFVTXNGUjl2dkdZTUY0V2I1dmlMVXYwLVh4MnNlcUxObTVzWXFJTjV6WjR6R3BSQjdWeDB0LXhiRTBtQTN1bnlkRnJ2QXFvY3pGLTRqY3FQZGxvRE0x?oc=5",
-     "published": "2026-12-01T03:34:14Z"
-    }
-   ],
-   "published": "2026-12-01T03:34:14Z",
-   "price": {
-    "price": 13.04,
-    "chg_1d": 1.09,
-    "chg_1w": 4.82,
-    "chg_1m": -1.95
-   },
-   "topic": "业绩",
-   "img": null,
-   "sector": "Utilities",
-   "photo_key": "datacenter",
-   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "1800f70868b12872",
-   "ticker": "1155.KL",
-   "name": "Maybank",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 3,
-   "headline_zh": "Maybank 与 MCMTC 合作支持中型企业",
-   "analysis": "Maybank 与马来西亚中型企业融资平台 MCMTC 达成合作，提供融资及金融服务，帮助中型企业进入全球市场。此举提升 Maybank 在中小企业金融业务的布局。",
-   "short_term": {
-    "view": "利好",
-    "why": "市场可能在数天至数周内对合作消息产生积极反应，股价小幅上扬"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "合作有望扩大 Maybank 的企业金融份额，提升长期盈利能力"
-   },
-   "confidence": "中",
-   "articles": [
-    {
-     "title": "MCMTC bantu syarikat pertengahan tembusi pasaran global menerusi kerjasama pembiayaan Maybank",
-     "source": "DagangNews",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZEswR3E0YTB6cnZ5TmoxRl8tMkNJNzg2WlljdVlPOTV5eERibEF2OF9ZMmhRdGZYeDYzM2M0V0JCUlRqVUpwTE52MjJjUVR6Y25XWnFWcF9hbmwzbHBDNmgyYnpHa2ZCVkt6QzB4MUtjUGJDY1cwaldUeTZKX21neUVtWVhoRktyVTVrLVFjQWF3ZEpGSFBTVGpDQlV4bUN1cmpUbngyd2UyY3RFTllvMXBvRVlrWUVsZ0FjVDd3WDFiS3FnVjl1VzRKNTAzaElwWVZibWNWZ0VEMExrSHNfamhTNGhVTVU?oc=5",
-     "published": "2026-12-01T02:30:00Z"
-    },
-    {
-     "title": "Maybank, MCMTC perkasa syarikat pertengahan",
-     "source": "Berita Harian",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRnNGV0FHTUhSbkRGWEdfR3VDUk5zV1lXVDdXRFZ1SDZSQ3dBM3lfbDd0TDNrTWFGc2ZHUnUyUXdSbnpZV1hORDFKNnFFWFp5QklUUmNhSU1icEwyTkZacGZ3VWZoLXc1YVVoN3AwMko0cDlhYnJiNjFKSlAwb0FBV1Rkc0hlVG9wRWVlUVVHckxfcFFfX0dqSzM1NDZzeTdlQ0pWN1hkUEfSAagBQVVfeXFMTUZzRldBR01IUm5ERlhHX0d1Q1JOc1dZV1Q3V0RWdUg2UkN3QTN5X2w3dEwza01hRnNmR1J1MlF3Um56WVdYTkQxSjZxRVhaeUJJVFJjYUlNYnBMMk5GWnBmd1VmaC13NWFVaDdwMDJKNHA5YWJyYjYxSkpQMG9BQVdUZHNIZVRvcEVlZVFVR3JMX3BRX19HakszNTQ2c3k3ZUNKVjdYZFBH?oc=5",
-     "published": "2026-12-01T02:23:56Z"
-    },
-    {
-     "title": "Maybank, MCMTC partner to support mid-tier companies",
-     "source": "KLSE Screener",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEtuRnN1a3duYlVvZXhmOTRycFR2T3NpbUJKb1BfcWFsOHNMc3JWVzY2QjZlX0xuUXA1LXZJNFRLU1RxODBiVEFDR180Zjd6QmthUEpNZml5SVBycDl1b3FSWjhJck5BM1l3YURrV1o5TDNzU2huc3NmdjZ0aUpsQ2ZleEpPNnhnY1p4M3p6b2Zhd3o3dDlIbVZZaU5UU1paTC1V?oc=5",
-     "published": "2026-12-01T02:04:47Z"
-    }
-   ],
-   "published": "2026-12-01T02:30:00Z",
-   "price": {
-    "price": 10.36,
-    "chg_1d": 0.0,
-    "chg_1w": 2.17,
-    "chg_1m": 3.39
-   },
-   "topic": "业务扩张",
-   "img": null,
-   "sector": "Financial Services",
-   "photo_key": "bank",
-   "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60"
-  },
-  {
-   "id": "f4a7a972c90a9358",
-   "ticker": "5347.KL",
-   "name": "Tenaga",
-   "market": "bursa",
-   "relevant": true,
-   "importance": 4,
-   "headline_zh": "Tenaga Nasional 与 Google 合作开发清洁能源与 AI 解决方案",
-   "analysis": "Tenaga Nasional 与 Google 签署合作协议，利用清洁能源为其在马来西亚的数据中心供电，并结合人工智能提升能源管理。此举提升了公司在新能源和数字化转型领域的布局。",
-   "short_term": {
-    "view": "利好",
-    "why": "合作消息曝光后可能在数天至数周内推动股价小幅上扬"
-   },
-   "long_term": {
-    "view": "利好",
-    "why": "清洁能源与 AI 项目有望带来长期收入增长并提升公司可持续竞争力"
-   },
-   "confidence": "高",
-   "articles": [
-    {
-     "title": "Tenaga Nasional, Google explore clean energy, AI partnership",
-     "source": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrcFZHdmZIR1RyRG9RZUxUckF0RUMwLVdERkVLc05BaV9KaVJ5NDI3VkhvZFZ3ZDIzM3RXdlFXWG5BS3Z5MS14Y19ZeUNDZUNP?oc=5",
-     "published": "2026-11-30T08:31:50Z"
-    },
-    {
-     "title": "TNB, Google teroka bekalan tenaga bersih sokong pusat data di Malaysia",
-     "source": "Berita Harian",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPazMxNGxEbWtmWmx5LXhvS2VvM1NuQ0VKVUZTd2pyczhRQUJxOUxMVzZLbUhicGJ6MUhmdDFPVzZfekR5UEFESVJ5NExIek9ESy14WENrM0VCSDFCZFc4bGRTQm1pZlp6MnYtLVJ6U1BZMFY5Q2pyTzZ5R25YQms5SktoQWJZM3MzWEtPWWlnVVFVTVpsWUJmdzFRclJodWZTX2ZmOHh1a1lDV2lZcllWSHFpZzNJWW1FWjBJNXhwVE7SAcABQVVfeXFMT2szMTRsRG1rZlpseS14b0tlbzNTbkNFSlVGU3dqcnM4UUFCcTlMTFc2S21IYnBiejFIZnQxT1c2X3pEeVBBRElSeTRMSHpPREsteFhDazNFQkgxQmRXOGxkU0JtaWZaejJ2LS1SelNQWTBWOUNqck82eUduWEJrOUpLaEFiWTNzM1hLT1lpZ1VRVU1abFlCZncxUXJSaHVmU19mZjh4dWtZQ1dpWXJZVkhxaWczSVltRVowSTV4cFRO?oc=5",
-     "published": "2026-11-30T07:51:46Z"
-    },
-    {
-     "title": "TNB, Google meterai kerjasama pacu masa depan digital Malaysia menerusi tenaga bersih dan AI",
-     "source": "DagangNews",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjRRUFMxeXJvN1FydDdBMUk4M2VBdnBDTC16NHE5MmVKZThJRTkycVJjNHByM3JhRjNNaUVhdHlIQ2kxM0xLb0FERFQ0RlJrWU9fRXdMWGVpMUJuQmVfWjlXelFOT2tnaTZiR3ZZQ3Jyc2tkWDFMc0hrWDZNQmg5eTRTNmNNcWtxeWYtdjhicllBbHFScmE1dFlDLTkyanpYa3hPeEE4Tzd0QWZhbVRMaHRkdlZPZDR5UUNWTllLYWV1M19rU1ZvZlBKRjBXcWw2MF9aaWR4SQ?oc=5",
-     "published": "2026-11-30T06:31:00Z"
-    }
-   ],
-   "published": "2026-11-30T08:31:50Z",
-   "price": {
-    "price": 13.04,
-    "chg_1d": 1.09,
-    "chg_1w": 4.82,
-    "chg_1m": -1.95
-   },
-   "topic": "业务扩张",
-   "img": null,
-   "sector": "Utilities",
-   "photo_key": "datacenter",
-   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60"
   }
  ],
  "note": "AI 只看了新闻标题和摘要，重要新闻请点链接看原文。影响判断仅供参考，不构成投资建议。",
  "sources": {
   "Malay Mail": {
    "ok": true,
-   "n": 19,
+   "n": 20,
    "how": "RSS"
   },
   "FMT": {
    "ok": true,
-   "n": 41,
+   "n": 44,
    "how": "RSS"
   },
   "Business Today": {
@@ -14930,7 +15080,7 @@
   },
   "The Malaysian Reserve": {
    "ok": true,
-   "n": 97,
+   "n": 96,
    "how": "Google 新闻"
   },
   "Bernama": {
@@ -14944,9 +15094,8 @@
    "how": "Google 新闻"
   },
   "The Edge": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atheedgemalaysia.com+when:2d&hl=",
+   "ok": true,
+   "n": 81,
    "how": "Google 新闻"
   },
   "NST": {
@@ -14955,27 +15104,23 @@
    "how": "Google 新闻"
   },
   "星洲日报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=en-MY&g",
+   "ok": true,
+   "n": 13,
    "how": "Google 新闻"
   },
   "南洋商报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aenanyang.my+when:2d&hl=zh-TW&gl",
+   "ok": true,
+   "n": 2,
    "how": "Google 新闻"
   },
   "东方日报": {
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=e",
    "how": "Google 新闻"
   },
   "中国报": {
-   "ok": false,
-   "n": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=en-M",
+   "ok": true,
+   "n": 1,
    "how": "Google 新闻"
   }
  },

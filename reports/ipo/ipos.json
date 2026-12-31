@@ -96,11 +96,11 @@
     "first_close": 1.18,
     "first_day_pct": 9.3,
     "first_open_pct": 6.5,
-    "last": NaN,
-    "since_ipo_pct": NaN,
+    "last": 1.27,
+    "since_ipo_pct": 17.6,
     "high": 1.34,
-    "days": 21,
-    "as_of": "2026-12-30"
+    "days": 22,
+    "as_of": "2026-12-31"
    }
   },
   "mydcd": {
@@ -230,11 +230,11 @@
     "first_close": 0.255,
     "first_day_pct": -8.9,
     "first_open_pct": -17.9,
-    "last": NaN,
-    "since_ipo_pct": NaN,
+    "last": 0.265,
+    "since_ipo_pct": -5.4,
     "high": 0.295,
-    "days": 15,
-    "as_of": "2026-12-30"
+    "days": 16,
+    "as_of": "2026-12-31"
    }
   },
   "empg": {
@@ -352,11 +352,11 @@
     "first_close": 0.22,
     "first_day_pct": -21.4,
     "first_open_pct": -17.9,
-    "last": NaN,
-    "since_ipo_pct": NaN,
-    "high": 0.23,
-    "days": 6,
-    "as_of": "2026-12-30"
+    "last": 0.235,
+    "since_ipo_pct": -16.1,
+    "high": 0.235,
+    "days": 7,
+    "as_of": "2026-12-31"
    }
   },
   "unioleo": {
@@ -468,11 +468,11 @@
     "first_close": 0.175,
     "first_day_pct": -12.5,
     "first_open_pct": -12.5,
-    "last": NaN,
-    "since_ipo_pct": NaN,
+    "last": 0.145,
+    "since_ipo_pct": -27.5,
     "high": 0.185,
-    "days": 6,
-    "as_of": "2026-12-30"
+    "days": 7,
+    "as_of": "2026-12-31"
    }
   },
   "egh": {
@@ -613,9 +613,9 @@
     "first_open_pct": 1.9,
     "last": 0.55,
     "since_ipo_pct": 1.9,
-    "high": 0.555,
+    "high": 0.55,
     "days": 1,
-    "as_of": "2026-12-30"
+    "as_of": "2026-12-31"
    }
   },
   "mmis": {
@@ -898,5 +898,5 @@
    "updated": "2026-12-23"
   }
  },
- "updated": "2026-12-30 18:02 UTC"
+ "updated": "2026-12-31 15:44 UTC"
 }
